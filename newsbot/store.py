@@ -87,6 +87,20 @@ class Store:
         recs = [json.loads(p.read_text(encoding="utf-8")) for p in self.guides_dir.glob("*.json")]
         return sorted(recs, key=lambda r: r["slug"])
 
+    @property
+    def topics_path(self) -> Path:
+        return self.dir / "guide_topics.json"
+
+    def extra_topics(self) -> list[dict]:
+        """Von der KI vorgeschlagene Bestenlisten-Themen (zusätzlich zu config.yaml)."""
+        if not self.topics_path.exists():
+            return []
+        return json.loads(self.topics_path.read_text(encoding="utf-8"))
+
+    def add_topics(self, topics: list[dict]) -> None:
+        self.topics_path.write_text(json.dumps(self.extra_topics() + topics, indent=2, ensure_ascii=False),
+                                    encoding="utf-8")
+
     def guide(self, slug: str) -> dict | None:
         p = self.guides_dir / f"{slug}.json"
         return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None

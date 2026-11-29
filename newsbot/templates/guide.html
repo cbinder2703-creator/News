@@ -6,26 +6,45 @@
 <meta property="og:url" content="{{ cfg.site_url }}/kaufberater/{{ g.slug }}/">
 <meta property="og:title" content="{{ a.headline }}">
 <meta property="og:description" content="{{ a.meta_description }}">
-<meta property="og:image" content="{{ cfg.site_url }}/media/{{ g.id }}/og.jpg">
+{% set gmedia = cfg.site_url ~ "/media/" ~ g.id ~ "/" %}{% if g.has_photo %}{% set gimg = gmedia ~ g.photo_file %}{% endif %}
+<meta property="og:image" content="{% if g.has_photo %}{{ gimg }}.jpg{% else %}{{ gmedia }}og.jpg{% endif %}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{{ {
   "@context": "https://schema.org", "@type": "Article",
   "mainEntityOfPage": cfg.site_url ~ "/kaufberater/" ~ g.slug ~ "/",
   "headline": a.headline, "description": a.meta_description,
   "datePublished": g.created_at, "dateModified": g.updated_at or g.created_at,
-  "image": cfg.site_url ~ "/media/" ~ g.id ~ "/og.jpg", "inLanguage": "de-DE",
+  "image": ([gimg ~ ".jpg", gimg ~ "-4x3.jpg", gimg ~ "-1x1.jpg"] if g.has_photo else [gmedia ~ "og.jpg"]), "inLanguage": "de-DE",
   "keywords": g.topic.keyword or g.topic.title,
   "author": {"@type": "Organization", "name": cfg.brand_name, "url": cfg.site_url ~ "/ueber-uns/"},
   "publisher": {"@type": "Organization", "name": cfg.brand_name, "url": cfg.site_url ~ "/",
                 "logo": {"@type": "ImageObject", "url": cfg.site_url ~ "/static/logo-512.png", "width": 512, "height": 512}}
 } | tojson }}</script>
+{% if picks_ld %}<script type="application/ld+json">{{ picks_ld | tojson }}</script>{% endif %}
 {% endblock %}
 {% block main %}
 <article class="post">
-  <div class="meta"><span class="pricetag" data-r="kaufberater">Kaufberater</span>Zuletzt aktualisiert: <time datetime="{{ g.updated_at or g.created_at }}">{{ (g.updated_at or g.created_at) | de_day }}</time></div>
+  <div class="meta"><span class="pricetag" data-r="kaufberater">{% if picks %}Bestenliste{% else %}Kaufberater{% endif %}</span>Zuletzt aktualisiert: <time datetime="{{ g.updated_at or g.created_at }}">{{ (g.updated_at or g.created_at) | de_day }}</time></div>
   <h1>{{ a.headline }}</h1>
   <p class="lead-text">{{ a.intro }}</p>
+  {% if g.has_photo %}<figure class="photo"><div class="photo-frame">{{ guide_image(g, hero=True) }}</div>{% if g.photo.photographer %}<figcaption>Foto: {% if g.photo.photographer_url %}<a href="{{ g.photo.photographer_url }}" rel="noopener nofollow" target="_blank">{{ g.photo.photographer }}</a>{% else %}{{ g.photo.photographer }}{% endif %} auf <a href="{{ g.photo.page_url }}" rel="noopener nofollow" target="_blank">{{ g.photo.source or 'Pixabay' }}</a>{% if g.photo.license and g.photo.license not in ('Pexels-Lizenz', 'Pixabay-Lizenz') %} ({{ g.photo.license }}){% endif %}</figcaption>{% endif %}</figure>{% endif %}
+  {% if picks %}<section class="picks" id="empfehlungen" aria-label="Unsere Empfehlungen">
+    <h2>Unsere Empfehlungen</h2>
+    <ol>{% for p in picks %}<li class="pick">
+      <span class="pick-num" aria-hidden="true">{{ loop.index }}</span>
+      <div class="pick-body">
+        <span class="pick-for">Ideal für: {{ p.best_for }}</span>
+        <h3>{{ p.name }}</h3>
+        <p>{{ p.text }}</p>
+        {% if p.highlights %}<ul class="pick-hl">{% for h in p.highlights %}<li>{{ h }}</li>{% endfor %}</ul>{% endif %}
+        {% for l in p.links %}<a class="buy{% if not loop.first %} buy-alt{% endif %}" href="{{ l.url }}" rel="sponsored nofollow noopener" target="_blank">Bei {{ l.program }} ansehen<sup class="aff">*</sup></a>{% endfor %}
+      </div>
+    </li>{% endfor %}</ol>
+    <p class="shop-note">So wählen wir aus: nach Ausstattung, Herstellerangaben und Beliebtheit, nicht in einem eigenen Test. Preise ändern sich oft, den aktuellen Preis siehst du beim Händler.
+      {% if picks[0].links %}* Affiliate-Link (Werbung): Kaufst du darüber, erhalten wir eventuell eine kleine Provision. Für dich ändert sich der Preis nicht.{% if amazon_on and cfg.affiliate_amazon_notice %} {{ cfg.affiliate_amazon_notice }}{% endif %}{% endif %}</p>
+  </section>{% endif %}
   <nav class="toc" aria-label="Inhalt"><strong>Inhalt</strong><ol>
+    {% if picks %}<li><a href="#empfehlungen">Unsere Empfehlungen</a></li>{% endif %}
     {% for s in a.sections %}<li><a href="#s{{ loop.index }}">{{ s.heading }}</a></li>{% endfor %}
     <li><a href="#kriterien">Darauf solltest du achten</a></li>
     {% if a.mistakes %}<li><a href="#fehler">So triffst du die richtige Wahl</a></li>{% endif %}

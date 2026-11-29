@@ -113,16 +113,55 @@ def generate(cfg: Config, store: Store, writer, items: list[SourceItem] | None =
     return created
 
 
+def all_topics(cfg: Config, store: Store) -> list[dict]:
+    """Themen aus config.yaml plus die von der KI vorgeschlagenen (data/guide_topics.json), ohne doppelte Adressen."""
+    out, seen = [], set()
+    for t in list(cfg.guide_topics) + store.extra_topics():
+        if t.get("slug") and t.get("title") and t["slug"] not in seen:
+            seen.add(t["slug"])
+            out.append(t)
+    return out
+
+
+def _guide_age_days(g: dict) -> float:
+    stamp = g.get("updated_at") or g.get("created_at") or now_iso()
+    return (datetime.now(timezone.utc) - datetime.fromisoformat(stamp)).total_seconds() / 86400
+
+
+def guide_todo(cfg: Config, store: Store, guide_writer) -> list[dict]:
+    """Reihenfolge: alte Kaufberater ohne Modellempfehlungen, dann neue Themen, dann veraltete Bestenlisten.
+    Gehen die neuen Themen aus, schlägt die KI weitere vor (guides.auto_topics)."""
+    topics = cfg.guide_topics
+    old, missing, stale = [], [], []
+    for t in topics:
+        g = store.guide(t["slug"])
+        if g is None:
+            missing.append(t)
+        elif g.get("article") and "picks" not in g["article"]:
+            old.append(t)
+        elif g.get("article") and _guide_age_days(g) > cfg.guides_refresh_days:
+            stale.append((_guide_age_days(g), t))
+    if cfg.guides_auto_topics and len(missing) < cfg.guides_per_run * 3 and hasattr(guide_writer, "suggest_topics"):
+        new = guide_writer.suggest_topics(topics, 20)
+        if new:
+            store.add_topics(new)
+            cfg.guide_topics = topics + new
+            missing += new
+            log.info("%d neue Bestenlisten-Themen vorgeschlagen: %s", len(new), ", ".join(t["title"] for t in new))
+    stale = [t for _, t in sorted(stale, key=lambda x: -x[0])]
+    return (old + missing + stale)[: cfg.guides_per_run]
+
+
 def generate_guides(cfg: Config, store: Store, guide_writer, only: str | None = None) -> list[dict]:
-    """Schreibt Kaufberater als Entwurf: fehlende Themen (höchstens guides_per_run pro Lauf) oder,
-    mit `only`, eine neue Fassung genau dieses Kaufberaters. Die Online-Fassung bleibt bis zur Freigabe stehen."""
+    """Schreibt Bestenlisten/Kaufberater (höchstens guides_per_run pro Lauf, siehe guide_todo) oder,
+    mit `only`, eine neue Fassung genau dieses Themas. Mit Freigabe bleibt die Online-Fassung bis dahin stehen."""
     topics = {t["slug"]: t for t in cfg.guide_topics}
     if only is not None:
         if only not in topics:
             raise ValueError(f"Kaufberater {only!r} steht nicht in config.yaml (guides.topics)")
         todo = [topics[only]]
     else:
-        todo = [t for t in cfg.guide_topics if store.guide(t["slug"]) is None][: cfg.guides_per_run]
+        todo = guide_todo(cfg, store, guide_writer)
     created = []
     for topic in todo:
         guide = guide_writer.write(topic)

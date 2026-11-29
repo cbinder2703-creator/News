@@ -67,23 +67,152 @@ affiliate:
 # Im Modus auto gehen sie direkt online (wie die Beiträge), sonst erst nach Freigabe. News verlinken automatisch auf den passenden.
 # Neue Fassung schreiben lassen (z. B. alle paar Monate): python -m newsbot guide <slug>
 guides:
-  enabled: true              # true: pro Lauf werden fehlende Kaufberater geschrieben (Kosten: ca. 1 längerer KI-Aufruf je Kaufberater)
-  per_run: 1                 # höchstens so viele neue Kaufberater pro Lauf
-  topics:                    # slug = Adresse (/kaufberater/<slug>/), keyword = Suchbegriff bei Google
-    - { slug: "powerbank", title: "Powerbank", keyword: "Powerbank kaufen", category: "Zubehör" }
-    - { slug: "saugroboter", title: "Saugroboter", keyword: "Saugroboter kaufen", category: "Smart Home" }
-    - { slug: "noise-cancelling-kopfhoerer", title: "Noise-Cancelling-Kopfhörer", keyword: "Noise Cancelling Kopfhörer kaufen", category: "Audio" }
-    - { slug: "wlan-router", title: "WLAN-Router und Mesh", keyword: "WLAN Router kaufen", category: "Netz" }
-    - { slug: "balkonkraftwerk", title: "Balkonkraftwerk", keyword: "Balkonkraftwerk kaufen", category: "Energie" }
-    - { slug: "smartwatch", title: "Smartwatch", keyword: "Smartwatch kaufen", category: "Wearables" }
-    - { slug: "fitness-tracker", title: "Fitness-Tracker", keyword: "Fitness Tracker kaufen", category: "Wearables" }
-    - { slug: "gaming-monitor", title: "Gaming-Monitor", keyword: "Gaming Monitor kaufen", category: "Hardware" }
-    - { slug: "fernseher", title: "Fernseher", keyword: "Fernseher kaufen", category: "TV" }
-    - { slug: "tablet", title: "Tablet", keyword: "Tablet kaufen", category: "Hardware" }
-    - { slug: "akkuschrauber", title: "Akkuschrauber", keyword: "Akkuschrauber kaufen", category: "Werkzeug" }
-    - { slug: "ueberwachungskamera", title: "Überwachungskamera", keyword: "Überwachungskamera kaufen", category: "Smart Home" }
-    - { slug: "heizkoerperthermostat", title: "Smartes Heizkörperthermostat", keyword: "smartes Heizkörperthermostat kaufen", category: "Smart Home" }
-    - { slug: "bluetooth-lautsprecher", title: "Bluetooth-Lautsprecher", keyword: "Bluetooth Lautsprecher kaufen", category: "Audio" }
+  enabled: true              # true: pro Lauf werden Bestenlisten geschrieben und sofort veröffentlicht (je 1 längerer KI-Aufruf)
+  per_run: 4                 # so viele Bestenlisten pro Lauf (3 Läufe am Tag = 12 pro Tag)
+  auto_topics: true          # gehen die Themen unten aus, schlägt die KI 20 neue vor (gespeichert in data/guide_topics.json)
+  refresh_days: 120          # Bestenlisten, die älter sind, werden neu geschrieben, wenn keine neuen Themen mehr anstehen
+  topics:                    # slug = Adresse (/kaufberater/<slug>/), keyword = Hauptsuchwort bei Google; Reihenfolge = Reihenfolge der Erstellung
+    - { slug: "powerbank", title: "Powerbank", keyword: "beste Powerbank", category: "Zubehör" }
+    - { slug: "saugroboter", title: "Saugroboter", keyword: "bester Saugroboter", category: "Haushalt" }
+    - { slug: "noise-cancelling-kopfhoerer", title: "Noise-Cancelling-Kopfhörer", keyword: "beste Noise Cancelling Kopfhörer", category: "Audio" }
+    - { slug: "wlan-router", title: "WLAN-Router und Mesh", keyword: "bester WLAN Router", category: "Netz" }
+    - { slug: "balkonkraftwerk", title: "Balkonkraftwerk", keyword: "bestes Balkonkraftwerk", category: "Energie" }
+    - { slug: "smartwatch", title: "Smartwatch", keyword: "beste Smartwatch", category: "Wearables" }
+    - { slug: "fitness-tracker", title: "Fitness-Tracker", keyword: "bester Fitness Tracker", category: "Wearables" }
+    - { slug: "gaming-monitor", title: "Gaming-Monitor", keyword: "bester Gaming Monitor", category: "Gaming" }
+    - { slug: "fernseher", title: "Fernseher", keyword: "bester Fernseher", category: "TV" }
+    - { slug: "tablet", title: "Tablet", keyword: "bestes Tablet", category: "Hardware" }
+    - { slug: "akkuschrauber", title: "Akkuschrauber", keyword: "bester Akkuschrauber", category: "Werkzeug" }
+    - { slug: "ueberwachungskamera", title: "Überwachungskamera", keyword: "beste Überwachungskamera", category: "Smart Home" }
+    - { slug: "heizkoerperthermostat", title: "Smartes Heizkörperthermostat", keyword: "bestes smartes Heizkörperthermostat", category: "Smart Home" }
+    - { slug: "bluetooth-lautsprecher", title: "Bluetooth-Lautsprecher", keyword: "bester Bluetooth Lautsprecher", category: "Audio" }
+    - { slug: "in-ear-kopfhoerer", title: "In-Ear-Kopfhörer (kabellos)", keyword: "beste True Wireless Kopfhörer", category: "Audio" }
+    - { slug: "soundbar", title: "Soundbar", keyword: "beste Soundbar", category: "TV" }
+    - { slug: "heimkino-beamer", title: "Beamer", keyword: "bester Beamer", category: "TV" }
+    - { slug: "streaming-stick", title: "Streaming-Stick", keyword: "bester Streaming Stick", category: "TV" }
+    - { slug: "smartphone", title: "Smartphone", keyword: "bestes Smartphone", category: "Handy" }
+    - { slug: "guenstiges-smartphone", title: "Günstiges Smartphone", keyword: "bestes günstiges Smartphone", category: "Handy" }
+    - { slug: "e-book-reader", title: "E-Book-Reader", keyword: "bester E-Book Reader", category: "Hardware" }
+    - { slug: "laptop", title: "Laptop", keyword: "bester Laptop", category: "Hardware" }
+    - { slug: "gaming-laptop", title: "Gaming-Laptop", keyword: "bester Gaming Laptop", category: "Gaming" }
+    - { slug: "monitor-buero", title: "Monitor fürs Büro", keyword: "bester Monitor fürs Homeoffice", category: "Büro" }
+    - { slug: "externe-ssd", title: "Externe SSD", keyword: "beste externe SSD", category: "Speicher" }
+    - { slug: "interne-ssd", title: "Interne SSD (NVMe)", keyword: "beste NVMe SSD", category: "Speicher" }
+    - { slug: "usb-stick", title: "USB-Stick", keyword: "bester USB Stick", category: "Speicher" }
+    - { slug: "microsd-karte", title: "MicroSD-Karte", keyword: "beste MicroSD Karte", category: "Speicher" }
+    - { slug: "nas", title: "NAS-System", keyword: "bestes NAS", category: "Netz" }
+    - { slug: "usb-c-ladegeraet", title: "USB-C-Ladegerät", keyword: "bestes USB-C Ladegerät", category: "Zubehör" }
+    - { slug: "kabelloses-ladegeraet", title: "Kabelloses Ladegerät", keyword: "bestes kabelloses Ladegerät", category: "Zubehör" }
+    - { slug: "usb-c-hub", title: "USB-C-Hub", keyword: "bester USB-C Hub", category: "Zubehör" }
+    - { slug: "tastatur", title: "Tastatur", keyword: "beste Tastatur", category: "Büro" }
+    - { slug: "mechanische-tastatur", title: "Mechanische Tastatur", keyword: "beste mechanische Tastatur", category: "Gaming" }
+    - { slug: "maus", title: "Maus", keyword: "beste Maus", category: "Büro" }
+    - { slug: "gaming-maus", title: "Gaming-Maus", keyword: "beste Gaming Maus", category: "Gaming" }
+    - { slug: "gaming-headset", title: "Gaming-Headset", keyword: "bestes Gaming Headset", category: "Gaming" }
+    - { slug: "webcam", title: "Webcam", keyword: "beste Webcam", category: "Büro" }
+    - { slug: "drucker", title: "Drucker", keyword: "bester Drucker", category: "Büro" }
+    - { slug: "tintenstrahldrucker", title: "Tintenstrahldrucker", keyword: "bester Tintenstrahldrucker", category: "Büro" }
+    - { slug: "laserdrucker", title: "Laserdrucker", keyword: "bester Laserdrucker", category: "Büro" }
+    - { slug: "wlan-repeater", title: "WLAN-Repeater", keyword: "bester WLAN Repeater", category: "Netz" }
+    - { slug: "powerline-adapter", title: "Powerline-Adapter", keyword: "bester Powerline Adapter", category: "Netz" }
+    - { slug: "controller", title: "Controller für PC und Konsole", keyword: "bester Controller", category: "Gaming" }
+    - { slug: "gaming-stuhl", title: "Gaming-Stuhl", keyword: "bester Gaming Stuhl", category: "Gaming" }
+    - { slug: "buerostuhl", title: "Bürostuhl", keyword: "bester Bürostuhl", category: "Büro" }
+    - { slug: "hoehenverstellbarer-schreibtisch", title: "Höhenverstellbarer Schreibtisch", keyword: "bester höhenverstellbarer Schreibtisch", category: "Büro" }
+    - { slug: "actioncam", title: "Actioncam", keyword: "beste Actioncam", category: "Kamera" }
+    - { slug: "drohne", title: "Drohne", keyword: "beste Drohne", category: "Kamera" }
+    - { slug: "systemkamera", title: "Systemkamera", keyword: "beste Systemkamera", category: "Kamera" }
+    - { slug: "dashcam", title: "Dashcam", keyword: "beste Dashcam", category: "Auto" }
+    - { slug: "navi", title: "Navigationsgerät", keyword: "bestes Navi", category: "Auto" }
+    - { slug: "handyhalterung-auto", title: "Handyhalterung fürs Auto", keyword: "beste Handyhalterung Auto", category: "Auto" }
+    - { slug: "starthilfe-powerbank", title: "Starthilfe-Powerbank", keyword: "beste Starthilfe Powerbank", category: "Auto" }
+    - { slug: "kompressor-auto", title: "Akku-Kompressor fürs Auto", keyword: "bester Akku Kompressor", category: "Auto" }
+    - { slug: "e-bike", title: "E-Bike", keyword: "bestes E-Bike", category: "Mobilität" }
+    - { slug: "e-scooter", title: "E-Scooter", keyword: "bester E-Scooter", category: "Mobilität" }
+    - { slug: "fahrradschloss", title: "Fahrradschloss", keyword: "bestes Fahrradschloss", category: "Fahrrad" }
+    - { slug: "fahrradlicht", title: "Fahrradlicht", keyword: "bestes Fahrradlicht", category: "Fahrrad" }
+    - { slug: "fahrradhelm", title: "Fahrradhelm", keyword: "bester Fahrradhelm", category: "Fahrrad" }
+    - { slug: "gps-tracker", title: "GPS-Tracker und Tag", keyword: "bester GPS Tracker", category: "Zubehör" }
+    - { slug: "smart-speaker", title: "Smart Speaker", keyword: "bester Smart Speaker", category: "Smart Home" }
+    - { slug: "smarte-steckdose", title: "Smarte Steckdose", keyword: "beste smarte Steckdose", category: "Smart Home" }
+    - { slug: "smarte-gluehbirne", title: "Smarte Glühbirne", keyword: "beste smarte Glühbirne", category: "Smart Home" }
+    - { slug: "video-tuerklingel", title: "Video-Türklingel", keyword: "beste Video Türklingel", category: "Smart Home" }
+    - { slug: "smart-lock", title: "Smartes Türschloss", keyword: "bestes smartes Türschloss", category: "Smart Home" }
+    - { slug: "rauchmelder", title: "Rauchmelder", keyword: "bester Rauchmelder", category: "Smart Home" }
+    - { slug: "wischroboter", title: "Saugroboter mit Wischfunktion", keyword: "bester Saugroboter mit Wischfunktion", category: "Haushalt" }
+    - { slug: "akku-staubsauger", title: "Akku-Staubsauger", keyword: "bester Akku Staubsauger", category: "Haushalt" }
+    - { slug: "nass-trockensauger", title: "Nass-Trockensauger", keyword: "bester Nass Trockensauger", category: "Haushalt" }
+    - { slug: "waschsauger", title: "Waschsauger", keyword: "bester Waschsauger", category: "Haushalt" }
+    - { slug: "dampfreiniger", title: "Dampfreiniger", keyword: "bester Dampfreiniger", category: "Haushalt" }
+    - { slug: "fensterputzroboter", title: "Fenstersauger", keyword: "bester Fenstersauger", category: "Haushalt" }
+    - { slug: "luftreiniger", title: "Luftreiniger", keyword: "bester Luftreiniger", category: "Haushalt" }
+    - { slug: "luftentfeuchter", title: "Luftentfeuchter", keyword: "bester Luftentfeuchter", category: "Haushalt" }
+    - { slug: "luftbefeuchter", title: "Luftbefeuchter", keyword: "bester Luftbefeuchter", category: "Haushalt" }
+    - { slug: "ventilator", title: "Ventilator", keyword: "bester Ventilator", category: "Haushalt" }
+    - { slug: "mobile-klimaanlage", title: "Mobile Klimaanlage", keyword: "beste mobile Klimaanlage", category: "Haushalt" }
+    - { slug: "heizluefter", title: "Heizlüfter", keyword: "bester Heizlüfter", category: "Haushalt" }
+    - { slug: "waschmaschine", title: "Waschmaschine", keyword: "beste Waschmaschine", category: "Haushalt" }
+    - { slug: "waeschetrockner", title: "Wäschetrockner", keyword: "bester Wäschetrockner", category: "Haushalt" }
+    - { slug: "buegeleisen", title: "Dampfbügeleisen", keyword: "bestes Dampfbügeleisen", category: "Haushalt" }
+    - { slug: "heissluftfritteuse", title: "Heißluftfritteuse", keyword: "beste Heißluftfritteuse", category: "Küche" }
+    - { slug: "kaffeevollautomat", title: "Kaffeevollautomat", keyword: "bester Kaffeevollautomat", category: "Küche" }
+    - { slug: "siebtraeger", title: "Siebträgermaschine", keyword: "beste Siebträgermaschine", category: "Küche" }
+    - { slug: "kapselmaschine", title: "Kapselmaschine", keyword: "beste Kapselmaschine", category: "Küche" }
+    - { slug: "milchaufschaeumer", title: "Milchaufschäumer", keyword: "bester Milchaufschäumer", category: "Küche" }
+    - { slug: "wasserkocher", title: "Wasserkocher", keyword: "bester Wasserkocher", category: "Küche" }
+    - { slug: "toaster", title: "Toaster", keyword: "bester Toaster", category: "Küche" }
+    - { slug: "mixer", title: "Standmixer", keyword: "bester Standmixer", category: "Küche" }
+    - { slug: "stabmixer", title: "Stabmixer", keyword: "bester Stabmixer", category: "Küche" }
+    - { slug: "kuechenmaschine", title: "Küchenmaschine", keyword: "beste Küchenmaschine", category: "Küche" }
+    - { slug: "multikocher", title: "Multikocher", keyword: "bester Multikocher", category: "Küche" }
+    - { slug: "mikrowelle", title: "Mikrowelle", keyword: "beste Mikrowelle", category: "Küche" }
+    - { slug: "kontaktgrill", title: "Kontaktgrill", keyword: "bester Kontaktgrill", category: "Küche" }
+    - { slug: "waffeleisen", title: "Waffeleisen", keyword: "bestes Waffeleisen", category: "Küche" }
+    - { slug: "vakuumierer", title: "Vakuumierer", keyword: "bester Vakuumierer", category: "Küche" }
+    - { slug: "wassersprudler", title: "Wassersprudler", keyword: "bester Wassersprudler", category: "Küche" }
+    - { slug: "pfannenset", title: "Pfanne", keyword: "beste Pfanne", category: "Küche" }
+    - { slug: "messerset", title: "Küchenmesser", keyword: "bestes Küchenmesser", category: "Küche" }
+    - { slug: "elektrische-zahnbuerste", title: "Elektrische Zahnbürste", keyword: "beste elektrische Zahnbürste", category: "Körperpflege" }
+    - { slug: "munddusche", title: "Munddusche", keyword: "beste Munddusche", category: "Körperpflege" }
+    - { slug: "rasierer", title: "Elektrorasierer", keyword: "bester Elektrorasierer", category: "Körperpflege" }
+    - { slug: "haarschneider", title: "Haarschneider", keyword: "bester Haarschneider", category: "Körperpflege" }
+    - { slug: "foehn", title: "Föhn", keyword: "bester Föhn", category: "Körperpflege" }
+    - { slug: "glaetteisen", title: "Glätteisen", keyword: "bestes Glätteisen", category: "Körperpflege" }
+    - { slug: "personenwaage", title: "Körperfettwaage", keyword: "beste Körperfettwaage", category: "Körperpflege" }
+    - { slug: "massagepistole", title: "Massagepistole", keyword: "beste Massagepistole", category: "Sport" }
+    - { slug: "laufband", title: "Laufband", keyword: "bestes Laufband", category: "Sport" }
+    - { slug: "heimtrainer", title: "Heimtrainer", keyword: "bester Heimtrainer", category: "Sport" }
+    - { slug: "rudergeraet", title: "Rudergerät", keyword: "bestes Rudergerät", category: "Sport" }
+    - { slug: "yogamatte", title: "Yogamatte", keyword: "beste Yogamatte", category: "Sport" }
+    - { slug: "kurzhantel", title: "Verstellbare Kurzhanteln", keyword: "beste verstellbare Kurzhanteln", category: "Sport" }
+    - { slug: "sportkopfhoerer", title: "Sportkopfhörer", keyword: "beste Sportkopfhörer", category: "Audio" }
+    - { slug: "rasenmaeher-roboter", title: "Mähroboter", keyword: "bester Mähroboter", category: "Garten" }
+    - { slug: "akku-rasenmaeher", title: "Akku-Rasenmäher", keyword: "bester Akku Rasenmäher", category: "Garten" }
+    - { slug: "hochdruckreiniger", title: "Hochdruckreiniger", keyword: "bester Hochdruckreiniger", category: "Garten" }
+    - { slug: "heckenschere", title: "Akku-Heckenschere", keyword: "beste Akku Heckenschere", category: "Garten" }
+    - { slug: "laubblaeser", title: "Laubbläser", keyword: "bester Laubbläser", category: "Garten" }
+    - { slug: "gartenschlauch", title: "Gartenschlauch", keyword: "bester Gartenschlauch", category: "Garten" }
+    - { slug: "bewaesserungscomputer", title: "Bewässerungscomputer", keyword: "bester Bewässerungscomputer", category: "Garten" }
+    - { slug: "gasgrill", title: "Gasgrill", keyword: "bester Gasgrill", category: "Garten" }
+    - { slug: "elektrogrill", title: "Elektrogrill", keyword: "bester Elektrogrill", category: "Garten" }
+    - { slug: "powerstation", title: "Powerstation", keyword: "beste Powerstation", category: "Energie" }
+    - { slug: "solarpanel-faltbar", title: "Faltbares Solarpanel", keyword: "bestes faltbares Solarpanel", category: "Energie" }
+    - { slug: "stromspeicher-balkon", title: "Speicher fürs Balkonkraftwerk", keyword: "bester Speicher für Balkonkraftwerk", category: "Energie" }
+    - { slug: "schlagbohrmaschine", title: "Schlagbohrmaschine", keyword: "beste Schlagbohrmaschine", category: "Werkzeug" }
+    - { slug: "akku-winkelschleifer", title: "Akku-Winkelschleifer", keyword: "bester Akku Winkelschleifer", category: "Werkzeug" }
+    - { slug: "stichsaege", title: "Stichsäge", keyword: "beste Stichsäge", category: "Werkzeug" }
+    - { slug: "werkzeugkoffer", title: "Werkzeugkoffer", keyword: "bester Werkzeugkoffer", category: "Werkzeug" }
+    - { slug: "laser-entfernungsmesser", title: "Laser-Entfernungsmesser", keyword: "bester Laser Entfernungsmesser", category: "Werkzeug" }
+    - { slug: "kreuzlinienlaser", title: "Kreuzlinienlaser", keyword: "bester Kreuzlinienlaser", category: "Werkzeug" }
+    - { slug: "babyphone", title: "Babyphone", keyword: "bestes Babyphone", category: "Familie" }
+    - { slug: "kinder-tablet", title: "Tablet für Kinder", keyword: "bestes Tablet für Kinder", category: "Familie" }
+    - { slug: "kinder-smartwatch", title: "Kinder-Smartwatch", keyword: "beste Kinder Smartwatch", category: "Familie" }
+    - { slug: "kopfhoerer-kinder", title: "Kinderkopfhörer", keyword: "beste Kinderkopfhörer", category: "Familie" }
+    - { slug: "katzenklo-selbstreinigend", title: "Selbstreinigende Katzentoilette", keyword: "beste selbstreinigende Katzentoilette", category: "Haustier" }
+    - { slug: "futterautomat", title: "Futterautomat", keyword: "bester Futterautomat", category: "Haustier" }
+    - { slug: "koffer", title: "Koffer", keyword: "bester Koffer", category: "Reise" }
+    - { slug: "reiseadapter", title: "Reiseadapter", keyword: "bester Reiseadapter", category: "Reise" }
+    - { slug: "rucksack-laptop", title: "Laptop-Rucksack", keyword: "bester Laptop Rucksack", category: "Reise" }
 
 # Besucherzählung ohne Cookies: Cloudflare Web Analytics (Seitenaufrufe, Herkunft, beliebte Seiten; keine Profile).
 # Der Token ist öffentlich (steht im Seitenquelltext). Leer lassen = keine Zählung. Auswertung: Cloudflare -> Web analytics.

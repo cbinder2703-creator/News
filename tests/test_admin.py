@@ -21,6 +21,7 @@ def cfg():
     c.site_url = "https://news.example"
     c.review = True
     c.guides_enabled = True
+    c.guides_per_run, c.guides_auto_topics = 1, False
     return c
 
 

@@ -47,6 +47,8 @@ class Config:
     commerce: bool = False
     guides_enabled: bool = False
     guides_per_run: int = 1
+    guides_auto_topics: bool = True
+    guides_refresh_days: int = 120
     guide_topics: list[dict] = field(default_factory=list)
     admin_api_url: str = ""
     show_sources: bool = True
@@ -105,6 +107,8 @@ def load_config(path: str | Path = "config.yaml") -> Config:
         commerce=bool(ed.get("kaufbezug", False)),
         guides_enabled=bool(gd.get("enabled", False)),
         guides_per_run=int(gd.get("per_run", 1)),
+        guides_auto_topics=bool(gd.get("auto_topics", True)),
+        guides_refresh_days=int(gd.get("refresh_days", 120)),
         guide_topics=[t for t in (gd.get("topics") or []) if t.get("slug") and t.get("title")],
         show_sources=bool(ed.get("show_sources", True)),
         show_video=bool(ed.get("show_video", False)),

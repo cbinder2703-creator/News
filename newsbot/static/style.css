@@ -392,3 +392,22 @@ a.admin-row-title:hover{text-decoration:underline;text-decoration-color:var(--ac
 .photo-frame{overflow:hidden;border-radius:var(--radius);transform:translateZ(0)}
 .nav{scrollbar-width:none}.nav::-webkit-scrollbar{display:none}
 .buybar-name{flex:1 1 auto}
+
+/* Bestenlisten: Empfehlungen mit Kaufknopf */
+.best-strip{margin-top:56px}
+.picks{margin:40px 0 8px}
+.picks>h2{margin:0 0 18px}
+.picks ol{list-style:none;padding:0;margin:0;display:grid;gap:16px;counter-reset:none}
+.pick{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;padding:22px 24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);transition:border-color .2s,box-shadow .2s,transform .2s}
+.pick:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:0 14px 34px -18px rgba(0,0,0,.28);transform:translateY(-2px)}
+.pick:first-child{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.pick-num{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--accent);color:#fff;font-weight:800;font-size:20px}
+.pick:not(:first-child) .pick-num{background:var(--canvas);color:var(--ink)}
+.pick-for{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--accent-ink)}
+.pick h3{margin:4px 0 8px;font-size:22px;line-height:1.25}
+.pick p{margin:0 0 10px;font-size:17px;line-height:1.6}
+.pick-hl{list-style:none;padding:0;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px}
+.pick-hl li{margin:0;padding:5px 11px;border-radius:999px;background:var(--canvas);font-size:14px;font-weight:600;color:var(--muted)}
+.picks .shop-note{margin-top:16px}
+@media (max-width:600px){.pick{grid-template-columns:1fr;padding:18px}.pick-num{width:36px;height:36px;font-size:17px;border-radius:11px}.pick .buy{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){.pick,.pick:hover{transition:none;transform:none}}

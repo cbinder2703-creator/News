@@ -47,10 +47,15 @@
 <div class="more-wrap"><button type="button" id="more" class="more-btn" hidden>Mehr Beiträge anzeigen</button></div>
 {% endif %}
 {% if guides %}
-<section class="guide-strip" aria-label="Kaufberater">
-  <h2>Kaufberater</h2>
-  <p>Worauf es beim Kauf ankommt, verständlich erklärt.</p>
-  <ul>{% for g in guides %}<li><a href="{{ base }}/kaufberater/{{ g.slug }}/">{{ g.topic.title }}</a></li>{% endfor %}</ul>
+<section class="best-strip" aria-label="Bestenlisten">
+  <div class="section-head"><h2>Neue Bestenlisten</h2><a href="{{ base }}/kaufberater/">Alle Bestenlisten →</a></div>
+  <div class="grid">{% for g in guides %}
+    <a class="card" href="{{ base }}/kaufberater/{{ g.slug }}/">
+      <div class="card-img">{{ guide_image(g) }}</div>
+      <div class="meta"><span class="pricetag" data-r="kaufberater">{% if g.article.picks %}Bestenliste{% else %}Kaufberater{% endif %}</span></div>
+      <h3>{{ g.article.headline }}</h3>
+    </a>{% endfor %}
+  </div>
 </section>
 {% endif %}
 {% endblock %}

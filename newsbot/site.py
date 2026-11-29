@@ -106,7 +106,24 @@ def image_html(rec: dict, base: str, hero: bool = False, eager: bool = False, si
                  "thumb hero" if hero else "thumb")
 
 
-def guide_image_html(g: dict) -> Markup:
+def photo_variants(photo: Path, media_dir: Path, name: str) -> None:
+    """Foto in 1200 und 640 Pixel Breite sowie zugeschnitten auf 1:1 und 4:3 (Google empfiehlt mehrere Formate)."""
+    media_dir.mkdir(parents=True, exist_ok=True)
+    shutil.copy(photo, media_dir / f"{name}.jpg")
+    img = Image.open(photo).convert("RGB")
+    small = img.copy()
+    small.thumbnail((640, 640))
+    small.save(media_dir / f"{name}-640.jpg", "JPEG", quality=80, optimize=True, progressive=True)
+    w, h = img.size
+    for suffix, cw in (("1x1", h), ("4x3", h * 4 // 3)):
+        left = max(0, (w - cw) // 2)
+        img.crop((left, 0, left + min(cw, w), h)).save(media_dir / f"{name}-{suffix}.jpg", "JPEG", quality=82,
+                                                        optimize=True, progressive=True)
+
+
+def guide_image_html(g: dict, base: str = "", hero: bool = False) -> Markup:
+    if g.get("has_photo"):
+        return image_html(g, base, hero=hero)
     return thumb(f"{g['topic'].get('title', '')} {g['topic'].get('keyword', '')} {g['topic'].get('category', '')}",
                  "Kaufberater", "", "thumb")
 
@@ -129,6 +146,7 @@ def build_site(cfg: Config, records: list[dict], out: Path, audio_dir: Path | No
     (out / ".nojekyll").write_text("")
 
     guides = [g for g in (guides or []) if g.get("article")]  # nur freigegebene Fassungen
+    guides.sort(key=lambda g: g.get("updated_at") or g.get("created_at") or "", reverse=True)  # neueste zuerst
     guide_by_slug = {g["slug"]: g for g in guides}
     categories: dict[str, dict] = {}
     for rec in records:
@@ -143,7 +161,7 @@ def build_site(cfg: Config, records: list[dict], out: Path, audio_dir: Path | No
                        de_date=de_date, de_day=de_day, rfc822=rfc822, tagslug=lambda t: slugify(t or "", 30))
     css_version = hashlib.sha1(b"".join((PKG / "static" / n).read_bytes() for n in ("style.css", "admin.js", "contact.js", "theme.js", "site.js"))).hexdigest()[:10]
     env.globals.update(image_for=lambda rec, hero=False, eager=False, sizes="": image_html(rec, cfg.base_path, hero, eager, sizes),
-                       guide_image=guide_image_html, cfg=cfg, base=cfg.base_path, asset_v=css_version, year=datetime.now().year, has_guides=bool(guides),
+                       guide_image=lambda g, hero=False: guide_image_html(g, cfg.base_path, hero), cfg=cfg, base=cfg.base_path, asset_v=css_version, year=datetime.now().year, has_guides=bool(guides),
                        affiliate_on=bool(active_programs(cfg)), amazon_on=has_amazon(cfg))
 
     rubrik_pages = []
@@ -161,16 +179,7 @@ def build_site(cfg: Config, records: list[dict], out: Path, audio_dir: Path | No
         rec["has_photo"] = bool(photo and photo.exists() and rec.get("photo"))
         if rec["has_photo"]:
             name = rec["photo_file"] = rec["slug"]  # sprechender Dateiname hilft der Bildersuche
-            shutil.copy(photo, media_dir / f"{name}.jpg")
-            img = Image.open(photo).convert("RGB")
-            small = img.copy()
-            small.thumbnail((640, 640))
-            small.save(media_dir / f"{name}-640.jpg", "JPEG", quality=80, optimize=True, progressive=True)
-            w, h = img.size  # Google empfiehlt Titelbilder zusätzlich in 1:1 und 4:3
-            for suffix, cw in (("1x1", h), ("4x3", h * 4 // 3)):
-                left = max(0, (w - cw) // 2)
-                img.crop((left, 0, left + min(cw, w), h)).save(media_dir / f"{name}-{suffix}.jpg", "JPEG", quality=82,
-                                                                optimize=True, progressive=True)
+            photo_variants(photo, media_dir, name)
         rec["has_video"] = False
         if n < cfg.videos_for_recent:
             target = media_dir / "video.mp4"
@@ -205,13 +214,23 @@ def build_site(cfg: Config, records: list[dict], out: Path, audio_dir: Path | No
 
     for g in guides:
         a = g["article"]
+        photo = photos_dir / f"{g['id']}.jpg" if photos_dir else None
+        g["has_photo"] = bool(photo and photo.exists() and g.get("photo"))
+        if g["has_photo"]:
+            g["photo_file"] = f"beste-{g['slug']}" if not g["slug"].startswith("beste") else g["slug"]
+            photo_variants(photo, out / "media" / g["id"], g["photo_file"])
+        picks = [{**p, "links": (build_shop_boxes(cfg, [{"label": p["name"], "query": p["query"]}]) or [{}])[0].get("links", [])}
+                 for p in a.get("picks", [])]
         make_cards(a["headline"], "Kaufberater", "Kaufberater  ·  KI-unterstützt", cfg.brand_name, cfg.accent,
                    g["topic"].get("category") or g["slug"], out / "media" / g["id"])
         news = [r for r in records if r["article"].get("guide") == g["slug"]][:6]
         crumbs = [("Start", "/"), ("Kaufberater", "/kaufberater/"), (g["topic"]["title"], f"/kaufberater/{g['slug']}/")]
         _write(out / "kaufberater" / g["slug"] / "index.html", env.get_template("guide.html").render(
             g=g, a=a, title=a.get("seo_title") or a["headline"], news=news, crumbs=crumbs,
-            crumbs_ld=breadcrumb_ld(cfg, crumbs), shop=build_shop_boxes(cfg, a.get("shopping", []))))
+            crumbs_ld=breadcrumb_ld(cfg, crumbs), shop=build_shop_boxes(cfg, a.get("shopping", [])), picks=picks,
+            picks_ld={"@context": "https://schema.org", "@type": "ItemList", "name": a["headline"],
+                      "itemListElement": [{"@type": "ListItem", "position": n, "name": p["name"]}
+                                          for n, p in enumerate(picks, 1)]} if picks else None))
 
     render = lambda tpl, path, **kw: _write(out / path, env.get_template(tpl).render(**kw))  # noqa: E731
     cats = sorted(categories.values(), key=lambda c: -len(c["records"]))
@@ -219,9 +238,9 @@ def build_site(cfg: Config, records: list[dict], out: Path, audio_dir: Path | No
         c["indexable"] = len(c["records"]) >= MIN_TOPIC_POSTS
     render("index.html", "index.html", records=records, guides=guides[:6], cats=cats[:8], title=cfg.brand_name)
     if guides:
-        render("guides.html", "kaufberater/index.html", guides=guides, title="Kaufberater: worauf du beim Kauf achten solltest",
+        render("guides.html", "kaufberater/index.html", guides=guides, title="Bestenlisten und Kaufberater: die besten Modelle",
                canonical="/kaufberater/", list_ld=list_ld(cfg, [], "/kaufberater/", "Kaufberater", guides),
-               desc=f"Kaufberater von {cfg.brand_name}: So findest du die passende Powerbank, den richtigen Saugroboter, Fernseher und mehr. Verständlich erklärt.")
+               desc=f"Bestenlisten von {cfg.brand_name}: die besten Powerbanks, Saugroboter, Kopfhörer und mehr, mit Empfehlungen für jeden Bedarf und Kaufberatung.")
     render("topics.html", "thema/index.html", cats=cats, title="Alle Themen", canonical="/thema/",
            desc=f"Alle Themen bei {cfg.brand_name}: Technik-Deals, Neuheiten und Kaufberatung, sortiert nach Bereichen.")
     for cat in cats:

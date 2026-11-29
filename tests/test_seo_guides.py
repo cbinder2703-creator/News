@@ -25,6 +25,7 @@ def cfg():
     c.videos_for_recent = 0  # hier geht es nicht um Videos
     c.guide_topics = [{"slug": "saugroboter", "title": "Saugroboter", "keyword": "Saugroboter kaufen", "category": "Smart Home"},
                       {"slug": "powerbank", "title": "Powerbank", "keyword": "Powerbank kaufen"}]
+    c.guides_auto_topics = False  # eigener Test
     return c
 
 
@@ -141,3 +142,59 @@ def test_guides_go_live_directly_in_auto_mode(cfg, tmp_path):
     cfg.guides_per_run = 1
     (g,) = pipeline.generate_guides(cfg, store, StubGuideWriter())
     assert g["article"] and g["draft"] is None
+
+
+def test_bestenliste_shows_picks_with_amazon_links_and_item_list(cfg, tmp_path):
+    store = Store(tmp_path / "d")
+    cfg.guides_per_run = 1
+    pipeline.generate_guides(cfg, store, StubGuideWriter())
+    out = pipeline.build(cfg, store, tmp_path / "public")
+    page = (out / "kaufberater" / "saugroboter" / "index.html").read_text(encoding="utf-8")
+    assert "Unsere Empfehlungen" in page and "Beispielmarke Saugroboter One" in page and ">Bestenliste<" in page
+    assert "amazon.de/s?k=Beispielmarke+Saugroboter+One&amp;tag=" in page and 'rel="sponsored nofollow noopener"' in page
+    assert "nicht in einem eigenen Test" in page and "Affiliate-Link (Werbung)" in page
+    lists = [b for b in ld_blocks(page) if b["@type"] == "ItemList"]
+    assert lists and lists[0]["itemListElement"][0] == {"@type": "ListItem", "position": 1,
+                                                         "name": "Beispielmarke Saugroboter One"}
+    assert "Neue Bestenlisten" in (out / "index.html").read_text(encoding="utf-8")
+
+
+def test_guide_order_old_format_first_then_new_topics_then_auto_topics(cfg, tmp_path):
+    store = Store(tmp_path / "d")
+    store.save_guide({"id": "kb-powerbank", "slug": "powerbank", "created_at": "2026-11-20T00:00:00+00:00",
+                      "topic": cfg.guide_topics[1], "article": {"headline": "Alt", "meta_description": "m", "intro": "i",
+                                                                  "sections": [], "criteria": []}, "draft": None})
+    cfg.guides_per_run = 1
+    (first,) = pipeline.generate_guides(cfg, store, StubGuideWriter())
+    assert first["slug"] == "powerbank" and first["article"]["picks"]  # alte Fassung ohne Empfehlungen zuerst
+    (second,) = pipeline.generate_guides(cfg, store, StubGuideWriter())
+    assert second["slug"] == "saugroboter"
+    assert pipeline.generate_guides(cfg, store, StubGuideWriter()) == []  # ohne auto_topics ist Schluss
+
+    cfg.guides_auto_topics = True
+    (third,) = pipeline.generate_guides(cfg, store, StubGuideWriter())
+    assert third["slug"] == "beispiel-thema-1"
+    extra = store.extra_topics()
+    assert len(extra) == 20 and all(t["auto"] for t in extra)
+    assert {t["slug"] for t in pipeline.all_topics(load_config(ROOT / "config.yaml"), store)} >= {"beispiel-thema-2"}
+
+
+def test_stale_guides_are_refreshed(cfg, tmp_path):
+    store = Store(tmp_path / "d")
+    cfg.guides_per_run = 2
+    pipeline.generate_guides(cfg, store, StubGuideWriter())
+    g = store.guide("powerbank")
+    g["created_at"] = g["updated_at"] = "2026-01-01T00:00:00+00:00"
+    store.save_guide(g)
+    cfg.guides_refresh_days = 120
+    done = pipeline.generate_guides(cfg, store, StubGuideWriter())
+    assert [d["slug"] for d in done] == ["powerbank"]
+
+
+def test_clean_topics_rejects_bad_and_duplicate_slugs():
+    from newsbot.guides import clean_topics
+    have = [{"slug": "powerbank", "title": "Powerbank"}]
+    ideas = [{"slug": "powerbank", "title": "X"}, {"slug": "Böse Adresse", "title": "Y"}, {"slug": "neu", "title": "powerbank"},
+             {"slug": "kaffeemuehle", "title": "Kaffeemühle", "keyword": "beste Kaffeemühle", "category": "Küche"},
+             {"slug": "kaffeemuehle", "title": "Kaffeemühle 2"}]
+    assert [t["slug"] for t in clean_topics(ideas, have)] == ["kaffeemuehle"]

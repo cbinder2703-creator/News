@@ -1,14 +1,14 @@
 {% extends "base.html" %}
 {% block main %}
-<header class="page-head"><h1>Kaufberater</h1>
-<p>Du willst ein neues Gerät kaufen und weißt nicht, worauf es ankommt? Unsere Kaufberater erklären in einfachen Worten,
-welche Arten es gibt, für wen sich welches Modell lohnt und welche Angaben wirklich zählen. Dazu findest du Antworten auf die
-häufigsten Fragen und die aktuellen Deals zum Thema. So triffst du deine Wahl in Ruhe und mit gutem Gefühl.</p></header>
+<header class="page-head"><h1>Bestenlisten und Kaufberater</h1>
+<p>Du willst ein neues Gerät kaufen und suchst das passende Modell? In unseren Bestenlisten findest du konkrete Empfehlungen
+für jeden Bedarf, von Preis-Leistung bis Profi. Dazu erklären wir in einfachen Worten, worauf es beim Kauf ankommt, und
+beantworten die häufigsten Fragen. So triffst du deine Wahl schnell und mit gutem Gefühl.</p></header>
 <div class="grid">
 {% for g in guides %}
   <a class="card" href="{{ base }}/kaufberater/{{ g.slug }}/">
     {{ guide_image(g) }}
-    <div class="meta"><span class="pricetag" data-r="kaufberater">Kaufberater</span><time datetime="{{ g.updated_at or g.created_at }}">{{ (g.updated_at or g.created_at) | de_day }}</time></div>
+    <div class="meta"><span class="pricetag" data-r="kaufberater">{% if g.article.picks %}Bestenliste{% else %}Kaufberater{% endif %}</span><time datetime="{{ g.updated_at or g.created_at }}">{{ (g.updated_at or g.created_at) | de_day }}</time></div>
     <h3>{{ g.article.headline }}</h3>
     <p>{{ g.article.meta_description }}</p>
   </a>

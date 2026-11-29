@@ -23,7 +23,7 @@
       io.observe(n);
     });
   }
-  reveal(document.querySelectorAll(".section-head, .guide-strip, .post > h2, .post > p:not(.lead-text), .verdict, .shop, .faq, .guide-box, .related li, .topics li, .page-head"));
+  reveal(document.querySelectorAll(".section-head, .guide-strip, .post > h2, .post > p:not(.lead-text), .verdict, .shop, .faq, .guide-box, .related li, .topics li, .page-head, .pick"));
   reveal(document.querySelectorAll(".keypoints li"));
 
   // --- Kopfzeile bekommt beim Scrollen einen Schatten

@@ -293,4 +293,16 @@ def backfill(store: Store, pexels_key: str | None = None, client=None, model: st
     for rec in store.all():
         if rec["status"] in ("draft", "live", "held") and not (rec.get("photo") and store.photo_path(rec["id"]).exists()):
             done += add_photo(store, rec, pexels_key, client, model, http, pixabay_key)
+    used = {str(r["photo"]["id"]) for r in store.all() + store.guides() if r.get("photo")}
+    for g in store.guides():  # Bestenlisten/Kaufberater
+        if not g.get("article") or (g.get("photo") and store.photo_path(g["id"]).exists()):
+            continue
+        meta = find_photo(g, store.photo_path(g["id"]), used, pexels_key, client, model, http, pixabay_key)
+        if meta is None:
+            continue
+        g["photo"] = meta
+        store.save_guide(g)
+        used.add(str(meta["id"]))
+        done += 1
+        log.info("Foto für %s: %s (%s, %s)", g["id"], meta["query"], meta["source"], meta["license"])
     return done

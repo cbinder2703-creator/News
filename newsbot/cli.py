@@ -73,6 +73,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     store = Store(args.data)
+    cfg.guide_topics = pipeline.all_topics(cfg, store)  # plus die von der KI vorgeschlagenen Bestenlisten-Themen
     if args.command in ("generate", "run"):
         if not os.environ.get("ANTHROPIC_API_KEY"):
             print("ANTHROPIC_API_KEY fehlt (siehe .env.example). Zum Ausprobieren: python -m newsbot demo", file=sys.stderr)

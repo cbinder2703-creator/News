@@ -29,7 +29,7 @@
   <a class="brand" href="{{ base }}/"><img class="logo" src="{{ base }}/static/logo.svg" width="34" height="34" alt="">{{ cfg.brand_name }}</a>
   <nav class="nav" aria-label="Hauptnavigation">
     {% for rp in rubrik_nav %}<a href="{{ base }}/{{ rp.slug }}/">{{ rp.name }}</a>{% endfor %}
-    {% if has_guides %}<a href="{{ base }}/kaufberater/">Kaufberater</a>{% endif %}
+    {% if has_guides %}<a href="{{ base }}/kaufberater/">Bestenlisten</a>{% endif %}
     <a href="{{ base }}/thema/">Themen</a>
   </nav>
   <button class="theme-toggle" type="button" aria-label="Dunkles Design einschalten">
