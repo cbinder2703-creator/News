@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T11:18:18+00:00",
+ "updated_at": "2026-12-05T17:18:30+00:00",
  "live": [
   {
    "id": "b9e87db750",
@@ -106,14 +106,6 @@
    "teaser": "Der Amazon Ember QLED Fire TV mit 55 Zoll, 4K und Alexa kostet 429,99 statt 799,99 Euro und macht Filme, Serien und Gaming zum Erlebnis."
   },
   {
-   "id": "58c6a986a7",
-   "slug": "heizkoerperthermostat-ohne-cloud-58c6a9",
-   "created_at": "2026-11-27T20:06:21+00:00",
-   "rubrik": "Ratgeber",
-   "headline": "Heizkörperthermostate ohne Cloud ab 30 Euro: Smart heizen zum Black Friday",
-   "teaser": "Smarte Heizkörperthermostate gibt es ab 30 Euro (Stand 27.11.), fast alle laufen ohne Cloud. So findest du das Modell, das zu dir passt."
-  },
-  {
    "id": "f063dcc3d7",
    "slug": "kodak-slidetag-f063dc",
    "created_at": "2026-11-27T20:06:21+00:00",
@@ -130,12 +122,12 @@
    "teaser": "Puls, Schlaf und Schritte im Blick, ohne Sportuhr-Preis: Die leichte Redmi Watch 6 Active kostet rund 40 Euro (Stand 27.11.)."
   },
   {
-   "id": "7f03945821",
-   "slug": "anker-laptop-powerbank-a1695-7f0394",
-   "created_at": "2026-11-27T19:31:28+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Anker Powerbank A1695: 165 Watt, Display und zwei Kabel unter 75 Euro",
-   "teaser": "Die Anker Laptop Powerbank A1695 bringt 165 Watt, Display und zwei Kabel mit und kostet am Black Friday bei Amazon unter 75 Euro (Stand 27.11.)."
+   "id": "58c6a986a7",
+   "slug": "heizkoerperthermostat-ohne-cloud-58c6a9",
+   "created_at": "2026-11-27T20:06:21+00:00",
+   "rubrik": "Ratgeber",
+   "headline": "Heizkörperthermostate ohne Cloud ab 30 Euro: Smart heizen zum Black Friday",
+   "teaser": "Smarte Heizkörperthermostate gibt es ab 30 Euro (Stand 27.11.), fast alle laufen ohne Cloud. So findest du das Modell, das zu dir passt."
   },
   {
    "id": "b5cfd69a67",
@@ -154,6 +146,14 @@
    "teaser": "Der mobile Fotodrucker Canon Zoemini 2 bringt deine Handy-Bilder aufs Papier und kostet bei Amazon zum Black Friday 69 Euro (Stand 26.11.)."
   },
   {
+   "id": "6ed17f52c6",
+   "slug": "balkonkraftwerk-mit-speicher-6ed17f",
+   "created_at": "2026-11-27T19:31:28+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Balkonkraftwerk mit Speicher: Solakon-Sets ab 689,99 Euro",
+   "teaser": "Sonnenstrom tagsüber ernten, abends nutzen: Die Black-Friday-Sets von Solakon bringen Module und Speicher zusammen, dazu gibt es Sets von Kleines Kraftwerk."
+  },
+  {
    "id": "371fcfc5c9",
    "slug": "logitech-g02-hero-371fcf",
    "created_at": "2026-11-27T19:31:28+00:00",
@@ -162,20 +162,20 @@
    "teaser": "Präzision und viele Tasten zum kleinen Preis: Die Logitech G02 HERO kostet am Black Friday bei Amazon 26,98 Euro (Stand 27.11.)."
   },
   {
+   "id": "7f03945821",
+   "slug": "anker-laptop-powerbank-a1695-7f0394",
+   "created_at": "2026-11-27T19:31:28+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Anker Powerbank A1695: 165 Watt, Display und zwei Kabel unter 75 Euro",
+   "teaser": "Die Anker Laptop Powerbank A1695 bringt 165 Watt, Display und zwei Kabel mit und kostet am Black Friday bei Amazon unter 75 Euro (Stand 27.11.)."
+  },
+  {
    "id": "08925ec0b8",
    "slug": "ueberwachungskamera-unter-20-euro-08925e",
    "created_at": "2026-11-27T19:31:28+00:00",
    "rubrik": "Deal-Check",
    "headline": "Schwenkbare Überwachungskamera unter 20 Euro: Full-HD und Nachtsicht",
    "teaser": "Eine schwenkbare Innenkamera mit Full-HD, Nachtsicht und Alexa-Unterstützung gibt es am Black Friday bei Amazon für unter 20 Euro."
-  },
-  {
-   "id": "6ed17f52c6",
-   "slug": "balkonkraftwerk-mit-speicher-6ed17f",
-   "created_at": "2026-11-27T19:31:28+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Balkonkraftwerk mit Speicher: Solakon-Sets ab 689,99 Euro",
-   "teaser": "Sonnenstrom tagsüber ernten, abends nutzen: Die Black-Friday-Sets von Solakon bringen Module und Speicher zusammen, dazu gibt es Sets von Kleines Kraftwerk."
   },
   {
    "id": "d62951ed54",
@@ -226,20 +226,20 @@
    "teaser": "Die Coros Vertix 4 vereint AMOLED-Display, schnelle Karten, Taschenlampe und einen Akku, der einen Monat halten soll: ein Traum für alle Outdoor-Fans."
   },
   {
-   "id": "681887a749",
-   "slug": "odyssey-g6-1100-hertz-681887",
-   "created_at": "2026-11-24T15:49:44+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "Odyssey G6: Bis zu 1100 Bilder pro Sekunde für superflüssiges Gaming",
-   "teaser": "Odyssey G6 1100 Hertz: Samsungs neuer Gaming-Monitor macht schnelle Spiele butterweich, in WQHD ebenso wie in Full HD."
-  },
-  {
    "id": "362151cf76",
    "slug": "nvidia-treiber-ssd-362151",
    "created_at": "2026-11-24T15:49:44+00:00",
    "rubrik": "Kurz erklärt",
    "headline": "Nvidia-Treiber und SSD: So hältst du deinen PC in Minuten fit",
    "teaser": "Nvidia Treiber SSD: Mit zwei kurzen Checks weißt du, welche Treiberversion läuft und wie gesund deine SSD ist."
+  },
+  {
+   "id": "681887a749",
+   "slug": "odyssey-g6-1100-hertz-681887",
+   "created_at": "2026-11-24T15:49:44+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "Odyssey G6: Bis zu 1100 Bilder pro Sekunde für superflüssiges Gaming",
+   "teaser": "Odyssey G6 1100 Hertz: Samsungs neuer Gaming-Monitor macht schnelle Spiele butterweich, in WQHD ebenso wie in Full HD."
   },
   {
    "id": "325186d4b9",
@@ -250,20 +250,20 @@
    "teaser": "Apples AirPods Pro 3 gibt es zum Black Friday bei Amazon für unter 190 Euro – ein Preis, der Lust macht, wenn du neue In-Ears suchst."
   },
   {
-   "id": "a87cccd177",
-   "slug": "gl-inet-schwachstelle-a87ccc",
-   "created_at": "2026-11-22T20:17:59+00:00",
-   "rubrik": "Kurz erklärt",
-   "headline": "GL.iNet Schwachstelle: Der Patch ist da und schützt deinen Router",
-   "teaser": "Für die Cloud-Fernverwaltung von GL.iNet gibt es einen Patch: Mit dem Update bringst du deinen Router wieder auf die sichere Seite."
-  },
-  {
    "id": "694264ed35",
    "slug": "google-assistant-abgeschaltet-694264",
    "created_at": "2026-11-22T20:17:59+00:00",
    "rubrik": "Kurz erklärt",
    "headline": "Google Assistant abgeschaltet: Dein Lautsprecher bekommt Gemini",
    "teaser": "Ab nächstem Sommer zieht Gemini für Google Home auf smarte Lautsprecher und Displays ein, und dein Gerät bleibt im Einsatz."
+  },
+  {
+   "id": "a87cccd177",
+   "slug": "gl-inet-schwachstelle-a87ccc",
+   "created_at": "2026-11-22T20:17:59+00:00",
+   "rubrik": "Kurz erklärt",
+   "headline": "GL.iNet Schwachstelle: Der Patch ist da und schützt deinen Router",
+   "teaser": "Für die Cloud-Fernverwaltung von GL.iNet gibt es einen Patch: Mit dem Update bringst du deinen Router wieder auf die sichere Seite."
   },
   {
    "id": "5a7824f21a",
