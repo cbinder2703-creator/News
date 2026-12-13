@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-13T05:23:56+00:00",
+ "updated_at": "2026-12-13T11:23:50+00:00",
  "live": [
+  {
+   "id": "78a72d4f6e",
+   "slug": "jbl-live-beam-4-kopfhoerer-78a72d",
+   "created_at": "2026-12-13T11:20:04+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "JBL Live Beam 4: In-Ears mit LDAC, ANC und Touchscreen im Ladecase",
+   "teaser": "Die JBL Live Beam 4 packen LDAC, Noise Cancelling, Auracast und ein Display im Case in einen In-Ear. Ausstattung satt für die Mittelklasse."
+  },
+  {
+   "id": "1e2fd50aac",
+   "slug": "heissluftfritteuse-ab-50-euro-1e2fd5",
+   "created_at": "2026-12-13T11:19:29+00:00",
+   "rubrik": "Ratgeber",
+   "headline": "Heißluftfritteuse ab 50 Euro: So findest du den passenden Airfryer",
+   "teaser": "Schon ab 50 Euro (Stand 12.12.) gelingen Pommes, Gemüse und Hähnchen fettarm. Mit diesen Kriterien findest du deinen Airfryer."
+  },
+  {
+   "id": "cc3942bfa6",
+   "slug": "ipad-2025-vodafone-tarif-cc3942",
+   "created_at": "2026-12-13T11:18:54+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "iPad (2025) für 4,99 Euro: Tablet und Unlimited 5G in einem Paket",
+   "teaser": "Das iPad 2025 im Vodafone Tarif mit Unlimited 5G: Tablet für 4,99 Euro, dazu 50 Euro Bonus (Stand 13.12.)."
+  },
   {
    "id": "46fb9d8c3b",
    "slug": "gopro-hero11-black-mini-46fb9d",
