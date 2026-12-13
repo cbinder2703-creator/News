@@ -120,5 +120,14 @@
     "guide": ""
   },
   "published": {},
-  "asin_checked": true
+  "asin_checked": true,
+  "photo": {
+    "id": "pixabay:384589",
+    "query": "lawn mower garden",
+    "photographer": "ClickerHappy",
+    "photographer_url": "https://pixabay.com/users/ClickerHappy-324082/",
+    "page_url": "https://pixabay.com/photos/lawn-mower-grass-garden-front-yard-384589/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

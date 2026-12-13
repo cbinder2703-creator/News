@@ -3,109 +3,167 @@
   "slug": "noise-cancelling-kopfhoerer",
   "created_at": "2026-11-28T20:27:18+00:00",
   "article": {
-    "headline": "Noise Cancelling Kopfhörer kaufen: So findest du deine Ruhe",
-    "seo_title": "Noise Cancelling Kopfhörer kaufen: Ratgeber & Tipps",
-    "meta_description": "Noise Cancelling Kopfhörer kaufen leicht gemacht: Arten, Kriterien und typische Fehlkäufe – so findest du Kopfhörer, die perfekt zu dir passen.",
-    "intro": "Du willst Noise Cancelling Kopfhörer kaufen und fragst dich, wo du anfangen sollst? Dieser Ratgeber ist für alle, die ohne Vorwissen starten und trotzdem sicher entscheiden möchten. Wir erklären, welche Bauformen es gibt, worauf es im Alltag ankommt und welche Fragen du dir vorab stellen kannst, damit am Ende Ruhe einkehrt – genau dann, wenn du sie brauchst.",
+    "headline": "Beste Noise Cancelling Kopfhörer 2026: Modelle und Kaufberatung",
+    "seo_title": "Beste Noise Cancelling Kopfhörer 2026 – Top-Modelle",
+    "meta_description": "Beste Noise Cancelling Kopfhörer 2026: fünf beliebte Modelle für jeden Bedarf plus Tipps, damit du den passenden Kopfhörer sicher auswählst.",
+    "intro": "Beste Noise Cancelling Kopfhörer machen aus Bahn, Büro oder Flieger eine kleine Ruhe-Insel, und genau dafür findest du hier fünf beliebte Modelle. Ob Over-Ear für maximale Ruhe, In-Ear für unterwegs oder ein Einstiegsmodell mit starkem Preis-Leistungs-Verhältnis: Schau dir die Kurzprofile an, und mit den Kaufkriterien weiter unten findest du schnell dein Modell.",
+    "picks": [
+      {
+        "name": "Sony WH-1000XM5",
+        "best_for": "Allrounder für Alltag und Reise",
+        "text": "Der Sony WH-1000XM5 gilt als einer der beliebtesten Over-Ear-Kopfhörer mit Noise Cancelling und ist ein richtig guter Allrounder. Er schirmt Bahn, Büro und Großraumflug ordentlich ab, klingt vielseitig und lässt sich über die Sony-App an deinen Geschmack anpassen. Wenn du ein Modell suchst, mit dem du nichts falsch machst, bist du hier an der richtigen Adresse.",
+        "highlights": [
+          "Bis zu 30 Std. Akku laut Hersteller",
+          "Verbindung mit zwei Geräten gleichzeitig",
+          "App mit Equalizer und ANC-Einstellungen"
+        ],
+        "query": "Sony WH-1000XM5"
+      },
+      {
+        "name": "Bose QuietComfort Ultra Headphones",
+        "best_for": "Maximale Ruhe und Tragekomfort",
+        "text": "Wer maximale Ruhe und viel Komfort möchte, schaut sich die Bose QuietComfort Ultra Headphones an. Bose ist seit Jahren für starkes Noise Cancelling und weiche Polster bekannt, sodass die Kopfhörer auch auf langen Reisen angenehm sitzen sollen. Dazu gibt es räumlichen Klang mit Immersive Audio. Ein Premium-Modell für alle, die gern entspannt abtauchen.",
+        "highlights": [
+          "Immersive Audio für räumlichen Klang",
+          "Quiet- und Aware-Modus"
+        ],
+        "query": "Bose QuietComfort Ultra Headphones"
+      },
+      {
+        "name": "Apple AirPods Pro 2",
+        "best_for": "Kompakt für unterwegs, besonders mit iPhone",
+        "text": "Die AirPods Pro 2 sind der Tipp für alle, die es kompakt mögen: Sie passen in die Jackentasche, bieten aktive Geräuschunterdrückung und einen Transparenzmodus für kurze Gespräche zwischendurch. Mit dem iPhone klappt die Verbindung blitzschnell, und das Ladecase ist immer dabei. Perfekt für Pendler, Sport und Reisen mit kleinem Gepäck.",
+        "highlights": [
+          "Aktive Geräuschunterdrückung",
+          "Transparenzmodus",
+          "Ladecase mit USB-C"
+        ],
+        "query": "Apple AirPods Pro 2"
+      },
+      {
+        "name": "Anker Soundcore Life Q30",
+        "best_for": "Preis-Leistung und Einstieg",
+        "text": "Du willst Noise Cancelling, ohne gleich viel Geld auszugeben? Der Soundcore Life Q30 von Anker ist ein beliebter Einstieg: Over-Ear-Bauform, mehrere ANC-Modi für Bahn, Büro oder draußen und ein Klang, den du in der Soundcore-App anpassen kannst. Eine sympathische Wahl für Einsteiger und alle, die aufs Budget schauen.",
+        "highlights": [
+          "Hybrid Active Noise Cancelling",
+          "Mehrere ANC-Modi",
+          "Klang per App anpassbar"
+        ],
+        "query": "Anker Soundcore Life Q30"
+      },
+      {
+        "name": "Sennheiser Momentum 4 Wireless",
+        "best_for": "Klangfans mit viel Akku",
+        "text": "Der Sennheiser Momentum 4 Wireless ist die Wahl für Klangfans. Sennheiser steht für natürlichen, detailreichen Sound, und dazu kommt eine Akkulaufzeit, die auch lange Reisen entspannt macht. Das adaptive Noise Cancelling passt sich der Umgebung an. Ein tolles Modell, wenn Musik für dich mehr ist als Hintergrundrauschen.",
+        "highlights": [
+          "Bis zu 60 Std. Akku laut Hersteller",
+          "Adaptives Noise Cancelling",
+          "Klang per Smart Control App anpassbar"
+        ],
+        "query": "Sennheiser Momentum 4 Wireless"
+      }
+    ],
     "sections": [
       {
-        "heading": "Was bringt aktive Geräuschunterdrückung im Alltag?",
-        "text": "Stell dir vor, das Brummen im Zug, das Rauschen im Flugzeug oder das Grundrauschen im Großraumbüro wird einfach leiser. Genau das ist die Idee der aktiven Geräuschunterdrückung: Kleine Mikrofone erfassen den Umgebungslärm, und die Kopfhörer erzeugen Gegenschall, der ihn teilweise ausgleicht. Besonders gut klappt das bei gleichmäßigen, tiefen Geräuschen wie Motoren oder Lüftern. Plötzliche Geräusche wie Stimmen oder Klappern werden dagegen meist nur gedämpft. Das Ergebnis im Alltag: Du kannst Musik oder Podcasts leiser hören, bleibst entspannter und kommst im Trubel leichter in deinen Fokus. Dazu kommt die passive Dämmung durch gut sitzende Ohrpolster oder Ohrstöpsel, die den Effekt unterstützt."
+        "heading": "Beste Noise Cancelling Kopfhörer: Welche Bauform passt zu dir?",
+        "text": "Over-Ear-Kopfhörer umschließen die Ohren komplett. Die Polster dämmen schon von sich aus Geräusche, das Noise Cancelling legt noch eine Schippe drauf. Deshalb gelten sie als erste Wahl für Reisen, Großraumbüro und Zugfahrten. Dazu kommen meist große Akkus und viel Komfort bei langen Hörsessions. Dafür brauchen sie etwas mehr Platz im Gepäck. In-Ear-Modelle wie die AirPods Pro 2 sind das Gegenstück: winzig, leicht, immer griffbereit und prima für Sport, Pendeln oder Spaziergänge. Ihre Abschirmung kommt von einem gut sitzenden Ohrstöpsel plus Elektronik, und mit der passenden Aufsatzgröße klappt das erstaunlich gut. Entscheide also nach deinem Alltag: Brauchst du Ruhe für lange Strecken, nimm Over-Ear. Soll alles in die Hosentasche passen, nimm In-Ear."
       },
       {
-        "heading": "Noise Cancelling Kopfhörer kaufen: Welche Bauformen gibt es?",
-        "text": "Grundsätzlich gibt es drei Bauformen. Over-Ear-Modelle umschließen das ganze Ohr, dämmen von Natur aus gut ab und sind oft auf langen Strecken bequem. On-Ear-Modelle liegen auf dem Ohr auf, sind kompakter, schirmen aber meist weniger ab. In-Ear-Modelle sitzen im Gehörgang, passen in jede Jackentasche und sind ideal für unterwegs und Sport. Bei In-Ears sorgt ein gut passender Ohrstöpsel für einen großen Teil der Ruhe. Dazu kommt die Frage nach Bluetooth oder Kabel: Kabellos ist bequem und flexibel, ein Kabel kann bei langen Flügen oder am Schreibtisch eine nette Ergänzung sein. Viele Geräte bieten beides."
+        "heading": "Für wen lohnt sich welches Modell?",
+        "text": "Du willst eine runde Lösung für alles? Dann ist der Sony WH-1000XM5 ein sehr beliebter Allrounder. Legst du den größten Wert auf Ruhe und weiche Polster, passt die Bose QuietComfort Ultra Headphones hervorragend. Für iPhone-Fans, die unterwegs wenig Platz haben, sind die AirPods Pro 2 ein Volltreffer. Wer Wert auf Klang und lange Laufzeit legt, wird mit dem Sennheiser Momentum 4 Wireless glücklich. Und wenn du erst mal ausprobieren möchtest, wie schön Noise Cancelling im Alltag ist, bietet der Anker Soundcore Life Q30 einen sympathischen und günstigeren Einstieg. So findest du schnell das Modell, das zu deinem Tag passt."
       },
       {
-        "heading": "Für wen lohnt sich das?",
-        "text": "Noise Cancelling ist ein Volltreffer für alle, die regelmäßig von Lärm umgeben sind: Pendler in Bus und Bahn, Vielreisende im Flugzeug, Menschen im Großraumbüro oder im lebhaften Homeoffice. Auch beim Lernen, Lesen oder Entspannen schenkt dir die leise Kulisse mehr Fokus. Und wer Musik oder Hörbücher liebt, genießt sie oft in angenehmerer Lautstärke. Wenn du hauptsächlich in sehr ruhiger Umgebung hörst, brauchst du die Funktion weniger, aber auch dann kann sie ein schöner Komfortgewinn sein. Entscheidend ist, wie oft du dir im Alltag einfach mal mehr Ruhe wünschst."
-      },
-      {
-        "heading": "Wie du die richtige Wahl triffst",
-        "text": "Starte mit ein paar einfachen Fragen. Wo hörst du am häufigsten: im Zug, im Büro, zu Hause oder beim Sport? Wie lange trägst du die Kopfhörer am Stück? Telefonierst du viel? Und zu welchem Smartphone oder Laptop sollen sie passen? Aus deinen Antworten ergibt sich ein klares Profil: Vielleicht brauchst du Over-Ears mit langer Laufzeit oder kompakte In-Ears mit gutem Transparenzmodus. Lies Produktbeschreibungen mit diesem Profil im Kopf, dann erkennst du schnell, was zu dir passt. So kaufst du nicht irgendeine Variante, sondern genau deine."
+        "heading": "Wie funktioniert Noise Cancelling eigentlich?",
+        "text": "Kleine Mikrofone in den Kopfhörern erfassen den Lärm um dich herum. Die Elektronik erzeugt daraus in Echtzeit einen Gegenschall, der den störenden Ton abschwächt. Besonders gut klappt das bei gleichmäßigen, tiefen Geräuschen wie Motorbrummen im Zug, Flugzeug oder Bus, bei der Klimaanlage oder dem Rauschen im Büro. Plötzliche Geräusche und Stimmen werden eher gedämpft als ganz ausgeblendet. Zusätzlich hilft die passive Dämmung durch Polster oder Ohrstöpsel, denn ein guter Sitz ist die halbe Miete. Viele Modelle bieten außerdem einen Transparenzmodus, der Umgebungsgeräusche gezielt durchlässt, etwa für Durchsagen am Bahnhof."
       }
     ],
     "criteria": [
       {
-        "name": "Geräuschunterdrückung",
-        "text": "Das ist das Herzstück: Je besser Gerät und Sitz zusammenspielen, desto ruhiger wird dein Alltag. Achte auf Beschreibungen, ob die Funktion stufenweise einstellbar ist oder sich an die Umgebung anpasst. Das hilft, weil Bahn, Büro und Straße ganz unterschiedlich klingen. Eine manuelle Anpassung gibt dir Kontrolle."
+        "name": "Stärke des Noise Cancellings",
+        "text": "Das Herzstück ist die Geräuschunterdrückung. Achte darauf, ob sich das Noise Cancelling in Stufen oder automatisch an die Umgebung anpassen lässt. Praktisch sind auch ein Transparenzmodus für Durchsagen und die Möglichkeit, ANC bei Bedarf auszuschalten, etwa beim Spaziergang durch die Stadt."
       },
       {
-        "name": "Tragekomfort und Sitz",
-        "text": "Wenn Kopfhörer stundenlang angenehm sitzen, trägst du sie gern und oft. Achte auf weiche Polster, ein moderates Gewicht und bei In-Ears auf passende Ohrstöpsel-Größen. Wer eine Brille trägt, freut sich über Polster, die nicht drücken. Ein guter Sitz verbessert zudem die Dämmung. Wenn möglich, probiere sie kurz an."
+        "name": "Tragekomfort und Passform",
+        "text": "Du trägst deine Kopfhörer vielleicht stundenlang, daher zählt der Komfort. Bei Over-Ear sind weiche Polster und ein moderates Gewicht wichtig, bei In-Ear verschiedene Ohrstöpselgrößen. Ein guter Sitz verbessert zugleich die Abschirmung und den Klang, es lohnt sich also, darauf zu achten."
       },
       {
-        "name": "Akkulaufzeit und Laden",
-        "text": "Geräuschunterdrückung braucht Energie, deshalb zählt die Laufzeit mit eingeschaltetem Noise Cancelling. Überlege, wie lange du am Stück unterwegs bist, etwa auf Reisen oder im Arbeitstag. Schnellladen ist ein Plus, und ein Kabelbetrieb als Reserve kann auf langen Strecken beruhigend sein. Die Herstellerangabe bezieht sich oft auf bestimmte Bedingungen."
+        "name": "Akkulaufzeit",
+        "text": "Gerade auf Reisen ist ein großer Akku Gold wert. Over-Ear-Modelle bieten oft viele Stunden Laufzeit, In-Ear-Modelle laden dafür im Case unterwegs nach. Schau auf die Herstellerangabe mit eingeschaltetem Noise Cancelling und auf Schnellladen, damit du auch kurz vor dem Abflug noch Musik für Stunden tankst."
       },
       {
-        "name": "Klang",
-        "text": "Ruhe ist schön, Musik in guter Qualität noch schöner. Hör dir Beschreibungen und Eindrücke zum Klangcharakter an: eher kräftiger Bass oder ausgewogen? Ein Equalizer in der App hilft, den Sound an deinen Geschmack anzupassen. Auch unterstützte Codecs können für bessere Übertragung sorgen, wenn dein Gerät sie ebenfalls kann."
+        "name": "Klang und Anpassung",
+        "text": "Ob druckvoller Bass oder feine Details: Der Klang entscheidet, wie viel Spaß dir Musik, Podcasts und Filme machen. Viele Hersteller bieten Apps mit Equalizer, mit denen du den Sound nach deinem Geschmack formst. Das ist praktisch, wenn du verschiedene Genres hörst."
       },
       {
-        "name": "Mikrofon und Telefonieren",
-        "text": "Wenn du viel telefonierst oder in Videocalls sitzt, lohnt ein Blick auf die Mikrofonausstattung. Mehrere Mikrofone helfen häufig dabei, deine Stimme klarer von Hintergrundgeräuschen zu trennen. Praktisch ist außerdem, wenn du mit zwei Geräten gleichzeitig verbunden sein kannst, etwa Laptop und Smartphone."
-      },
-      {
-        "name": "Transparenzmodus und Bedienung",
-        "text": "Im Straßenverkehr oder am Bahnhof möchtest du manchmal alles hören. Ein Transparenzmodus lässt Umgebungsgeräusche per Knopfdruck wieder durch. Achte außerdem auf eine Bedienung, die zu dir passt: Tasten, Touchflächen oder eine App. Wichtig ist, dass du Lautstärke und Modi ohne Fummelei steuern kannst."
+        "name": "Verbindung und Telefonieren",
+        "text": "Prüfe, ob der Kopfhörer zu deinen Geräten passt. Multipoint erlaubt die Verbindung mit zwei Geräten gleichzeitig, etwa Laptop und Smartphone. Wer oft telefoniert oder in Meetings sitzt, freut sich über gute Mikrofone. iPhone-Nutzer profitieren bei Apple-Modellen zusätzlich von der besonders nahtlosen Kopplung."
       }
     ],
     "mistakes": [
-      "Überlege vor dem Kauf, wo du die Kopfhörer am meisten nutzt, dann wählst du die passende Bauform.",
-      "Achte auf einen bequemen Sitz, denn nur Kopfhörer, die du gern trägst, bringen dir die ganze Ruhe.",
-      "Prüfe die Akkulaufzeit mit eingeschaltetem Noise Cancelling, dann passt sie zu deinen längsten Tagen.",
-      "Wirf einen Blick auf Transparenzmodus und Mikrofon, dann bist du auch im Verkehr und beim Telefonieren gut aufgestellt."
+      "Probiere die Passform bewusst aus, denn nur ein gut sitzender Kopfhörer schirmt wirklich gut ab.",
+      "Achte auf die Herstellerangabe zur Akkulaufzeit mit aktivem Noise Cancelling, dann planst du realistisch.",
+      "Wähle die Bauform nach deinem Alltag: Over-Ear für lange Strecken, In-Ear für leichtes Gepäck.",
+      "Schau, ob dein Smartphone und deine Apps zum Modell passen, dann nutzt du alle Funktionen."
     ],
     "faq": [
       {
-        "question": "Wie funktioniert Noise Cancelling bei Kopfhörern?",
-        "answer": "Mikrofone außen am Kopfhörer messen den Umgebungslärm. Eine Elektronik erzeugt daraufhin Gegenschall, der den Lärm teilweise aufhebt. Dazu kommt die passive Dämmung durch Polster oder Ohrstöpsel. Am besten funktioniert das bei gleichmäßigen, tiefen Geräuschen wie Motorbrummen. Das Ergebnis ist ein spürbar ruhigerer Hintergrund, vor allem unterwegs."
+        "question": "Was sind die besten Noise Cancelling Kopfhörer?",
+        "answer": "Das hängt von deinem Bedarf ab. Der Sony WH-1000XM5 gilt als vielseitiger Allrounder, die Bose QuietComfort Ultra Headphones punkten bei Ruhe und Komfort, die AirPods Pro 2 sind kompakt, und der Anker Soundcore Life Q30 ist ein günstiger Einstieg."
       },
       {
-        "question": "Sind Over-Ear oder In-Ear besser für Noise Cancelling?",
-        "answer": "Over-Ears dämmen durch ihre großen Polster von Haus aus viel ab und eignen sich für lange Reisen oder das Büro. In-Ears sind kleiner und flexibler, vor allem für Pendelwege und Sport. Welche Form besser ist, hängt von Komfort, Einsatzort und deinem Gefühl beim Tragen ab. Am besten überlegst du, wo du sie am häufigsten nutzt."
+        "question": "Sind Over-Ear oder In-Ear besser bei Noise Cancelling?",
+        "answer": "Over-Ear-Modelle schirmen dank großer Polster meist stärker ab und haben oft mehr Akku. In-Ear-Modelle sind dafür kompakter und sportlicher. Mit gut sitzenden Ohrstöpseln leisten sie ebenfalls starke Arbeit. Entscheidend sind dein Alltag und wie viel Platz du dabeihaben möchtest."
       },
       {
-        "question": "Blockiert Noise Cancelling alle Geräusche?",
-        "answer": "Nein, meist werden Geräusche nur leiser, nicht komplett ausgeblendet. Tiefe, gleichmäßige Töne wie Triebwerke oder Lüfter lassen sich gut reduzieren, Stimmen, Durchsagen oder plötzliche Geräusche dringen oft noch gedämpft durch. Viele Geräte haben einen Transparenzmodus, der Umgebungsgeräusche gezielt wieder hereinlässt, wenn du etwas mitbekommen möchtest."
+        "question": "Schadet Noise Cancelling den Ohren?",
+        "answer": "Noise Cancelling selbst gilt als unproblematisch und hilft sogar dabei, Musik leiser zu hören, weil Umgebungslärm gedämpft wird. Wie bei allen Kopfhörern gilt: Gönn deinen Ohren Pausen und halte die Lautstärke moderat. Bei Fragen zu deinem Gehör hilft dir ein Arzt weiter."
       },
       {
-        "question": "Funktioniert Noise Cancelling auch ohne Musik?",
-        "answer": "Ja, bei den meisten Modellen lässt sich die Geräuschunterdrückung auch ohne Musik nutzen. Das ist praktisch, wenn du im Zug oder Großraumbüro einfach nur Ruhe haben möchtest. Die Funktion braucht dafür allerdings Strom, also lohnt sich ein Blick auf die Akkulaufzeit, damit dich die Ruhe lange begleitet."
+        "question": "Wie lange hält der Akku bei Noise-Cancelling-Kopfhörern?",
+        "answer": "Das unterscheidet sich je nach Modell. Over-Ear-Kopfhörer bieten oft deutlich mehr Laufzeit als In-Ear-Modelle, der Sennheiser Momentum 4 Wireless wirbt zum Beispiel mit bis zu 60 Stunden. Achte immer auf die Herstellerangabe mit eingeschaltetem ANC und auf Schnellladefunktionen."
       },
       {
-        "question": "Kann ich mit Noise Cancelling Kopfhörern telefonieren?",
-        "answer": "Ja, viele Noise Cancelling Kopfhörer haben Mikrofone, die auch beim Telefonieren helfen und Umgebungsgeräusche herausfiltern sollen. Wie gut das klappt, ist von Modell zu Modell unterschiedlich. Wenn Videocalls für dich wichtig sind, achte auf Beschreibungen zur Sprachqualität und darauf, dass sich der Kopfhörer bequem mit Laptop und Handy verbinden lässt."
+        "question": "Kann ich mit Noise-Cancelling-Kopfhörern telefonieren?",
+        "answer": "Ja, alle hier vorgestellten Modelle haben Mikrofone und eignen sich für Telefonate und Online-Meetings. Die Qualität hängt von Modell und Umgebung ab. Wenn du viel telefonierst, lohnt ein Blick auf Beschreibung und Funktionen wie Windschutz und Multipoint, um mehrere Geräte zu verbinden."
       }
     ],
-    "summary": "Kurz gesagt: Wenn du weißt, wo und wie lange du hörst, findest du leicht Noise Cancelling Kopfhörer, die dir im Alltag echte Ruhe schenken.",
+    "summary": "Kurz gesagt: Der Sony WH-1000XM5 ist der Allrounder, Bose QuietComfort Ultra Headphones bringen Ruhe und Komfort, AirPods Pro 2 passen in jede Tasche, der Anker Soundcore Life Q30 ist ein günstiger Einstieg und der Sennheiser Momentum 4 Wireless ein Tipp für Klangfans.",
     "shopping": [
       {
-        "label": "Over-Ear-Modelle",
-        "query": "Over-Ear Noise Cancelling",
-        "reason": "Große Polster, hoher Komfort und viel Ruhe auf langen Strecken und im Büro."
+        "label": "Over-Ear mit ANC",
+        "query": "Over-Ear Kopfhörer ANC",
+        "reason": "Für maximale Abschirmung und lange Akkulaufzeit."
       },
       {
-        "label": "In-Ear-Modelle",
-        "query": "In-Ear Noise Cancelling",
-        "reason": "Kompakt und leicht, ideal für Pendeln, Sport und die Jackentasche."
+        "label": "In-Ear mit ANC",
+        "query": "In-Ear Kopfhörer Noise Cancelling",
+        "reason": "Kompakt für Sport, Pendeln und leichtes Gepäck."
       },
       {
-        "label": "Kabellose Modelle",
-        "query": "ANC Kopfhörer kabellos",
-        "reason": "Maximale Bewegungsfreiheit für Alltag, Reisen und Homeoffice."
+        "label": "Kopfhörer-Etui",
+        "query": "Kopfhörer Hardcase Reise",
+        "reason": "Schützt deine Kopfhörer auf Reisen."
       }
     ],
-    "image_alt": "Person sitzt entspannt in der Bahn und trägt Over-Ear-Kopfhörer mit geschlossenen Augen."
+    "image_query": "noise cancelling headphones",
+    "image_alt": "Over-Ear-Kopfhörer mit Noise Cancelling liegen auf einem Tisch neben einem Smartphone."
   },
   "topic": {
     "slug": "noise-cancelling-kopfhoerer",
     "title": "Noise-Cancelling-Kopfhörer",
-    "keyword": "Noise Cancelling Kopfhörer kaufen",
+    "keyword": "beste Noise Cancelling Kopfhörer",
     "category": "Audio"
   },
   "draft": null,
-  "drafted_at": "2026-11-28T20:27:18+00:00",
-  "updated_at": "2026-11-28T20:27:18+00:00"
+  "drafted_at": "2026-12-13T05:22:57+00:00",
+  "updated_at": "2026-12-13T05:22:57+00:00",
+  "photo": {
+    "id": "pixabay:4649625",
+    "query": "noise cancelling headphones",
+    "photographer": "Asotac",
+    "photographer_url": "https://pixabay.com/users/Asotac-13617520/",
+    "page_url": "https://pixabay.com/photos/evil-noice-cancelling-nc-700-4649625/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

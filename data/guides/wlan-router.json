@@ -3,114 +3,168 @@
   "slug": "wlan-router",
   "created_at": "2026-11-29T05:21:19+00:00",
   "article": {
-    "headline": "WLAN Router kaufen: Router oder Mesh – was passt zu dir?",
-    "seo_title": "WLAN Router kaufen: Router oder Mesh? Ratgeber",
-    "meta_description": "WLAN Router kaufen leicht gemacht: Wir erklären Router und Mesh, die wichtigsten Kriterien und typische Fehler – für schnelles WLAN in jedem Raum.",
-    "intro": "Du willst einen WLAN Router kaufen und fragst dich, ob ein einzelnes Gerät reicht oder ein Mesh-System die bessere Wahl ist? Dieser Ratgeber ist für alle, die ohne Vorwissen starten und am Ende sicher entscheiden möchten. Wir erklären die Arten, zeigen, für wen sich was lohnt, und nennen die Kriterien, auf die es wirklich ankommt – damit dein Netz im ganzen Zuhause Freude macht.",
+    "headline": "Bester WLAN Router 2026: Die besten Modelle für Router und Mesh",
+    "seo_title": "Bester WLAN Router 2026: Top-Modelle und Mesh im Überblick",
+    "meta_description": "Bester WLAN Router 2026? Unsere Auswahl bewährter FRITZ!Box- und TP-Link-Modelle plus Tipps, wann sich Mesh lohnt und worauf du achten solltest.",
+    "intro": "Bester WLAN Router gesucht? Hier findest du bewährte Modelle für DSL, Kabel, Glasfaser und große Wohnungen, dazu Mesh-Systeme für Räume mit schwachem Empfang. Schau zuerst, welchen Internetanschluss du hast und wie groß dein Zuhause ist. Damit findest du in der Liste schnell das passende Gerät, und mit den Kaufkriterien weiter unten gelingt die Entscheidung sicher.",
+    "picks": [
+      {
+        "name": "AVM FRITZ!Box 7590 AX",
+        "best_for": "DSL-Anschluss, alles in einem Gerät",
+        "text": "Wer einen DSL- oder VDSL-Anschluss hat, bekommt mit der FRITZ!Box 7590 AX ein rundes Komplettpaket: Modem, WLAN-Router, Telefonanlage und Smart-Home-Zentrale in einem Gerät. Die Einrichtung führt dich Schritt für Schritt durch, und dank Mesh-Funktion lässt sich das Netz später mit weiteren FRITZ!-Geräten erweitern. Ein beliebter Allrounder für Familien und Haushalte mit vielen Geräten.",
+        "highlights": [
+          "Wi-Fi 6 und integriertes DSL-Modem",
+          "Telefonanlage mit DECT-Basis",
+          "FRITZ!-Mesh-Funktion"
+        ],
+        "query": "AVM FRITZ!Box 7590 AX"
+      },
+      {
+        "name": "AVM FRITZ!Box 6690 Cable",
+        "best_for": "Internet über den Kabelanschluss",
+        "text": "Du surfst übers TV-Kabel? Dann ist die FRITZ!Box 6690 Cable ein starker Partner: Sie bringt das Kabelmodem gleich mit und funkt mit modernem Wi-Fi 6. Dazu gibt es die gewohnte FRITZ!-Oberfläche mit Gastzugang, Kindersicherung und Telefonie-Funktionen. So bekommst du ein stimmiges Gerät für den Kabelanschluss, ohne extra Modem und Kabelsalat.",
+        "highlights": [
+          "Integriertes Kabelmodem (DOCSIS 3.1)",
+          "WLAN nach Wi-Fi 6",
+          "Telefonie-Funktionen mit DECT-Basis"
+        ],
+        "query": "AVM FRITZ!Box 6690 Cable"
+      },
+      {
+        "name": "TP-Link Deco X20",
+        "best_for": "Mesh für Wohnungen und Häuser",
+        "text": "Wenn das WLAN im Wohnzimmer super ist, im Schlafzimmer oder Keller aber schwächelt, ist ein Mesh-System die Lösung. Das TP-Link Deco X20 gibt es als Set mit mehreren Einheiten, die sich zu einem Netz mit einem Namen verbinden. Die Einrichtung läuft per App, und du bleibst beim Herumlaufen automatisch gut verbunden.",
+        "highlights": [
+          "Wi-Fi 6 (AX1800)",
+          "Mesh-System, in Sets erhältlich",
+          "Einrichtung per Deco-App"
+        ],
+        "query": "TP-Link Deco X20 Mesh"
+      },
+      {
+        "name": "TP-Link Archer AX55",
+        "best_for": "Preis-Leistung mit Wi-Fi 6",
+        "text": "Du hast schon ein Modem oder ein Glasfaser-Abschlussgerät und suchst einen schnellen, unkomplizierten Router? Der TP-Link Archer AX55 bringt Wi-Fi 6 mit und kümmert sich um Streaming, Videocalls und Gaming gleichzeitig. Eine sympathische Wahl für Wohnungen und kleinere Häuser, wenn du viel WLAN fürs Geld möchtest.",
+        "highlights": [
+          "Wi-Fi 6 mit AX3000",
+          "Gigabit-LAN-Anschlüsse",
+          "Einrichtung per Tether-App"
+        ],
+        "query": "TP-Link Archer AX55"
+      },
+      {
+        "name": "AVM FRITZ!Box 4060",
+        "best_for": "Glasfaser und viele Geräte gleichzeitig",
+        "text": "Für alle, die viele Geräte gleichzeitig mit Tempo versorgen wollen, ist die FRITZ!Box 4060 ein spannender Kandidat. Sie arbeitet mit Tri-Band-WLAN auf Wi-Fi-6-Basis und passt besonders gut hinter einen Glasfaser-Anschluss mit eigenem Abschlussgerät. Als Teil eines FRITZ!-Mesh-Netzes kann sie außerdem die Basis für ein größeres Zuhause bilden.",
+        "highlights": [
+          "Tri-Band-WLAN mit Wi-Fi 6",
+          "Für Glasfaser hinter Modem oder ONT",
+          "FRITZ!-Mesh-Funktion"
+        ],
+        "query": "AVM FRITZ!Box 4060"
+      }
+    ],
     "sections": [
       {
-        "heading": "WLAN Router kaufen: Welche Arten gibt es?",
-        "text": "Im Kern gibt es drei Wege. Der klassische Router ist ein einzelnes Gerät, das dein Heimnetz aufspannt und die Verbindung ins Internet herstellt – oft kommt er direkt vom Anbieter, oder du wählst ein freies Modell. Ein Repeater verstärkt ein vorhandenes Signal und ist eine günstige Ergänzung für einzelne Ecken. Ein Mesh-System besteht aus mehreren aufeinander abgestimmten Geräten, die gemeinsam ein großes, nahtloses WLAN bilden. Dein Smartphone oder Laptop wechselt dabei automatisch zum besten Punkt, ohne dass du das Netz wechseln musst. Alle drei Varianten haben ihren Platz. Entscheidend ist, wie dein Zuhause aussieht und was du damit vorhast."
+        "heading": "Bester WLAN Router: Welche Arten gibt es?",
+        "text": "Grundsätzlich gibt es drei Wege zu gutem WLAN. Erstens der Router mit eingebautem Modem, wie die FRITZ!Box-Modelle für DSL oder Kabel: Er ersetzt das Gerät vom Anbieter und erledigt alles in einem. Zweitens der reine Router ohne Modem, etwa der Archer AX55: Er hängt an einem vorhandenen Modem oder Glasfaser-Abschlussgerät und sorgt für flottes WLAN im Haus. Drittens Mesh-Systeme wie das Deco X20: Mehrere Einheiten verteilen sich in der Wohnung und bilden zusammen ein großes Netz. Dazu kommen Repeater, die ein bestehendes Netz verlängern. Sie sind praktisch für einzelne Funklöcher, aber ein echtes Mesh fühlt sich im Alltag meist runder an."
       },
       {
-        "heading": "Für wen reicht ein einzelner Router?",
-        "text": "Wohnst du in einer Wohnung mit überschaubarem Grundriss, ist ein guter einzelner Router oft genau richtig. Stell ihn möglichst zentral und frei auf, dann erreicht das Signal meist alle Räume, die du im Alltag nutzt. Das hält die Einrichtung einfach, die Technik übersichtlich und das Budget im Rahmen. Auch wenn du viel per Kabel arbeitest, etwa am Schreibtisch oder am Fernseher, spielt ein Einzelgerät seine Stärken aus. Der Vorteil: Du hast nur ein Gerät zu verwalten, ein Netz und eine Oberfläche. Wenn du also keine Funklöcher kennst, ist das der entspannteste Weg zu zuverlässigem WLAN."
+        "heading": "Wann lohnt sich Mesh?",
+        "text": "Mesh ist ein Volltreffer, wenn dein Zuhause mehrere Etagen, dicke Wände oder viele Zimmer hat. Statt eines einzelnen Funkpunkts verteilst du mehrere Einheiten, und deine Geräte wechseln beim Herumlaufen automatisch zum besten Punkt. Das merkst du bei Videocalls im Treppenhaus oder beim Streamen im Garten. In einer kleineren Wohnung reicht dagegen oft ein guter Router in zentraler Lage. Auch bei FRITZ! kannst du ein Mesh aufbauen, wenn du FRITZ!Box und passende FRITZ!-Geräte kombinierst. Wichtig ist, dass die Geräte zum selben System gehören, damit alles reibungslos zusammenarbeitet."
       },
       {
-        "heading": "Für wen ist ein Mesh-System ein Volltreffer?",
-        "text": "Mesh glänzt dort, wo ein einzelnes Gerät an Grenzen kommt: in mehreren Etagen, in Häusern mit dicken Wänden oder in verwinkelten Grundrissen. Du verteilst die Mesh-Punkte im Zuhause, und alle bilden ein gemeinsames Netz mit einem Namen und einem Passwort. Du gehst mit dem Handy vom Keller bis in den Garten, und der Videocall bleibt stabil. Viele Systeme lassen sich bequem per App einrichten und später erweitern. Besonders schön: Du kannst klein starten und bei Bedarf einen Punkt ergänzen. Ideal ist es, wenn die Punkte per Kabel oder über ein gutes Funksignal miteinander verbunden sind."
-      },
-      {
-        "heading": "Darauf kommt es zuerst an: dein Zuhause",
-        "text": "Bevor du dich in Datenblättern verlierst, hilft ein kurzer Rundgang. Wie viele Etagen und Räume soll das WLAN abdecken? Wo steht der Anschluss deines Internetanbieters? Wie viele Geräte sind gleichzeitig online – Smartphones, Fernseher, Smart-Home-Geräte, Konsolen? Und nutzt du Homeoffice, Streaming oder Gaming intensiv? Mit diesen Antworten wird die Auswahl plötzlich leicht, denn du weißt, ob ein einzelnes Gerät genügt oder ob Mesh sinnvoll ist. Notiere dir außerdem, ob in der Wohnung LAN-Kabel in den Wänden liegen. Das ist ein echter Schatz, weil du damit Zusatzpunkte besonders stabil anbinden kannst."
+        "heading": "Für wen passt welches Modell?",
+        "text": "Hast du DSL, greif zur FRITZ!Box 7590 AX, die alles an Bord hat. Mit Kabelanschluss ist die FRITZ!Box 6690 Cable die passende Wahl. Besitzt du bereits ein Modem oder Glasfaser-Abschlussgerät und möchtest schnelles WLAN zum fairen Preis, schau auf den TP-Link Archer AX55. Für größere Wohnungen und Häuser mit Funklöchern bietet das Deco X20 als Mesh-Set eine unkomplizierte Lösung. Und wer viele Geräte, Streams und Videocalls parallel nutzt, findet in der FRITZ!Box 4060 einen spannenden Partner für Glasfaser. Kläre vorab, was dein Anbieter als Zugang liefert, dann passt alles zusammen."
       }
     ],
     "criteria": [
       {
-        "name": "Passender Internetanschluss",
-        "text": "Dein Router muss zu deinem Anschluss passen, ob DSL, Kabel oder Glasfaser. Manche Geräte bringen ein Modem mit, andere nicht. Schau in die Unterlagen deines Anbieters und prüfe, welche Anschlussart und welche Einwahlmöglichkeiten unterstützt werden. So klappt die Einrichtung auf Anhieb und du holst aus deinem Tarif das Beste heraus."
+        "name": "Anschlussart",
+        "text": "Der wichtigste Punkt: Welchen Internetzugang hast du? DSL und Kabel brauchen ein passendes Modem, das in manchen Routern schon eingebaut ist. Bei Glasfaser nutzt du meist ein separates Abschlussgerät und einen Router ohne Modem. Prüfe das vor dem Kauf, dann steht deinem Start nichts im Weg."
       },
       {
         "name": "WLAN-Standard",
-        "text": "Der WLAN-Standard bestimmt, wie modern und effizient die Funkverbindung arbeitet. Neuere Standards wie Wi-Fi 6 oder Wi-Fi 7 kommen in der Regel besser mit vielen gleichzeitigen Geräten zurecht. Wichtig ist auch, dass deine Smartphones und Laptops den Standard unterstützen, um davon zu profitieren. Ein aktueller Standard ist eine gute Basis für die nächsten Jahre."
+        "text": "Wi-Fi 6 ist heute ein guter Standard: Es versorgt viele Geräte gleichzeitig und arbeitet effizient. Neuere Standards gibt es zwar auch, aber für die meisten Haushalte reicht Wi-Fi 6 locker aus. Wichtig ist, dass deine Geräte den Standard ebenfalls beherrschen, um das Tempo auszuschöpfen."
       },
       {
-        "name": "Reichweite und Abdeckung",
-        "text": "Überlege, wie groß dein Zuhause ist und wie viele Wände und Decken das Signal durchqueren muss. Für kleine Wohnungen genügt oft ein Gerät, für mehrere Etagen sind Mesh-Systeme meist die entspannteste Lösung. Auch der Standort zählt: Zentral, frei und etwas erhöht aufgestellt, funkt jeder Router deutlich besser."
+        "name": "Größe und Aufbau der Wohnung",
+        "text": "Je mehr Wände und Etagen, desto eher lohnt sich ein Mesh-System. In einer kompakten Wohnung genügt oft ein zentral platzierter Router. Überlege, wo du WLAN wirklich brauchst: im Homeoffice, im Schlafzimmer oder im Garten. So findest du heraus, ob ein einzelnes Gerät reicht."
       },
       {
-        "name": "Anschlüsse am Gerät",
-        "text": "Prüfe, wie viele LAN-Anschlüsse du brauchst, etwa für PC, Konsole, Fernseher oder Netzwerkspeicher. Bei Mesh-Systemen lohnt der Blick darauf, ob auch die Zusatzpunkte Kabelanschlüsse haben. Ein USB-Port kann praktisch sein, wenn du Speicher oder einen Drucker im Netz teilen möchtest. Plane lieber ein, zwei Anschlüsse mehr ein."
+        "name": "LAN-Anschlüsse und Ausstattung",
+        "text": "Für Smart-TV, Spielekonsole oder Arbeitsrechner ist ein Kabel oft die stabilste Lösung. Achte daher auf genug LAN-Anschlüsse, am besten mit Gigabit-Tempo. Praktisch sind außerdem ein Gastzugang, eine Kindersicherung und, falls gewünscht, eine Telefonie-Funktion mit DECT-Basis."
       },
       {
-        "name": "Frequenzbänder und Kapazität",
-        "text": "Moderne Router funken auf mehreren Frequenzbändern. Dualband ist für viele Haushalte ein solider Standard, Triband bietet zusätzlichen Spielraum, besonders bei Mesh-Systemen mit vielen Geräten. Je mehr Smartphones, Streams und Smart-Home-Geräte parallel laufen, desto mehr lohnt sich ein Gerät mit reichlich Kapazität und guter Verteilung der Verbindungen."
-      },
-      {
-        "name": "Sicherheit und Updates",
-        "text": "Ein Router ist die Eingangstür zu deinem Heimnetz, deshalb lohnt sich ein Gerät mit verlässlichen Sicherheitsupdates. Achte auf aktuelle Verschlüsselung, einen Gastzugang und die Möglichkeit, Updates automatisch einzuspielen. So bleibt dein Netz gepflegt, ohne dass du dich ständig darum kümmern musst, und du surfst entspannt."
-      },
-      {
-        "name": "Einrichtung und Bedienung",
-        "text": "Gute Technik darf sich einfach anfühlen. Viele Geräte lassen sich per App oder Assistent in wenigen Schritten einrichten. Schau, ob die Oberfläche verständlich ist und Funktionen wie Kindersicherung, Zeitpläne oder Gastnetz gut erreichbar sind. Wenn du ungern in Menüs stöberst, ist eine übersichtliche App Gold wert."
+        "name": "Bedienung und Updates",
+        "text": "Ein gutes Gerät sollte sich leicht einrichten lassen, per App oder Weboberfläche. FRITZ!Box-Modelle sind für ihre verständliche Oberfläche bekannt, TP-Link setzt auf einfache Apps. Regelmäßige Software-Updates halten dein Netz auf aktuellem Stand und bringen oft zusätzliche Funktionen."
       }
     ],
     "mistakes": [
-      "Miss vorher grob aus, welche Räume dein WLAN abdecken soll, dann wählst du gleich die passende Größe zwischen Einzelrouter und Mesh.",
-      "Stelle den Router zentral und frei auf statt im Schrank, dann holst du aus jedem Gerät mehr Reichweite heraus.",
-      "Prüfe vor dem Kauf, welchen Anschluss dein Internettarif nutzt, dann passt dein neuer Router sofort zum Modem oder zur Glasfaserdose.",
-      "Achte darauf, dass deine wichtigsten Geräte den WLAN-Standard unterstützen, dann nutzt du die Vorteile eines neuen Routers wirklich aus.",
-      "Verbinde Mesh-Punkte wenn möglich per Kabel, dann bleibt das Netz auch bei vielen Geräten schön stabil."
+      "Prüfe zuerst deinen Anschluss (DSL, Kabel oder Glasfaser), dann kaufst du den Router mit dem passenden Modem oder ohne.",
+      "Stelle den Router zentral und frei auf, dann erreicht das Signal mehr Räume als im Schrank oder hinter dem Fernseher.",
+      "Kombiniere Mesh-Geräte möglichst innerhalb eines Systems, dann arbeiten sie zuverlässig zusammen.",
+      "Plane für große Wohnungen gleich ein Mesh-Set ein, dann sparst du dir spätere Umwege mit einzelnen Repeatern."
     ],
     "faq": [
       {
-        "question": "Was ist der Unterschied zwischen Router und Mesh?",
-        "answer": "Ein Router ist ein einzelnes Gerät, das dein WLAN von einer Stelle aus verteilt. Ein Mesh-System besteht aus mehreren Punkten, die zusammen ein einheitliches Netz bilden. Dadurch erreichst du auch entfernte Räume oder Etagen, und deine Geräte wechseln automatisch zum besten Punkt, ohne dass du etwas umstellen musst."
+        "question": "Was ist besser: ein WLAN-Router oder ein Mesh-System?",
+        "answer": "Das hängt von deinem Zuhause ab. In kleineren Wohnungen reicht ein guter Router meist völlig aus. Bei mehreren Etagen, dicken Wänden oder vielen Zimmern bringt ein Mesh-System mit mehreren Einheiten eine gleichmäßigere Abdeckung und wechselt beim Herumlaufen automatisch zum besten Punkt."
       },
       {
-        "question": "Brauche ich für mein Zuhause ein Mesh-System?",
-        "answer": "Nicht unbedingt. In kleineren Wohnungen reicht ein gut platzierter Router häufig völlig aus. Mesh lohnt sich besonders bei mehreren Etagen, dicken Wänden oder verwinkelten Grundrissen. Mach am besten einen Rundgang mit dem Smartphone und schau, wo das Signal schwächer wird. Das zeigt dir schnell, was zu dir passt."
+        "question": "Brauche ich zusätzlich ein Modem?",
+        "answer": "Das kommt auf den Router und deinen Anschluss an. Modelle wie die FRITZ!Box 7590 AX (DSL) oder 6690 Cable (Kabel) haben das Modem schon eingebaut. Geräte wie der Archer AX55 oder die FRITZ!Box 4060 hängen dagegen an einem vorhandenen Modem oder Glasfaser-Abschlussgerät."
       },
       {
-        "question": "Kann ich meinen Router vom Anbieter einfach ersetzen?",
-        "answer": "In vielen Fällen ja, denn oft darfst du ein eigenes Gerät verwenden. Prüfe vorab, welche Anschlussart du hast und ob der Anbieter die Zugangsdaten bereitstellt. Bei Glasfaser oder Kabel brauchst du manchmal ein passendes Modem. Ein Blick in die Unterlagen deines Anbieters schafft schnell Klarheit."
+        "question": "Reicht Wi-Fi 6 für den Alltag aus?",
+        "answer": "Für die meisten Haushalte ja. Wi-Fi 6 versorgt Streaming, Homeoffice, Smartphones und Smart-Home-Geräte gleichzeitig gut. Neuere Standards gibt es inzwischen auch, sie lohnen sich vor allem, wenn deine Endgeräte sie ebenfalls unterstützen und du das Maximum herausholen möchtest."
       },
       {
-        "question": "Wie finde ich den besten Platz für meinen Router?",
-        "answer": "Am besten stellst du ihn zentral, frei sichtbar und möglichst auf Augenhöhe oder etwas höher auf. Vermeide Schränke, Ecken und die Nähe zu großen Metallflächen oder Mikrowellen. Teste anschließend an mehreren Stellen im Haus die Verbindung, und verschiebe das Gerät bei Bedarf einfach um ein paar Meter."
+        "question": "Kann ich eine FRITZ!Box mit einem TP-Link Mesh kombinieren?",
+        "answer": "Ein echtes Mesh funktioniert in der Regel am besten innerhalb eines Systems. Willst du eine FRITZ!Box nutzen und das Netz erweitern, wähle passende FRITZ!-Geräte. Ein TP-Link Deco bildet sein eigenes Mesh, das du hinter deinem vorhandenen Router betreiben kannst."
       },
       {
-        "question": "Hilft ein Repeater statt eines neuen Routers?",
-        "answer": "Ein Repeater kann einzelne Funklöcher gut schließen und ist eine unkomplizierte Ergänzung. Er verlängert das bestehende Signal, bildet aber meist kein so nahtloses Gesamtnetz wie ein Mesh-System. Wenn du nur einen Raum zusätzlich versorgen möchtest, ist er einen Blick wert. Für ein ganzes Haus ist Mesh meist komfortabler."
+        "question": "Wo sollte ich den WLAN-Router am besten aufstellen?",
+        "answer": "Am besten zentral in der Wohnung, erhöht und möglichst frei. Vermeide Schränke, Ecken und die Nähe zu großen Metallflächen oder Mikrowellen. So verteilt sich das Signal gleichmäßiger, und du erreichst auch weiter entfernte Zimmer mit besserem Empfang."
       }
     ],
-    "summary": "Kurz gesagt: Wenn du Wohnung, Anschluss und Geräte kennst, findest du leicht heraus, ob ein einzelner Router oder ein Mesh-System dein WLAN glücklich macht – und startest mit gutem Gefühl in schnelles Netz in jedem Raum.",
+    "summary": "Kurz gesagt: Mit DSL passt die FRITZ!Box 7590 AX, mit Kabel die 6690 Cable, mit vorhandenem Modem der Archer AX55 oder die FRITZ!Box 4060, und für große Wohnungen ist das Deco X20 als Mesh ein Volltreffer.",
     "shopping": [
       {
-        "label": "WLAN-Router",
-        "query": "WLAN Router",
-        "reason": "Der Klassiker für Wohnungen mit überschaubarem Grundriss und einfacher Einrichtung."
+        "label": "Mesh-WLAN-Set",
+        "query": "Mesh WLAN System",
+        "reason": "Für größere Wohnungen und Häuser mit Funklöchern."
       },
       {
-        "label": "Mesh-System",
-        "query": "Mesh WLAN System",
-        "reason": "Ideal für mehrere Etagen, Häuser und Räume, in denen das Signal bisher schwächelt."
+        "label": "WLAN-Router Wi-Fi 6",
+        "query": "WLAN Router Wi-Fi 6",
+        "reason": "Moderne Router für viele Geräte gleichzeitig."
       },
       {
         "label": "WLAN-Repeater",
         "query": "WLAN Repeater",
-        "reason": "Eine unkomplizierte Ergänzung, um einzelne Funklöcher zu schließen."
+        "reason": "Zum Schließen einzelner Funklöcher im Netz."
       }
     ],
-    "image_alt": "Moderner WLAN-Router steht frei auf einem Regal im hellen Wohnzimmer, daneben ein Smartphone und ein Laptop."
+    "image_query": "wifi router home",
+    "image_alt": "Ein weißer WLAN-Router steht auf einem Regal in einem hellen Wohnzimmer."
   },
   "topic": {
     "slug": "wlan-router",
     "title": "WLAN-Router und Mesh",
-    "keyword": "WLAN Router kaufen",
+    "keyword": "bester WLAN Router",
     "category": "Netz"
   },
   "draft": null,
-  "drafted_at": "2026-11-29T05:21:19+00:00",
-  "updated_at": "2026-11-29T05:21:19+00:00"
+  "drafted_at": "2026-12-13T05:23:56+00:00",
+  "updated_at": "2026-12-13T05:23:56+00:00",
+  "photo": {
+    "id": "pixabay:5436146",
+    "query": "wifi router home",
+    "photographer": "USA-Reiseblogger",
+    "photographer_url": "https://pixabay.com/users/USA-Reiseblogger-328188/",
+    "page_url": "https://pixabay.com/photos/modem-antenna-router-technology-5436146/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

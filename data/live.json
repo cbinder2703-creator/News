@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-12T17:18:12+00:00",
+ "updated_at": "2026-12-13T05:23:56+00:00",
  "live": [
+  {
+   "id": "46fb9d8c3b",
+   "slug": "gopro-hero11-black-mini-46fb9d",
+   "created_at": "2026-12-13T05:20:09+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "GoPro HERO11 Black Mini für 144,95 Euro: 5,3K60 für deine Abenteuer",
+   "teaser": "Die kompakte GoPro HERO11 Black Mini filmt in 5,3K mit 60 Bildern pro Sekunde und kostet Stand 12.12. 144,95 Euro statt 170 Euro."
+  },
+  {
+   "id": "966dab9d28",
+   "slug": "mac-mini-m4-preis-966dab",
+   "created_at": "2026-12-13T05:19:33+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Mac Mini M4 für 904,95 Euro: 512 GB und 16 GB RAM zum Deal-Preis",
+   "teaser": "Der kompakte Mac Mini M4 mit 16 GB RAM und 512 GB Speicher ist gut 150 Euro günstiger: ein starker Preis für deinen Schreibtisch."
+  },
+  {
+   "id": "bb91836a85",
+   "slug": "ecovacs-deebot-x2-combo-bb9183",
+   "created_at": "2026-12-13T05:18:52+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Ecovacs Deebot X2 Combo für 245 Euro: Saugen, Wischen, Handsauger im Set",
+   "teaser": "Saugroboter, Wischfunktion, OMNI-Station und Handstaubsauger: Das Ecovacs Deebot X2 Combo Set gibt es für Mitglieder bei pld24 für 245 Euro."
+  },
   {
    "id": "b9e87db750",
    "slug": "carrera-first-mario-kart-b9e87d",
