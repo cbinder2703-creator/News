@@ -157,5 +157,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-14T05:24:43+00:00",
-  "updated_at": "2026-12-14T05:24:43+00:00"
+  "updated_at": "2026-12-14T05:24:43+00:00",
+  "photo": {
+    "id": "pixabay:2568850",
+    "query": "living room tv",
+    "photographer": "StockSnap",
+    "photographer_url": "https://pixabay.com/users/StockSnap-894430/",
+    "page_url": "https://pixabay.com/photos/interior-living-room-lifestyle-2568850/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }
