@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-13T17:24:11+00:00",
+ "updated_at": "2026-12-14T05:24:43+00:00",
  "live": [
+  {
+   "id": "cd2ea75b44",
+   "slug": "aeg-heissluftfritteuse-doppelkorb-cd2ea7",
+   "created_at": "2026-12-14T05:20:34+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "AEG Airfryer AAFD11B im Doppelpack: 11 Liter, zwei Körbe, 175 Euro",
+   "teaser": "Die AEG Heißluftfritteuse mit Doppelkorb gibt es im Doppelpack für 175 Euro statt 280 Euro (Stand 13.12.) – Platz für ganze Menüs."
+  },
+  {
+   "id": "33297b9734",
+   "slug": "soundbar-mit-subwoofer-33297b",
+   "created_at": "2026-12-14T05:19:56+00:00",
+   "rubrik": "Ratgeber",
+   "headline": "Soundbar mit Subwoofer: Kinosound für TV und Beamer ohne Kabelchaos",
+   "teaser": "Mehr Wumms für Film, Serie und Match: So findest du die Soundbar mit Subwoofer, die zu deinem TV oder Beamer passt."
+  },
+  {
+   "id": "f371704608",
+   "slug": "roborock-qrevo-slim-preis-f37170",
+   "created_at": "2026-12-14T05:19:06+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Roborock Qrevo Slim für 323,10 Euro: Saugen, Wischen, Selbstentleerung",
+   "teaser": "Saugen, wischen und den Staubbehälter automatisch leeren lassen: Der Qrevo Slim kostet Stand 13.12. nur 323,10 Euro statt 649 Euro neu."
+  },
   {
    "id": "61a21a80c7",
    "slug": "echo-dot-2026-61a21a",
