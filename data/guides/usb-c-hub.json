@@ -150,5 +150,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-15T11:24:28+00:00",
-  "updated_at": "2026-12-15T11:24:28+00:00"
+  "updated_at": "2026-12-15T11:24:28+00:00",
+  "photo": {
+    "id": "pixabay:2381729",
+    "query": "usb c hub laptop",
+    "photographer": "LYRL",
+    "photographer_url": "https://pixabay.com/users/LYRL-4788813/",
+    "page_url": "https://pixabay.com/photos/macbook-pro-adapter-usb-c-macbook-2381729/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

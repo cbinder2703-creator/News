@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-15T11:24:28+00:00",
+ "updated_at": "2026-12-15T17:24:05+00:00",
  "live": [
+  {
+   "id": "3bf3181cfa",
+   "slug": "feandrea-katzenbrunnen-3bf318",
+   "created_at": "2026-12-15T17:20:27+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Feandrea Katzenbrunnen für 11,84 Euro: Frisches Wasser für deine Katze",
+   "teaser": "Fließendes Wasser macht Katzen Lust aufs Trinken: Der Feandrea Katzenbrunnen mit 4,5 Litern kostet Stand 15.12. nur 11,84 Euro bei Amazon."
+  },
+  {
+   "id": "157332b634",
+   "slug": "steelseries-apex-3-157332",
+   "created_at": "2026-12-15T17:19:49+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Steelseries Apex 3 unter 50 Euro: leise tippen, RGB genießen",
+   "teaser": "Leise Membrantechnik, Schutz vor verschütteten Getränken und magnetische Handballenauflage: die Steelseries Apex 3 gibt es unter 50 Euro."
+  },
+  {
+   "id": "6fe0a0742f",
+   "slug": "bose-quiet-comfort-2-angebot-6fe0a0",
+   "created_at": "2026-12-15T17:19:06+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Bose Quiet Comfort 2: 110 Euro Ersparnis bei Amazon für neue ANC-Kopfhörer",
+   "teaser": "Die neuen ANC-Kopfhörer von Bose bringen Funktionen des Ultra-Modells mit und sind bei Amazon um 110 Euro reduziert (Stand 15.12.)."
+  },
   {
    "id": "c25a6104ab",
    "slug": "galaxy-s26-allnet-flat-c25a61",
@@ -456,14 +480,6 @@
    "rubrik": "Kurz erklärt",
    "headline": "Google Assistant abgeschaltet: Dein Lautsprecher bekommt Gemini",
    "teaser": "Ab nächstem Sommer zieht Gemini für Google Home auf smarte Lautsprecher und Displays ein, und dein Gerät bleibt im Einsatz."
-  },
-  {
-   "id": "5a7824f21a",
-   "slug": "balkonkraftwerk-200-euro-5a7824",
-   "created_at": "2026-11-22T20:07:19+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Balkonkraftwerk für 200 Euro: Zwei bifaziale Module bei Amazon",
-   "teaser": "Balkonkraftwerk 200 Euro bei Amazon: Zwei bifaziale Module machen den Einstieg in Sonnenstrom vom Balkon richtig reizvoll."
   }
  ]
 }
