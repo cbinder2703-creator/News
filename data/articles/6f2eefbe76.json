@@ -122,5 +122,14 @@
     "guide": ""
   },
   "published": {},
-  "asin_checked": true
+  "asin_checked": true,
+  "photo": {
+    "id": "pixabay:657719",
+    "query": "vacuum cleaner apartment",
+    "photographer": "stevepb",
+    "photographer_url": "https://pixabay.com/users/stevepb-282134/",
+    "page_url": "https://pixabay.com/photos/vacuum-cleaner-carpet-cleaner-657719/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }
