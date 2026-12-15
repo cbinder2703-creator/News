@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-15T05:23:35+00:00",
+ "updated_at": "2026-12-15T11:24:28+00:00",
  "live": [
+  {
+   "id": "c25a6104ab",
+   "slug": "galaxy-s26-allnet-flat-c25a61",
+   "created_at": "2026-12-15T11:20:45+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Galaxy S26 Allnet-Flat ab 89 Euro: dazu iPhone 17 Pro mit 100 GB",
+   "teaser": "Zwei Handy-Pakete mit Tarif und Wechselbonus: Galaxy S26 mit 20 GB 5G oder iPhone 17 Pro mit 100 GB im Telekom-Netz. Welches passt zu dir?"
+  },
+  {
+   "id": "cb5791eac3",
+   "slug": "worx-wg733e-preis-cb5791",
+   "created_at": "2026-12-15T11:19:57+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "WORX WG733E Preis: Akku-Rasenmäher für 149,50 Euro",
+   "teaser": "Der WORX WG733E mäht kabelfrei mit 33 cm Schnittbreite und kostet 149,50 statt 199 Euro (Stand 15.12.): wendig für kleine bis mittlere Gärten."
+  },
+  {
+   "id": "ec29520866",
+   "slug": "tsun-dcu2000lite-preis-ec2952",
+   "created_at": "2026-12-15T11:19:20+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "TSUN DCU2000Lite Preis: 4 kWh Solarstrom-Speicher für 497 Euro",
+   "teaser": "Mittagssonne abends nutzen: Der TSUN DCU2000Lite bringt 4 kWh Speicher für dein Balkonkraftwerk, aktuell für 497 Euro."
+  },
   {
    "id": "1b45a4e522",
    "slug": "pyrex-schmortopf-gusseisen-1b45a4",
