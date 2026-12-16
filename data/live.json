@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-16T05:23:55+00:00",
+ "updated_at": "2026-12-16T11:24:17+00:00",
  "live": [
+  {
+   "id": "2217123633",
+   "slug": "zendure-solarflow-1600-ac-preis-221712",
+   "created_at": "2026-12-16T11:20:36+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Zendure SolarFlow 1600 AC+: 1,92 kWh Balkonspeicher für 338,37 Euro",
+   "teaser": "Mittagsstrom fürs Abendessen: Der Zendure SolarFlow 1600 AC+ speichert 1,92 kWh. Dazu zeigt Anker Solix, wie weit sich ein Speicher ausbauen lässt."
+  },
+  {
+   "id": "e67fd61280",
+   "slug": "tcl-65p7l-preis-e67fd6",
+   "created_at": "2026-12-16T11:20:00+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "TCL 65P7L: 65 Zoll QLED für 499 Euro statt 709 Euro",
+   "teaser": "Großes Bild, kräftige Farben, 210 Euro weniger: Der TCL 65P7L ist bei den X-Mas Deals von Media Markt im Angebot."
+  },
+  {
+   "id": "ea38e16d78",
+   "slug": "gigabyte-mo32u24-preis-ea38e1",
+   "created_at": "2026-12-16T11:19:20+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "GigaByte MO32U24: 32-Zoll-QD-OLED mit 240 Hz für 696,22 Euro",
+   "teaser": "Der GigaByte MO32U24 Preis: großes QD-OLED-Bild mit 240 Hz und 4K, Stand 16.12. rund 203 Euro unter den 899 Euro von zuvor."
+  },
   {
    "id": "ee602db15f",
    "slug": "maxxicharge-v2-speicher-ee602d",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Fanttik S2 Pro Preis: Erstmals unter 50 Euro mit 20 Bits",
    "teaser": "Sieben Drehmomentstufen, 20 Bits, vom Smartphone bis zum Schrank: Der Fanttik S2 Pro kostet zum Black Friday erstmals weniger als 50 Euro."
-  },
-  {
-   "id": "22a2957661",
-   "slug": "coros-vertix-4-22a295",
-   "created_at": "2026-11-24T16:17:10+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "Coros Vertix 4: Outdoor-Uhr mit Taschenlampe und Monats-Akku",
-   "teaser": "Die Coros Vertix 4 vereint AMOLED-Display, schnelle Karten, Taschenlampe und einen Akku, der einen Monat halten soll: ein Traum für alle Outdoor-Fans."
-  },
-  {
-   "id": "681887a749",
-   "slug": "odyssey-g6-1100-hertz-681887",
-   "created_at": "2026-11-24T15:49:44+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "Odyssey G6: Bis zu 1100 Bilder pro Sekunde für superflüssiges Gaming",
-   "teaser": "Odyssey G6 1100 Hertz: Samsungs neuer Gaming-Monitor macht schnelle Spiele butterweich, in WQHD ebenso wie in Full HD."
-  },
-  {
-   "id": "362151cf76",
-   "slug": "nvidia-treiber-ssd-362151",
-   "created_at": "2026-11-24T15:49:44+00:00",
-   "rubrik": "Kurz erklärt",
-   "headline": "Nvidia-Treiber und SSD: So hältst du deinen PC in Minuten fit",
-   "teaser": "Nvidia Treiber SSD: Mit zwei kurzen Checks weißt du, welche Treiberversion läuft und wie gesund deine SSD ist."
   }
  ]
 }

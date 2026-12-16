@@ -1,0 +1,170 @@
+{
+  "id": "kb-controller",
+  "slug": "controller",
+  "created_at": "2026-12-16T11:24:17+00:00",
+  "article": {
+    "headline": "Bester Controller 2026: Modelle für PC und Konsole im Überblick",
+    "seo_title": "Bester Controller 2026: Top-Modelle für PC & Konsole",
+    "meta_description": "Bester Controller 2026? Unsere Empfehlungen für PC, Xbox, PlayStation und Switch – dazu Kaufberatung, damit du das passende Modell findest.",
+    "intro": "Wer den besten Controller für PC und Konsole sucht, will vor allem ein Gamepad, das gut in der Hand liegt und ohne Gefummel funktioniert. Unsere Liste zeigt fünf beliebte Modelle für verschiedene Bedürfnisse, vom Allrounder bis zum Profi-Pad. Schau zuerst, auf welcher Plattform du spielst, dann findest du dein Modell in wenigen Minuten.",
+    "picks": [
+      {
+        "name": "Xbox Wireless Controller",
+        "best_for": "Allrounder für PC und Xbox",
+        "text": "Der Xbox Wireless Controller ist der Allrounder für alle, die am PC und an der Xbox spielen. Er liegt angenehm in der Hand, wird von Windows ohne Umwege erkannt und lässt sich per Bluetooth oder USB-C verbinden. Viele PC-Spiele sind ohnehin auf dieses Layout ausgelegt, du startest also schnell und ohne lange Einrichtung.",
+        "highlights": [
+          "Verbindung per Bluetooth oder USB-C",
+          "Griffige, strukturierte Oberfläche",
+          "Für Xbox und Windows-PC geeignet"
+        ],
+        "query": "Xbox Wireless Controller"
+      },
+      {
+        "name": "Sony DualSense Wireless-Controller",
+        "best_for": "PS5-Spiele mit viel Gefühl",
+        "text": "Wenn du eine PlayStation 5 hast, ist der DualSense die erste Wahl: Die adaptiven Trigger und das feine haptische Feedback lassen Spiele spürbar lebendiger wirken. Auch am PC macht er eine gute Figur, besonders über Steam. Wer auf der Couch gern mittendrin statt nur dabei sein will, bekommt hier richtig viel Spielgefühl.",
+        "highlights": [
+          "Adaptive Trigger und haptisches Feedback",
+          "Integriertes Mikrofon",
+          "Aufladung per USB-C"
+        ],
+        "query": "Sony DualSense Wireless-Controller"
+      },
+      {
+        "name": "Nintendo Switch Pro Controller",
+        "best_for": "Lange Switch-Sessions",
+        "text": "Der Nintendo Switch Pro Controller ist der Komfort-Tipp für lange Sessions an der Switch. Das Gamepad liegt satt in der Hand, hat ein klassisches Layout und bringt Bewegungssteuerung mit. Am PC funktioniert er über Steam ebenfalls gut, falls du mit einem einzigen Controller zwischen beiden Welten wechseln möchtest.",
+        "highlights": [
+          "Bewegungssteuerung integriert",
+          "HD-Rumble-Vibration",
+          "Aufladung per USB-C"
+        ],
+        "query": "Nintendo Switch Pro Controller"
+      },
+      {
+        "name": "8BitDo Pro 2 Bluetooth Controller",
+        "best_for": "Flexibel auf mehreren Plattformen",
+        "text": "Der 8BitDo Pro 2 ist spannend für alle, die ein Gamepad für viele Systeme suchen. Er verbindet sich per Bluetooth mit PC, Switch und Android-Geräten, bietet zwei Zusatztasten auf der Rückseite und lässt sich per Software anpassen. Ein beliebter Tipp für Spieler, die nicht an eine Konsolenmarke gebunden sein wollen.",
+        "highlights": [
+          "Bluetooth für PC, Switch und Android",
+          "Zusatztasten auf der Rückseite",
+          "Tastenbelegung per Software anpassbar"
+        ],
+        "query": "8BitDo Pro 2 Controller"
+      },
+      {
+        "name": "Xbox Elite Wireless Controller Series 2",
+        "best_for": "Profis und Feintuner",
+        "text": "Der Xbox Elite Wireless Controller Series 2 ist das Premium-Pad für Xbox und PC. Wechselbare Thumbsticks, Paddles an der Rückseite und einstellbare Trigger machen ihn zum Werkzeug für alle, die gern feinjustieren. Dazu gibt es ein praktisches Transportcase, damit er auch unterwegs gut aufgehoben ist.",
+        "highlights": [
+          "Wechselbare Sticks und Paddles",
+          "Einstellbare Trigger",
+          "Transportcase mit Ladefunktion"
+        ],
+        "query": "Xbox Elite Wireless Controller Series 2"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Bester Controller: Welche Arten gibt es?",
+        "text": "Im Kern gibt es drei Gruppen. Erstens die Original-Controller der Konsolen, etwa von Xbox, PlayStation und Nintendo: Sie sind perfekt auf ihre Konsole abgestimmt und meist auch am PC gut nutzbar. Zweitens Controller von Drittanbietern wie 8BitDo, die mehrere Plattformen bedienen und oft Extras wie Zusatztasten mitbringen. Drittens Pro-Modelle mit austauschbaren Teilen und einstellbaren Triggern für alle, die ihr Gamepad individuell anpassen möchten. Dazu kommt die Frage nach der Verbindung: Per Kabel ist alles einfach und verzögerungsarm, per Bluetooth oder Funk sitzt du dafür bequem auf dem Sofa."
+      },
+      {
+        "heading": "Für wen lohnt sich welches Modell?",
+        "text": "Spielst du hauptsächlich am PC und vielleicht auf der Xbox, ist der Xbox Wireless Controller ein unkomplizierter Start. Hast du eine PS5, passt der DualSense mit seinem haptischen Feedback am besten zu deinen Spielen. Nintendo-Fans greifen zum Switch Pro Controller, der sich auch am PC nutzen lässt. Wer mehrere Geräte im Haushalt hat, fährt mit dem 8BitDo Pro 2 flexibel. Und wenn du in Shootern oder Rennspielen jedes Detail einstellen möchtest, lohnt sich der Xbox Elite Series 2. Überlege einfach, wo du am häufigsten spielst, und entscheide von dort aus."
+      },
+      {
+        "heading": "Controller am PC nutzen: So klappt der Einstieg",
+        "text": "Am PC ist der Einstieg meist leichter, als viele denken. Xbox-Controller werden von Windows in der Regel direkt erkannt, du musst sie nur per USB-C-Kabel anschließen oder über Bluetooth koppeln. Steam unterstützt außerdem viele weitere Gamepads, darunter DualSense und Switch Pro Controller, und lässt dich die Tastenbelegung bequem anpassen. Bei Spielen aus anderen Stores hilft es, in den Optionen nach Controller-Unterstützung zu schauen. Mit einem Kabel für die erste Verbindung und Bluetooth für den Alltag hast du das Beste aus beiden Welten."
+      }
+    ],
+    "criteria": [
+      {
+        "name": "Kompatibilität",
+        "text": "Prüfe zuerst, mit welchen Geräten der Controller laufen soll. Konsolen-Originale arbeiten auf ihrer eigenen Plattform am besten, viele funktionieren zusätzlich am PC. Wer mehrere Systeme nutzt, schaut auf Modelle mit breiter Unterstützung wie den 8BitDo Pro 2. Ein Blick in die Herstellerangaben verrät, welche Plattformen offiziell unterstützt werden."
+      },
+      {
+        "name": "Verbindung: Kabel, Bluetooth oder Funk",
+        "text": "Per Kabel hast du eine stabile Verbindung und lädst nebenbei. Bluetooth ist bequem und funktioniert mit vielen Geräten, ohne dass du einen Empfänger brauchst. Manche Controller bieten beides. Überlege, ob du am Schreibtisch oder auf dem Sofa spielst, und wähle die Verbindung, die zu deinem Alltag passt."
+      },
+      {
+        "name": "Ergonomie und Gefühl",
+        "text": "Ein Controller soll sich auch nach einer langen Session noch gut anfühlen. Achte auf Größe, Gewicht und Griffform, denn jede Hand ist anders. Strukturierte Griffflächen sorgen für Halt. Wenn du kleine oder große Hände hast, lohnt sich ein Blick auf Erfahrungsberichte zur Handlage, bevor du dich entscheidest."
+      },
+      {
+        "name": "Zusatztasten und Anpassung",
+        "text": "Rückseitige Tasten oder Paddles lassen dich Aktionen belegen, ohne den Daumen vom Stick zu nehmen. Das ist besonders in Shootern und Action-Spielen praktisch. Einsteiger kommen gut ohne aus, Fortgeschrittene freuen sich über Software zur Tastenbelegung und einstellbare Trigger, wie sie Pro-Modelle bieten."
+      },
+      {
+        "name": "Akku und Stromversorgung",
+        "text": "Manche Controller haben einen fest verbauten Akku, andere arbeiten mit Batterien oder wechselbaren Akkus. Der integrierte Akku wird bequem per USB-C geladen und ist sofort einsatzbereit. Wer viel spielt, freut sich über eine Ladestation oder die Möglichkeit, bei Bedarf mit Kabel weiterzuspielen."
+      }
+    ],
+    "mistakes": [
+      "Achte auf die offiziell unterstützten Plattformen, dann steht dem Spielspaß am PC und an der Konsole nichts im Weg.",
+      "Wähle die Größe und Form passend zu deiner Hand, dann bleibt das Spielen auch nach Stunden angenehm.",
+      "Plane ein USB-C-Kabel ein, dann kannst du jederzeit koppeln, laden und notfalls kabelgebunden spielen.",
+      "Prüfe vor dem Kauf, ob deine Lieblingsspiele Controller-Unterstützung haben, dann bekommst du das Spielgefühl, das du dir wünschst."
+    ],
+    "faq": [
+      {
+        "question": "Kann ich einen Xbox-Controller am PC verwenden?",
+        "answer": "Ja, das ist ein beliebter Weg. Du kannst den Xbox Wireless Controller per USB-C-Kabel anschließen oder per Bluetooth mit dem PC koppeln. Windows erkennt ihn in der Regel sofort, und viele PC-Spiele sind bereits auf das Layout abgestimmt. So spielst du ohne lange Einrichtung."
+      },
+      {
+        "question": "Funktioniert der PS5-Controller am PC?",
+        "answer": "Ja, der DualSense lässt sich per USB-C oder Bluetooth am PC nutzen. Besonders gut klappt das über Steam, wo du die Tastenbelegung bequem anpassen kannst. Welche Zusatzfunktionen wie adaptive Trigger unterstützt werden, hängt vom jeweiligen Spiel ab."
+      },
+      {
+        "question": "Welcher Controller passt zu mehreren Plattformen?",
+        "answer": "Wer mit einem Gamepad mehrere Geräte bedienen möchte, schaut auf Modelle wie den 8BitDo Pro 2. Er verbindet sich per Bluetooth mit PC, Switch und Android-Geräten. Prüfe vor dem Kauf trotzdem die Herstellerangaben, damit deine Wunschplattform sicher dabei ist."
+      },
+      {
+        "question": "Lohnt sich ein Pro-Controller wie der Xbox Elite?",
+        "answer": "Ein Pro-Controller lohnt sich für alle, die gern viel spielen und ihr Gamepad individuell einstellen möchten. Wechselbare Sticks, Paddles und anpassbare Trigger bringen Komfort und Präzision. Für gelegentliche Spielerinnen und Spieler reicht meist ein Standardmodell, das auch toll funktioniert."
+      },
+      {
+        "question": "Kabel oder kabellos: Was ist besser?",
+        "answer": "Beides hat seine Stärken. Per Kabel bekommst du eine stabile Verbindung ohne Akku-Sorgen, ideal am Schreibtisch. Kabellos sitzt du dagegen flexibel auf dem Sofa. Viele Controller bieten beides, sodass du je nach Situation wählen kannst und das Beste aus beiden Welten bekommst."
+      }
+    ],
+    "summary": "Kurz gesagt: Der Xbox Wireless Controller ist der unkomplizierte Allrounder für PC und Xbox, der DualSense passt zur PS5, der Switch Pro Controller zur Nintendo-Welt, der 8BitDo Pro 2 zu mehreren Plattformen und der Xbox Elite Series 2 zu Profis.",
+    "shopping": [
+      {
+        "label": "Controller mit Rückentasten",
+        "query": "Controller Paddles Rückseite",
+        "reason": "Zusatztasten helfen in Shootern und Action-Spielen, ohne den Daumen vom Stick zu nehmen."
+      },
+      {
+        "label": "Bluetooth-Gamepad für PC",
+        "query": "Bluetooth Gamepad PC",
+        "reason": "Praktisch, wenn du kabellos am Rechner oder Laptop spielen möchtest."
+      },
+      {
+        "label": "Ladestation für Controller",
+        "query": "Controller Ladestation",
+        "reason": "Hält dein Gamepad immer bereit für die nächste Runde."
+      }
+    ],
+    "image_query": "game controller gaming",
+    "image_alt": "Ein Gamepad liegt auf einem Schreibtisch neben einem Gaming-PC."
+  },
+  "topic": {
+    "slug": "controller",
+    "title": "Controller für PC und Konsole",
+    "keyword": "bester Controller",
+    "category": "Gaming"
+  },
+  "draft": null,
+  "drafted_at": "2026-12-16T11:24:17+00:00",
+  "updated_at": "2026-12-16T11:24:17+00:00",
+  "photo": {
+    "id": "pixabay:2619483",
+    "query": "game controller gaming",
+    "photographer": "StockSnap",
+    "photographer_url": "https://pixabay.com/users/StockSnap-894430/",
+    "page_url": "https://pixabay.com/photos/sony-playstation-ps4-video-games-2619483/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
+}
