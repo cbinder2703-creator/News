@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-16T11:24:17+00:00",
+ "updated_at": "2026-12-16T17:24:43+00:00",
  "live": [
+  {
+   "id": "0b4466b361",
+   "slug": "jbl-partybox-130-preis-0b4466",
+   "created_at": "2026-12-16T17:20:14+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "JBL Partybox 130 für 299 Euro: Lichtshow, Bass und Mikro-Anschluss",
+   "teaser": "Die kompakte JBL Partybox 130 bringt Licht, Bass und Anschlüsse für Mikro und Gitarre mit – ideal für Partys ohne Steckdose."
+  },
+  {
+   "id": "f21d13a115",
+   "slug": "motorola-razr-70-plus-f21d13",
+   "created_at": "2026-12-16T17:19:40+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "Motorola Razr 70 Plus: großes Außendisplay für rund 650 Euro",
+   "teaser": "Das Motorola Razr 70 Plus bringt das große Außendisplay des Ultra-Modells in ein deutlich günstigeres Klapphandy für rund 650 Euro."
+  },
+  {
+   "id": "c77b239d92",
+   "slug": "anc-kopfhoerer-guenstig-c77b23",
+   "created_at": "2026-12-16T17:19:08+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Zwei ANC-Kopfhörer bei Amazon: Over-Ears ab 29,99 Euro, In-Ears mit LDAC",
+   "teaser": "Ruhe auf den Ohren zum kleinen Preis: ANC Kopfhörer günstig als In-Ear mit LDAC oder als Over-Ear ab 29,99 Euro (Stand 16.12.)."
+  },
   {
    "id": "2217123633",
    "slug": "zendure-solarflow-1600-ac-preis-221712",
@@ -456,30 +480,6 @@
    "rubrik": "Neuheiten-Check",
    "headline": "BMW-Update im Dezember: 24 neue Funktionen für dein Infotainment",
    "teaser": "Im Dezember bekommt dein BMW Zuwachs: 24 neue Funktionen für BMW OS 8.5, 9 und X machen das Cockpit noch einen Tick besser."
-  },
-  {
-   "id": "968194d85b",
-   "slug": "bambu-lab-p3c-968194",
-   "created_at": "2026-11-24T16:17:10+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "Bambu Lab P3C: Sieben Werkzeugköpfe für bunte Drucke in einem Rutsch",
-   "teaser": "Der Bambu Lab P3C wechselt zwischen sieben PrintTools und druckt Farben und Materialien in einem Rutsch, mit Fokus auf flexibles TPU."
-  },
-  {
-   "id": "5474c67c06",
-   "slug": "topdon-js2000-pro-5474c6",
-   "created_at": "2026-11-24T16:17:10+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Topdon JS2000 Pro: Starthilfe und Powerbank für rund 85 Euro",
-   "teaser": "Die Topdon JS2000 Pro startet Diesel bis 6 Liter und lädt nebenbei dein Handy – Stand 24.11. zum Black-Friday-Preis von rund 85 Euro."
-  },
-  {
-   "id": "79a6d4fba3",
-   "slug": "fanttik-s2-pro-preis-79a6d4",
-   "created_at": "2026-11-24T16:17:10+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Fanttik S2 Pro Preis: Erstmals unter 50 Euro mit 20 Bits",
-   "teaser": "Sieben Drehmomentstufen, 20 Bits, vom Smartphone bis zum Schrank: Der Fanttik S2 Pro kostet zum Black Friday erstmals weniger als 50 Euro."
   }
  ]
 }
