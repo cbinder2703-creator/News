@@ -126,5 +126,14 @@
     "guide": "smartphone"
   },
   "published": {},
-  "asin_checked": true
+  "asin_checked": true,
+  "photo": {
+    "id": "pixabay:4255885",
+    "query": "hand couch",
+    "photographer": "gracinistudios",
+    "photographer_url": "https://pixabay.com/users/gracinistudios-12649211/",
+    "page_url": "https://pixabay.com/photos/selfie-girl-young-female-friends-4255885/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

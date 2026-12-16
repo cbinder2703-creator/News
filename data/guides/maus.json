@@ -161,5 +161,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-15T17:23:10+00:00",
-  "updated_at": "2026-12-15T17:23:10+00:00"
+  "updated_at": "2026-12-15T17:23:10+00:00",
+  "photo": {
+    "id": "pixabay:581131",
+    "query": "computer mouse desk",
+    "photographer": "markusspiske",
+    "photographer_url": "https://pixabay.com/users/markusspiske-670330/",
+    "page_url": "https://pixabay.com/photos/office-home-office-creative-apple-581131/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

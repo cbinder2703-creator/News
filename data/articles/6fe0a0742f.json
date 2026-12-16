@@ -121,5 +121,14 @@
     "guide": "noise-cancelling-kopfhoerer"
   },
   "published": {},
-  "asin_checked": true
+  "asin_checked": true,
+  "photo": {
+    "id": "pixabay:4649625",
+    "query": "noise cancelling headphones",
+    "photographer": "Asotac",
+    "photographer_url": "https://pixabay.com/users/Asotac-13617520/",
+    "page_url": "https://pixabay.com/photos/evil-noice-cancelling-nc-700-4649625/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

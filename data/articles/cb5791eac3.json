@@ -121,5 +121,14 @@
     "guide": "akku-rasenmaeher"
   },
   "published": {},
-  "asin_checked": true
+  "asin_checked": true,
+  "photo": {
+    "id": "pixabay:2914172",
+    "query": "mower garden",
+    "photographer": "MonikaP",
+    "photographer_url": "https://pixabay.com/users/MonikaP-2515080/",
+    "page_url": "https://pixabay.com/photos/lawn-mower-lawn-robotic-lawnmower-2914172/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

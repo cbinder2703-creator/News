@@ -161,5 +161,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-15T17:22:18+00:00",
-  "updated_at": "2026-12-15T17:22:18+00:00"
+  "updated_at": "2026-12-15T17:22:18+00:00",
+  "photo": {
+    "id": "pixabay:7913431",
+    "query": "mechanical keyboard",
+    "photographer": "Storme22k",
+    "photographer_url": "https://pixabay.com/users/Storme22k-4337202/",
+    "page_url": "https://pixabay.com/photos/keyboard-keys-logitech-rgb-7913431/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

@@ -157,5 +157,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-15T17:24:05+00:00",
-  "updated_at": "2026-12-15T17:24:05+00:00"
+  "updated_at": "2026-12-15T17:24:05+00:00",
+  "photo": {
+    "id": "pixabay:7850765",
+    "query": "gaming mouse desk",
+    "photographer": "sumeet2002",
+    "photographer_url": "https://pixabay.com/users/sumeet2002-27920304/",
+    "page_url": "https://pixabay.com/photos/technology-techno-laptop-mouse-7850765/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

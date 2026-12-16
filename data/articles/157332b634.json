@@ -122,5 +122,14 @@
     "guide": "tastatur"
   },
   "published": {},
-  "asin_checked": true
+  "asin_checked": true,
+  "photo": {
+    "id": "pixabay:6981763",
+    "query": "gaming keyboard RGB",
+    "photographer": "Alexandra_Koch",
+    "photographer_url": "https://pixabay.com/users/Alexandra_Koch-621802/",
+    "page_url": "https://pixabay.com/photos/keyboard-computer-laptop-rgb-6981763/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

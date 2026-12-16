@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-15T17:24:05+00:00",
+ "updated_at": "2026-12-16T05:23:55+00:00",
  "live": [
+  {
+   "id": "ee602db15f",
+   "slug": "maxxicharge-v2-speicher-ee602d",
+   "created_at": "2026-12-16T05:20:30+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "Maxxicharge V2+: Balkonkraftwerk-Speicher mit 6900 Watt und Platz zum Wachsen",
+   "teaser": "Der Maxxicharge V2+ Speicher lädt per Sonne und Netz, wächst mit deinen Plänen und nimmt die Akkus des Vorgängers einfach mit."
+  },
+  {
+   "id": "48af869b85",
+   "slug": "nilfisk-core-140-preis-48af86",
+   "created_at": "2026-12-16T05:19:50+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Nilfisk Core 140 für 138,90 Euro: 140 bar Power samt Zubehör",
+   "teaser": "Der Preis des Nilfisk Core 140 liegt bei 138,90 Euro (Stand 15.12.): 140 bar und Zubehör für saubere Terrasse, Auto und Fahrrad."
+  },
+  {
+   "id": "625a80609f",
+   "slug": "sage-barista-touch-impress-preis-625a80",
+   "created_at": "2026-12-16T05:19:12+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Sage Barista Touch Impress: Siebträger mit Touchscreen für 807,95 Euro",
+   "teaser": "Der Sage Barista Touch Impress Preis liegt bei 807,95 statt 1.337 Euro: Espresso-Genuss mit Touchscreen für zu Hause (Stand 15.12.)."
+  },
   {
    "id": "3bf3181cfa",
    "slug": "feandrea-katzenbrunnen-3bf318",
@@ -456,30 +480,6 @@
    "rubrik": "Kurz erklärt",
    "headline": "Nvidia-Treiber und SSD: So hältst du deinen PC in Minuten fit",
    "teaser": "Nvidia Treiber SSD: Mit zwei kurzen Checks weißt du, welche Treiberversion läuft und wie gesund deine SSD ist."
-  },
-  {
-   "id": "325186d4b9",
-   "slug": "airpods-pro-3-black-friday-325186",
-   "created_at": "2026-11-24T15:49:44+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "AirPods Pro 3 Black Friday: Apples In-Ears bei Amazon unter 190 Euro",
-   "teaser": "Apples AirPods Pro 3 gibt es zum Black Friday bei Amazon für unter 190 Euro – ein Preis, der Lust macht, wenn du neue In-Ears suchst."
-  },
-  {
-   "id": "a87cccd177",
-   "slug": "gl-inet-schwachstelle-a87ccc",
-   "created_at": "2026-11-22T20:17:59+00:00",
-   "rubrik": "Kurz erklärt",
-   "headline": "GL.iNet Schwachstelle: Der Patch ist da und schützt deinen Router",
-   "teaser": "Für die Cloud-Fernverwaltung von GL.iNet gibt es einen Patch: Mit dem Update bringst du deinen Router wieder auf die sichere Seite."
-  },
-  {
-   "id": "694264ed35",
-   "slug": "google-assistant-abgeschaltet-694264",
-   "created_at": "2026-11-22T20:17:59+00:00",
-   "rubrik": "Kurz erklärt",
-   "headline": "Google Assistant abgeschaltet: Dein Lautsprecher bekommt Gemini",
-   "teaser": "Ab nächstem Sommer zieht Gemini für Google Home auf smarte Lautsprecher und Displays ein, und dein Gerät bleibt im Einsatz."
   }
  ]
 }
