@@ -154,5 +154,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-16T17:21:20+00:00",
-  "updated_at": "2026-12-16T17:21:20+00:00"
+  "updated_at": "2026-12-16T17:21:20+00:00",
+  "photo": {
+    "id": "pixabay:1504466",
+    "query": "gaming chair desk",
+    "photographer": "Tomasz_Mikolajczyk",
+    "photographer_url": "https://pixabay.com/users/Tomasz_Mikolajczyk-106840/",
+    "page_url": "https://pixabay.com/photos/game-player-headphones-computer-1504466/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

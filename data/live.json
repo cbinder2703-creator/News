@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-17T05:24:07+00:00",
+ "updated_at": "2026-12-17T11:24:06+00:00",
  "live": [
+  {
+   "id": "b54e5f25fe",
+   "slug": "heissluftfritteuse-18-liter-b54e5f",
+   "created_at": "2026-12-17T11:20:26+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Heißluftfritteuse 18 Liter: Cecofry FoodCourt 18000 für 109,46 Euro",
+   "teaser": "18 Liter Platz, Pizza-Fokus und knusprige Portionen für alle: Die Cecofry FoodCourt 18000 kostet Stand 17.12. 109,46 Euro statt 179 Euro."
+  },
+  {
+   "id": "d0432f5c77",
+   "slug": "pixel-11-pro-xl-vertrag-d0432f",
+   "created_at": "2026-12-17T11:19:53+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Pixel 11 Pro XL für 1 Euro: 50 GB 5G im Telekom-Netz plus 50 Euro Bonus",
+   "teaser": "Im Pixel 11 Pro XL Vertrag steckt ein Top-Smartphone für 1 Euro Zuzahlung, dazu 50 GB 5G im Telekom-Netz und ein Wechselbonus."
+  },
+  {
+   "id": "422d7cca20",
+   "slug": "xiaomi-tv-f-pro-preis-422d7c",
+   "created_at": "2026-12-17T11:19:16+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Xiaomi TV F Pro: 65 Zoll QLED für 359 Euro, 75 Zoll für 469 Euro",
+   "teaser": "Großes QLED-Bild mit Fire TV und Alexa: Der Xiaomi TV F Pro startet bei 359 Euro (Stand 17.12.). Welche Größe passt zu deinem Wohnzimmer?"
+  },
   {
    "id": "4ad81bbc25",
    "slug": "tablet-kaufberatung-4ad81b",
@@ -418,14 +442,6 @@
    "teaser": "Der Amazon Ember QLED Fire TV mit 55 Zoll, 4K und Alexa kostet 429,99 statt 799,99 Euro und macht Filme, Serien und Gaming zum Erlebnis."
   },
   {
-   "id": "58c6a986a7",
-   "slug": "heizkoerperthermostat-ohne-cloud-58c6a9",
-   "created_at": "2026-11-27T20:06:21+00:00",
-   "rubrik": "Ratgeber",
-   "headline": "Heizkörperthermostate ohne Cloud ab 30 Euro: Smart heizen zum Black Friday",
-   "teaser": "Smarte Heizkörperthermostate gibt es ab 30 Euro (Stand 27.11.), fast alle laufen ohne Cloud. So findest du das Modell, das zu dir passt."
-  },
-  {
    "id": "f063dcc3d7",
    "slug": "kodak-slidetag-f063dc",
    "created_at": "2026-11-27T20:06:21+00:00",
@@ -442,12 +458,12 @@
    "teaser": "Puls, Schlaf und Schritte im Blick, ohne Sportuhr-Preis: Die leichte Redmi Watch 6 Active kostet rund 40 Euro (Stand 27.11.)."
   },
   {
-   "id": "7f03945821",
-   "slug": "anker-laptop-powerbank-a1695-7f0394",
-   "created_at": "2026-11-27T19:31:28+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Anker Powerbank A1695: 165 Watt, Display und zwei Kabel unter 75 Euro",
-   "teaser": "Die Anker Laptop Powerbank A1695 bringt 165 Watt, Display und zwei Kabel mit und kostet am Black Friday bei Amazon unter 75 Euro (Stand 27.11.)."
+   "id": "58c6a986a7",
+   "slug": "heizkoerperthermostat-ohne-cloud-58c6a9",
+   "created_at": "2026-11-27T20:06:21+00:00",
+   "rubrik": "Ratgeber",
+   "headline": "Heizkörperthermostate ohne Cloud ab 30 Euro: Smart heizen zum Black Friday",
+   "teaser": "Smarte Heizkörperthermostate gibt es ab 30 Euro (Stand 27.11.), fast alle laufen ohne Cloud. So findest du das Modell, das zu dir passt."
   },
   {
    "id": "b5cfd69a67",
@@ -464,22 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Canon Zoemini 2 für 69 Euro: Smartphone-Fotos sofort in der Hand",
    "teaser": "Der mobile Fotodrucker Canon Zoemini 2 bringt deine Handy-Bilder aufs Papier und kostet bei Amazon zum Black Friday 69 Euro (Stand 26.11.)."
-  },
-  {
-   "id": "371fcfc5c9",
-   "slug": "logitech-g02-hero-371fcf",
-   "created_at": "2026-11-27T19:31:28+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Logitech G02 HERO: 25K-Sensor und elf Tasten für 26,98 Euro",
-   "teaser": "Präzision und viele Tasten zum kleinen Preis: Die Logitech G02 HERO kostet am Black Friday bei Amazon 26,98 Euro (Stand 27.11.)."
-  },
-  {
-   "id": "08925ec0b8",
-   "slug": "ueberwachungskamera-unter-20-euro-08925e",
-   "created_at": "2026-11-27T19:31:28+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Schwenkbare Überwachungskamera unter 20 Euro: Full-HD und Nachtsicht",
-   "teaser": "Eine schwenkbare Innenkamera mit Full-HD, Nachtsicht und Alexa-Unterstützung gibt es am Black Friday bei Amazon für unter 20 Euro."
   }
  ]
 }
