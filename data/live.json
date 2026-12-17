@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-16T17:24:43+00:00",
+ "updated_at": "2026-12-17T05:24:07+00:00",
  "live": [
+  {
+   "id": "4ad81bbc25",
+   "slug": "tablet-kaufberatung-4ad81b",
+   "created_at": "2026-12-17T05:20:23+00:00",
+   "rubrik": "Ratgeber",
+   "headline": "Tablet Kaufberatung: So findest du das Modell für Sofa und Schreibtisch",
+   "teaser": "Android oder iPadOS? Mit diesen Kriterien findest du das Tablet, das zum Surfen, Spielen, Arbeiten und Streamen perfekt zu dir passt."
+  },
+  {
+   "id": "c8c2e437e4",
+   "slug": "akku-staubsauger-angebot-c8c2e4",
+   "created_at": "2026-12-17T05:19:47+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Akku-Staubsauger mit 650 Watt für 132,99 Euro, dazu Dyson V10 reduziert",
+   "teaser": "Akku-Staubsauger im Angebot: kabellos saugen mit 650-Watt-Motor für 132,99 Euro, und der Dyson Cyclone V10 ist ebenfalls reduziert."
+  },
+  {
+   "id": "c4e3364422",
+   "slug": "airpods-5-preis-c4e336",
+   "created_at": "2026-12-17T05:19:09+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "AirPods 5 mit USB-C für 129,99 Euro: Geschenktipp bei MediaMarkt",
+   "teaser": "Der AirPods 5 Preis von 129,99 Euro macht die Ohrhörer mit USB-C-Ladecase zum Geschenktipp für dich oder jemanden, den du gern überraschst."
+  },
   {
    "id": "0b4466b361",
    "slug": "jbl-partybox-130-preis-0b4466",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Schwenkbare Überwachungskamera unter 20 Euro: Full-HD und Nachtsicht",
    "teaser": "Eine schwenkbare Innenkamera mit Full-HD, Nachtsicht und Alexa-Unterstützung gibt es am Black Friday bei Amazon für unter 20 Euro."
-  },
-  {
-   "id": "6ed17f52c6",
-   "slug": "balkonkraftwerk-mit-speicher-6ed17f",
-   "created_at": "2026-11-27T19:31:28+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Balkonkraftwerk mit Speicher: Solakon-Sets ab 689,99 Euro",
-   "teaser": "Sonnenstrom tagsüber ernten, abends nutzen: Die Black-Friday-Sets von Solakon bringen Module und Speicher zusammen, dazu gibt es Sets von Kleines Kraftwerk."
-  },
-  {
-   "id": "d62951ed54",
-   "slug": "tp-link-re330-black-friday-d62951",
-   "created_at": "2026-11-26T14:28:17+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "TP-Link RE330 Black Friday: Technik-Deals ab 18 Euro bei Amazon",
-   "teaser": "WLAN-Repeater, schwimmender Lautsprecher und Stream Deck: drei Amazon-Deals zum Black Friday, die richtig Lust machen (Stand 25.11.)."
-  },
-  {
-   "id": "f5c8878a6b",
-   "slug": "bmw-update-dezember-f5c887",
-   "created_at": "2026-11-26T14:28:17+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "BMW-Update im Dezember: 24 neue Funktionen für dein Infotainment",
-   "teaser": "Im Dezember bekommt dein BMW Zuwachs: 24 neue Funktionen für BMW OS 8.5, 9 und X machen das Cockpit noch einen Tick besser."
   }
  ]
 }
