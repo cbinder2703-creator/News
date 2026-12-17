@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-17T11:24:06+00:00",
+ "updated_at": "2026-12-17T17:24:50+00:00",
  "live": [
+  {
+   "id": "63c644dcda",
+   "slug": "bluetti-premium-30-v2-63c644",
+   "created_at": "2026-12-17T17:21:09+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Bluetti Premium 30 V2: 600 Watt und 320 Wh für 169 Euro",
+   "teaser": "Die Bluetti Premium 30 V2 lädt sogar leistungsstarke Notebooks direkt per USB-C und kostet bei Joybuy 169 Euro (Stand 17.12.)."
+  },
+  {
+   "id": "213a139ece",
+   "slug": "echo-spot-preis-213a13",
+   "created_at": "2026-12-17T17:20:47+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Echo Spot für 44,99 Euro: Smarter Wecker mit Alexa und sattem Klang",
+   "teaser": "Der Echo Spot kostet Stand 17.12. nur 44,99 Euro, und der Echo Studio mit Dolby Atmos ist günstiger geworden. Alexa-Sound für Nachttisch und Wohnzimmer."
+  },
+  {
+   "id": "3d9eae45fd",
+   "slug": "tcl-75-zoll-fernseher-3d9eae",
+   "created_at": "2026-12-17T17:20:09+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "75 Zoll TCL: Mini-LED für 799 Euro, Google-TV-Riese für 499 Euro",
+   "teaser": "Zwei 75-Zoll-Riesen von TCL bei Joybuy: Mini-LED mit bis zu 144 Hz oder 4K mit Google TV für 499 Euro. Welcher passt in dein Wohnzimmer?"
+  },
   {
    "id": "b54e5f25fe",
    "slug": "heissluftfritteuse-18-liter-b54e5f",
@@ -442,22 +466,6 @@
    "teaser": "Der Amazon Ember QLED Fire TV mit 55 Zoll, 4K und Alexa kostet 429,99 statt 799,99 Euro und macht Filme, Serien und Gaming zum Erlebnis."
   },
   {
-   "id": "f063dcc3d7",
-   "slug": "kodak-slidetag-f063dc",
-   "created_at": "2026-11-27T20:06:21+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "Kodak SlideTag: Retro-Dia mit Foto-Display und Tracker für 41,50 Euro",
-   "teaser": "Der Kodak SlideTag sieht aus wie ein Kodachrome-Dia, zeigt deine Lieblingsfotos und ist ein Bluetooth-Tracker für Schlüssel und Co."
-  },
-  {
-   "id": "262e133317",
-   "slug": "fitness-tracker-ab-30-euro-262e13",
-   "created_at": "2026-11-27T20:06:21+00:00",
-   "rubrik": "Ratgeber",
-   "headline": "Fitness-Tracker ab 30 Euro: Redmi Watch 6 Active für rund 40 Euro",
-   "teaser": "Puls, Schlaf und Schritte im Blick, ohne Sportuhr-Preis: Die leichte Redmi Watch 6 Active kostet rund 40 Euro (Stand 27.11.)."
-  },
-  {
    "id": "58c6a986a7",
    "slug": "heizkoerperthermostat-ohne-cloud-58c6a9",
    "created_at": "2026-11-27T20:06:21+00:00",
@@ -466,20 +474,12 @@
    "teaser": "Smarte Heizkörperthermostate gibt es ab 30 Euro (Stand 27.11.), fast alle laufen ohne Cloud. So findest du das Modell, das zu dir passt."
   },
   {
-   "id": "b5cfd69a67",
-   "slug": "lenovo-idea-tab-plus-b5cfd6",
-   "created_at": "2026-11-27T19:31:28+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Lenovo Idea Tab Plus mit Stift: 12,1 Zoll groß für unter 240 Euro",
-   "teaser": "Das Lenovo Idea Tab Plus bringt 12,1 Zoll und einen Eingabestift mit – in der Black Friday Woche bei Amazon für unter 240 Euro (Stand 26.11.)."
-  },
-  {
-   "id": "930b6d62f6",
-   "slug": "canon-zoemini-2-930b6d",
-   "created_at": "2026-11-27T19:31:28+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Canon Zoemini 2 für 69 Euro: Smartphone-Fotos sofort in der Hand",
-   "teaser": "Der mobile Fotodrucker Canon Zoemini 2 bringt deine Handy-Bilder aufs Papier und kostet bei Amazon zum Black Friday 69 Euro (Stand 26.11.)."
+   "id": "f063dcc3d7",
+   "slug": "kodak-slidetag-f063dc",
+   "created_at": "2026-11-27T20:06:21+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "Kodak SlideTag: Retro-Dia mit Foto-Display und Tracker für 41,50 Euro",
+   "teaser": "Der Kodak SlideTag sieht aus wie ein Kodachrome-Dia, zeigt deine Lieblingsfotos und ist ein Bluetooth-Tracker für Schlüssel und Co."
   }
  ]
 }
