@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-18T05:24:48+00:00",
+ "updated_at": "2026-12-18T11:24:13+00:00",
  "live": [
+  {
+   "id": "f55640e337",
+   "slug": "krups-coffee-crush-extra-preis-f55640",
+   "created_at": "2026-12-18T11:20:29+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Krups Coffee Crush Extra Preis: 329,99 Euro statt 421 Euro",
+   "teaser": "Frischer Kaffee auf Knopfdruck: Der Krups Coffee Crush Extra kostet im Deal 329,99 Euro statt 421 Euro."
+  },
+  {
+   "id": "0323665521",
+   "slug": "pixel-watch-5-preis-032366",
+   "created_at": "2026-12-18T11:19:48+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Pixel Watch 5 in 45 mm: ab 359 Euro, mit LTE nur 20 Euro mehr",
+   "teaser": "Die Pixel Watch 5 in 45 mm ist zurück: 359 Euro mit WLAN, 379 Euro mit LTE, jeweils in drei Farben zur Wahl."
+  },
+  {
+   "id": "52aa03d208",
+   "slug": "sennheiser-momentum-true-wireless-3-52aa03",
+   "created_at": "2026-12-18T11:19:10+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Sennheiser MOMENTUM True Wireless 3 für 74,72 €: satter Sound günstiger",
+   "teaser": "Satter, detailreicher Sound von Sennheiser: Die MOMENTUM True Wireless 3 kosten bei Amazon 74,72 Euro statt 100 Euro (Stand 18.12.)."
+  },
   {
    "id": "e65079a9de",
    "slug": "switchbot-stehlampe-matter-e65079",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Handytarif im Telekom-Netz: 80 GB 5G für 12,99 Euro im Monat",
    "teaser": "HIGH mobile bringt zum Black Friday 80 GB 5G ins Telekom-Netz, ohne Anschlussgebühr. So sieht der Alltag mit so viel Volumen aus."
-  },
-  {
-   "id": "b02bd32230",
-   "slug": "black-friday-pixel-11-pro-b02bd3",
-   "created_at": "2026-11-28T06:42:22+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Pixel 11 Pro ab 649 Euro und Surface Pro für 799 Euro: Deals zum Black Friday",
-   "teaser": "Ein Top-Smartphone und ein flexibles Copilot+-Tablet zum Black-Friday-Preis: Hier siehst du, welcher Deal zu deinem Alltag passt."
-  },
-  {
-   "id": "9fc6c1f99f",
-   "slug": "ugreen-nexode-100w-9fc6c1",
-   "created_at": "2026-11-27T21:14:11+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "UGREEN Nexode 100W für 37,86 Euro: ein Charger für alle Geräte",
-   "teaser": "Ein kompaktes Netzteil, vier Ports und ein einziehbares Kabel: So wird dein Schreibtisch aufgeräumter und deine Geräte laden gemeinsam."
-  },
-  {
-   "id": "d1eca7b2fd",
-   "slug": "black-friday-handytarife-d1eca7",
-   "created_at": "2026-11-27T21:13:40+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Black Friday: 100 GB Vodafone 5G für 9,99 Euro, monatlich kündbar",
-   "teaser": "Black Friday Handytarife mit viel 5G-Datenvolumen, ohne Anschlusskosten und mit Redmi Note 17 Pro für 1 Euro Zuzahlung: Hier findest du deinen Favoriten."
   }
  ]
 }
