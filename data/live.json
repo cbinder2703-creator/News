@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-18T11:24:13+00:00",
+ "updated_at": "2026-12-18T17:24:31+00:00",
  "live": [
+  {
+   "id": "4ad7730f1d",
+   "slug": "breville-halo-flexi-preis-4ad773",
+   "created_at": "2026-12-18T17:20:59+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Breville Halo Flexi: 11 Liter Platz für 86,20 Euro statt 114 Euro",
+   "teaser": "Ein ganzes Abendessen in einem Durchgang: Die große 11-Liter-Heißluftfritteuse von Breville ist gerade deutlich günstiger."
+  },
+  {
+   "id": "66cbd2a650",
+   "slug": "anker-nano-magsafe-powerbank-66cbd2",
+   "created_at": "2026-12-18T17:20:24+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Anker Nano MagSafe Powerbank für 40 Euro: dünn, leicht, magnetisch",
+   "teaser": "Die extradünne Anker-Powerbank klickt magnetisch ans iPhone und lädt unterwegs zügig nach. Stand 18.12. kostet sie 40 Euro bei Amazon."
+  },
+  {
+   "id": "0eb2f51ff5",
+   "slug": "hue-white-ambiance-gu10-0eb2f5",
+   "created_at": "2026-12-18T17:19:54+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Hue White Ambiance GU10: 3 smarte Spots für 22 Euro statt 44 Euro",
+   "teaser": "Drei dimmbare Hue-Spots mit Bluetooth zum halben Preis: Dein Licht wechselt per App von gemütlich-warmem Weiß bis zu frischem Tageslicht."
+  },
   {
    "id": "f55640e337",
    "slug": "krups-coffee-crush-extra-preis-f55640",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Denon DHT-S218 für 190 Euro: Soundbar mit Subwoofer-Bass im Gehäuse",
    "teaser": "Die Denon DHT-S218 Soundbar bringt Bass ohne Extra-Box ins Wohnzimmer und kostet Stand 28.11. nur 190 Euro statt 233 Euro."
-  },
-  {
-   "id": "3b049af035",
-   "slug": "galaxy-s26-telekom-allnet-3b049a",
-   "created_at": "2026-11-28T20:24:44+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Galaxy S26 für 1 Euro: 256 GB, 90 GB Allnet und 290 Euro Cashback",
-   "teaser": "Neues Handy und neuer Tarif in einem: Galaxy S26 Telekom Allnet mit 90 GB und 290 Euro Cashback."
-  },
-  {
-   "id": "97d1faec57",
-   "slug": "balkonkraftwerk-bgh-urteil-97d1fa",
-   "created_at": "2026-11-28T06:43:43+00:00",
-   "rubrik": "Kurz erklärt",
-   "headline": "Balkonkraftwerk-Urteil: Optik allein reicht Vermietern nicht als Verbotsgrund",
-   "teaser": "Das BGH-Urteil zum Balkonkraftwerk macht dir den Einstieg in eigenen Solarstrom leichter: Eine veränderte Optik allein ist kein Verbotsgrund."
-  },
-  {
-   "id": "f004b32d50",
-   "slug": "handytarif-telekom-netz-f004b3",
-   "created_at": "2026-11-28T06:42:59+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Handytarif im Telekom-Netz: 80 GB 5G für 12,99 Euro im Monat",
-   "teaser": "HIGH mobile bringt zum Black Friday 80 GB 5G ins Telekom-Netz, ohne Anschlussgebühr. So sieht der Alltag mit so viel Volumen aus."
   }
  ]
 }
