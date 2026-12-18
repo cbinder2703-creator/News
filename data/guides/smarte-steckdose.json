@@ -1,0 +1,169 @@
+{
+  "id": "kb-smarte-steckdose",
+  "slug": "smarte-steckdose",
+  "created_at": "2026-12-18T05:24:48+00:00",
+  "article": {
+    "headline": "Beste smarte Steckdose 2026: Modelle, die sich lohnen",
+    "seo_title": "Beste smarte Steckdose 2026: 5 Modelle im Überblick",
+    "meta_description": "Die beste smarte Steckdose 2026 finden: fünf beliebte Modelle für Alexa, Google, Apple Home und FRITZ!Box plus Tipps für die richtige Wahl.",
+    "intro": "Die beste smarte Steckdose ist die, die zu deinem Zuhause passt, und hier findest du fünf beliebte Kandidaten für ganz unterschiedliche Bedürfnisse. Such dir einfach den Bedarf heraus, der am besten zu dir passt: einfacher Einstieg, Stromverbrauch messen, FRITZ!Box, Apple Home oder lokale Steuerung. Danach helfen dir die Kaufkriterien bei den Details, und schon landet das passende Modell im Warenkorb.",
+    "picks": [
+      {
+        "name": "TP-Link Tapo P100",
+        "best_for": "Einsteiger mit kleinem Budget",
+        "text": "Wer zum ersten Mal in smarte Steckdosen einsteigt, liegt mit der Tapo P100 goldrichtig. Die kompakte Mini-Steckdose verbindet sich per WLAN, lässt sich in der Tapo-App einrichten und spielt mit Alexa und Google Assistant zusammen. Perfekt für Lichterketten, Lampen oder den Ventilator: einstecken, einrichten, fertig.",
+        "highlights": [
+          "WLAN-Steckdose, Einrichtung per Tapo-App",
+          "Kompatibel mit Alexa und Google Assistant",
+          "Zeitpläne und Fernsteuerung per App"
+        ],
+        "query": "TP-Link Tapo P100"
+      },
+      {
+        "name": "TP-Link Tapo P110",
+        "best_for": "Stromverbrauch im Blick behalten",
+        "text": "Du willst wissen, was dein Fernseher, die Stereoanlage oder der Heimcomputer wirklich an Strom zieht? Die Tapo P110 bringt zusätzlich zur Schaltfunktion eine Verbrauchsübersicht in der App mit. So findest du Stromfresser im Haushalt und kannst gezielt Zeitpläne setzen. Ein praktischer Helfer für alle, die gern Zahlen sehen.",
+        "highlights": [
+          "Energieverbrauch in der App einsehbar",
+          "WLAN, Steuerung per Tapo-App",
+          "Sprachsteuerung mit Alexa und Google Assistant"
+        ],
+        "query": "TP-Link Tapo P110"
+      },
+      {
+        "name": "AVM FRITZ!DECT 200",
+        "best_for": "Haushalte mit FRITZ!Box",
+        "text": "Hast du schon eine FRITZ!Box? Dann ist die FRITZ!DECT 200 ein echter Volltreffer: Sie koppelt sich per DECT direkt mit dem Router, ohne dass ein weiteres Gerät ins WLAN muss. Schalten, Zeitpläne und Verbrauchsmessung steuerst du über die FRITZ!Box-Oberfläche und die MyFRITZ!App. Eine saubere Lösung aus einem Guss.",
+        "highlights": [
+          "Anbindung per DECT an die FRITZ!Box",
+          "Messung des Energieverbrauchs",
+          "Steuerung über FRITZ!Box und MyFRITZ!App"
+        ],
+        "query": "AVM FRITZ!DECT 200"
+      },
+      {
+        "name": "Meross Smart Plug Mini",
+        "best_for": "Apple Home und HomeKit-Fans",
+        "text": "Apple-Home-Fans freuen sich über den Meross Smart Plug Mini in der HomeKit-Ausführung: Er lässt sich in Apple Home einbinden und arbeitet zugleich mit Alexa und Google Assistant. Das kleine Format blockiert die Nachbarsteckdose kaum. So steuerst du Lampen und Co. mit Siri-Sprachbefehlen und Automationen.",
+        "highlights": [
+          "Kompatibel mit Apple HomeKit",
+          "Auch mit Alexa und Google Assistant nutzbar",
+          "Kompaktes Mini-Format"
+        ],
+        "query": "Meross Smart Plug Mini HomeKit"
+      },
+      {
+        "name": "Shelly Plug S",
+        "best_for": "Tüftler und Home-Assistant-Nutzer",
+        "text": "Für Tüftler und Smart-Home-Fans mit Plan: Die Shelly Plug S ist beliebt, weil sie sich flexibel in verschiedene Systeme einbinden lässt, etwa in Home Assistant, und Verbrauchswerte erfasst. Dazu kommt ein schlankes Gehäuse. Wer gern selbst konfiguriert und Automationen im eigenen Heimnetz laufen lassen möchte, hat hier viele Möglichkeiten.",
+        "highlights": [
+          "WLAN-Steckdose mit Verbrauchsmessung",
+          "Flexibel in Smart-Home-Systeme einbindbar"
+        ],
+        "query": "Shelly Plug S"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Welche ist die beste smarte Steckdose für dich?",
+        "text": "Die eine perfekte Steckdose für alle gibt es nicht, aber es gibt die perfekte für dich. Wenn du einfach nur Lampen per App oder Sprache schalten willst, reicht ein unkompliziertes WLAN-Modell wie die Tapo P100. Magst du es zusätzlich zahlenfreudig, ist die Tapo P110 mit Verbrauchsanzeige spannend. FRITZ!Box-Besitzer fahren mit der FRITZ!DECT 200 besonders elegant, weil alles im bekannten System bleibt. Wer mit iPhone und Apple Home lebt, schaut zum Meross Smart Plug Mini. Und wenn du gern bastelst, ist die Shelly Plug S ein tolles Spielfeld für eigene Automationen."
+      },
+      {
+        "heading": "Welche Arten smarter Steckdosen gibt es?",
+        "text": "Am häufigsten sind WLAN-Steckdosen. Sie verbinden sich direkt mit deinem Router und brauchen keine zusätzliche Zentrale, das macht den Start so einfach. Daneben gibt es Modelle mit Zigbee oder Matter, die oft in größeren Smart-Home-Systemen glänzen und dein WLAN entlasten. Eine Sonderrolle spielt DECT: Hier sprechen Steckdose und FRITZ!Box direkt miteinander, ideal, wenn du ohnehin einen solchen Router nutzt. Außerdem unterscheiden sich die Geräte darin, ob sie den Stromverbrauch messen. Für reines Ein- und Ausschalten genügt die einfache Variante, für Energiespar-Fans lohnt sich ein Modell mit Messfunktion."
+      },
+      {
+        "heading": "Was lässt sich mit einer smarten Steckdose anstellen?",
+        "text": "Mehr, als man zuerst denkt! Du schaltest Lichterketten, Stehlampen oder die Kaffeemaschine-Ecke per Zeitplan ein und aus, startest Geräte per Sprachbefehl oder von unterwegs per App. Praktisch ist auch das Abschalten von Standby-Geräten wie Fernseher oder Spielekonsole mit einem Fingertipp. Mit Messfunktion erkennst du außerdem, welche Geräte viel Strom verbrauchen. Für größere Verbraucher gilt: Schau kurz auf die maximale Leistung der Steckdose, dann steht dem Spaß nichts im Weg."
+      }
+    ],
+    "criteria": [
+      {
+        "name": "Funkstandard und Zentrale",
+        "text": "WLAN ist am einfachsten, weil du keine zusätzliche Zentrale brauchst. DECT passt perfekt zur FRITZ!Box, Zigbee oder Matter eignen sich für größere Smart-Home-Systeme. Überlege kurz, was bei dir schon zu Hause läuft, dann findest du schnell den Standard, der sich nahtlos einfügt."
+      },
+      {
+        "name": "Sprachassistent und Smart-Home-System",
+        "text": "Prüfe, ob die Steckdose mit deinem Assistenten spielt, also Alexa, Google Assistant oder Apple Home. Die meisten Modelle unterstützen mehrere Systeme. Wer iPhone und Apple Home nutzt, sollte gezielt auf HomeKit-Kompatibilität achten, damit die Einbindung ohne Umwege klappt."
+      },
+      {
+        "name": "Energiemessung",
+        "text": "Eine Verbrauchsanzeige zeigt dir, was Geräte im Alltag wirklich ziehen. Das ist praktisch zum Stromsparen und für Neugierige. Wenn du nur Lampen schalten willst, brauchst du sie nicht, die Variante ohne Messung ist dann oft die günstigere und schlankere Wahl."
+      },
+      {
+        "name": "Maximale Leistung",
+        "text": "Auf dem Gerät oder in den Herstellerangaben steht, wie viel Leistung die Steckdose schalten kann. Für Lampen, Router und Unterhaltungselektronik reicht das locker. Bei stärkeren Verbrauchern lohnt der Blick ins Datenblatt, damit alles sicher und dauerhaft sauber läuft."
+      },
+      {
+        "name": "Bauform und App",
+        "text": "Kompakte Steckdosen lassen Platz in der Mehrfachleiste für die Nachbarn. Eine übersichtliche App mit Zeitplänen, Szenen und Fernzugriff macht den Alltag deutlich angenehmer. Achte auf eine verständliche Einrichtung, dann bist du in wenigen Minuten startklar."
+      }
+    ],
+    "mistakes": [
+      "Achte darauf, dass dein WLAN das 2,4-GHz-Band bietet, dann gelingt die Einrichtung der meisten Steckdosen ohne Umwege.",
+      "Prüfe vor dem Kauf, ob die Steckdose zu deinem Sprachassistenten passt, dann klappt die Steuerung per Zuruf sofort.",
+      "Wähle ein Modell mit Verbrauchsmessung, wenn du Stromfresser aufspüren willst, dann lohnt sich der kleine Aufpreis.",
+      "Schau auf die maximale Leistung, bevor du größere Geräte anschließt, dann bleibt alles sicher und zuverlässig."
+    ],
+    "faq": [
+      {
+        "question": "Was ist eine smarte Steckdose und wie funktioniert sie?",
+        "answer": "Eine smarte Steckdose wird zwischen Wandsteckdose und Gerät gesteckt und lässt sich per App, Zeitplan oder Sprachbefehl ein- und ausschalten. Sie verbindet sich meist per WLAN mit deinem Router. So wird fast jedes einfache Gerät, etwa eine Lampe, ohne Umbau smart."
+      },
+      {
+        "question": "Brauche ich für eine smarte Steckdose eine Zentrale?",
+        "answer": "Bei WLAN-Modellen wie der Tapo P100 nicht, sie verbinden sich direkt mit deinem Router. Eine Zentrale brauchst du eher bei Zigbee-Geräten. Die FRITZ!DECT 200 benötigt eine passende FRITZ!Box, die dann als Zentrale dient."
+      },
+      {
+        "question": "Kann ich mit einer smarten Steckdose Strom sparen?",
+        "answer": "Ja, vor allem mit Modellen, die den Verbrauch messen, wie die Tapo P110 oder die Shelly Plug S. So erkennst du, welche Geräte viel Strom ziehen, und kannst Standby-Verbraucher per Zeitplan oder Knopfdruck abschalten."
+      },
+      {
+        "question": "Funktioniert eine smarte Steckdose mit Alexa und Google Assistant?",
+        "answer": "Die meisten beliebten Modelle arbeiten mit Alexa und Google Assistant zusammen, zum Beispiel die Tapo-Modelle. Wer Apple Home nutzt, schaut gezielt nach HomeKit-Unterstützung, wie sie der Meross Smart Plug Mini in der HomeKit-Ausführung bietet."
+      },
+      {
+        "question": "Welche Geräte kann ich an eine smarte Steckdose anschließen?",
+        "answer": "Besonders gut passen Lampen, Lichterketten, Ventilatoren, Router oder Unterhaltungselektronik. Wichtig ist, dass das Gerät die angegebene Maximalleistung der Steckdose nicht überschreitet. Ein kurzer Blick ins Datenblatt schafft Klarheit, bevor du loslegst."
+      }
+    ],
+    "summary": "Kurz gesagt: Die Tapo P100 ist ein einfacher Einstieg, die Tapo P110 und die Shelly Plug S passen zu Messfans, die FRITZ!DECT 200 zu FRITZ!Box-Haushalten und der Meross Smart Plug Mini zu Apple Home.",
+    "shopping": [
+      {
+        "label": "Steckdose mit Verbrauchsmessung",
+        "query": "smarte Steckdose Energiemessung",
+        "reason": "Zeigt, welche Geräte viel Strom ziehen."
+      },
+      {
+        "label": "Smarte Steckdose Apple HomeKit",
+        "query": "smarte Steckdose HomeKit",
+        "reason": "Für alle, die Apple Home nutzen."
+      },
+      {
+        "label": "Smarte Steckdose für draußen",
+        "query": "smarte Steckdose Outdoor",
+        "reason": "Praktisch für Gartenlicht und Terrasse."
+      }
+    ],
+    "image_query": "smart plug wall socket",
+    "image_alt": "Eine smarte Steckdose steckt in einer Wandsteckdose und versorgt eine Lampe mit Strom."
+  },
+  "topic": {
+    "slug": "smarte-steckdose",
+    "title": "Smarte Steckdose",
+    "keyword": "beste smarte Steckdose",
+    "category": "Smart Home"
+  },
+  "draft": null,
+  "drafted_at": "2026-12-18T05:24:48+00:00",
+  "updated_at": "2026-12-18T05:24:48+00:00",
+  "photo": {
+    "id": "pixabay:4828337",
+    "query": "smart plug wall socket",
+    "photographer": "ColiN00B",
+    "photographer_url": "https://pixabay.com/users/ColiN00B-346653/",
+    "page_url": "https://pixabay.com/photos/energy-clean-renewable-sustainable-4828337/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
+}
