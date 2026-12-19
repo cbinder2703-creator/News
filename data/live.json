@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-18T17:24:31+00:00",
+ "updated_at": "2026-12-19T05:24:49+00:00",
  "live": [
+  {
+   "id": "0b9302a33c",
+   "slug": "usb-c-dockingstation-0b9302",
+   "created_at": "2026-12-19T05:21:08+00:00",
+   "rubrik": "Ratgeber",
+   "headline": "USB-C-Dockingstation: So wird dein Laptop zur Schaltzentrale",
+   "teaser": "Strom, Bild und Daten über ein Kabel: Mit den richtigen Kriterien findest du die Dockingstation, die perfekt zu deinem Laptop passt."
+  },
+  {
+   "id": "afafdd3f8c",
+   "slug": "qbrick-werkzeugwagen-afafdd",
+   "created_at": "2026-12-19T05:20:26+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Qbrick Werkzeugwagen für 118,90 Euro: Ordnung in Werkstatt und Garage",
+   "teaser": "Der Qbrick Werkzeugwagen System Pro Drawer Workshop kostet 118,90 statt 159 Euro und macht Schluss mit Werkzeugchaos."
+  },
+  {
+   "id": "140abe2530",
+   "slug": "vasagle-hoehenverstellbarer-schreibtisch-140abe",
+   "created_at": "2026-12-19T05:19:50+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Vasagle höhenverstellbarer Schreibtisch: 97,99 Euro mit USB-Anschluss",
+   "teaser": "Höhenverstellbar, mit USB-Anschluss und Speicherfunktion: Der Vasagle-Schreibtisch kostet mit Gutschein 97,99 Euro statt 124 Euro."
+  },
   {
    "id": "4ad7730f1d",
    "slug": "breville-halo-flexi-preis-4ad773",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Apple Pencil Pro für 99 Euro: Zeichnen und Notieren mit 16 Euro Ersparnis",
    "teaser": "Der Apple Pencil Pro kostet Stand 28.11. nur 99 statt 115 Euro. Damit wird dein iPad zum Skizzenbuch und Notizblock."
-  },
-  {
-   "id": "123c5564fe",
-   "slug": "magentatv-megastream-123c55",
-   "created_at": "2026-11-29T05:19:56+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "MagentaTV MegaStream: Netflix, Disney+ und 180 Sender ab 17,50 Euro",
-   "teaser": "Vier Streaming-Dienste plus 180 Sender in einem Paket: Der Black-Friday-Deal der Telekom startet kostenlos und kommt auf 17,50 Euro im Monat."
-  },
-  {
-   "id": "00480e5015",
-   "slug": "iphone-18-pro-max-o2-00480e",
-   "created_at": "2026-11-29T05:19:19+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "iPhone 18 Pro Max für 349 Euro: Top-Handy plus Unlimited 5G von o2",
-   "teaser": "Das iPhone 18 Pro Max mit 256 GB gibt es im Bundle mit o2 Unlimited 5G: 349 Euro fürs Gerät, 54,99 Euro im Monat. Stand 28.11."
-  },
-  {
-   "id": "c3b8592b9d",
-   "slug": "denon-dht-s218-soundbar-c3b859",
-   "created_at": "2026-11-28T20:25:28+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Denon DHT-S218 für 190 Euro: Soundbar mit Subwoofer-Bass im Gehäuse",
-   "teaser": "Die Denon DHT-S218 Soundbar bringt Bass ohne Extra-Box ins Wohnzimmer und kostet Stand 28.11. nur 190 Euro statt 233 Euro."
   }
  ]
 }

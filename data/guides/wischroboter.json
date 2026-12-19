@@ -157,5 +157,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-18T17:21:57+00:00",
-  "updated_at": "2026-12-18T17:21:57+00:00"
+  "updated_at": "2026-12-18T17:21:57+00:00",
+  "photo": {
+    "id": "pixabay:4827253",
+    "query": "robot vacuum mopping",
+    "photographer": "ed_rsnhr",
+    "photographer_url": "https://pixabay.com/users/ed_rsnhr-4473910/",
+    "page_url": "https://pixabay.com/photos/vacuum-cleaner-robot-household-4827253/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }
