@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-19T11:24:21+00:00",
+ "updated_at": "2026-12-19T17:24:06+00:00",
  "live": [
+  {
+   "id": "e3de2531e5",
+   "slug": "bluetti-elite-400-e3de25",
+   "created_at": "2026-12-19T17:20:20+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "Bluetti Elite 400: Leise Powerstation mit 2600 Watt und Rollen",
+   "teaser": "2600 Watt, 3,84 kWh, Räder und Teleskopgriff: Die Bluetti Elite 400 bringt viel Strom leise zum Zeltplatz, in den Garten oder als USV ins Haus."
+  },
+  {
+   "id": "4c732185d9",
+   "slug": "aeg-heissluftfritteuse-doppelkorb-4c7321",
+   "created_at": "2026-12-19T17:19:43+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "AEG Heißluftfritteuse mit Doppelkorb: Zwei Stück für 175 Euro",
+   "teaser": "Zwei Airfryer mit je 11 Litern, Doppelkorb und Sichtfenster: Mit Gutschein bekommst du das AEG-Doppelpack für 175 Euro."
+  },
+  {
+   "id": "91a14c2e8e",
+   "slug": "sonicare-series-3100-2er-pack-91a14c",
+   "created_at": "2026-12-19T17:19:09+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Zwei Sonicare Series 3100 für 59,99 Euro: Doppelpack zum Sparpreis",
+   "teaser": "Das Sonicare Series 3100 2er Pack kostet 59,99 Euro statt 81 Euro (Stand 19.12.), ideal für Paare und als Ersatzbürste."
+  },
   {
    "id": "b034ad0f5f",
    "slug": "galaxy-s26-ultra-deal-b034ad",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "iPad (2025) für 4,99 Euro: Tablet und Unlimited 5G in einem Paket",
    "teaser": "Das iPad 2025 im Vodafone Tarif mit Unlimited 5G: Tablet für 4,99 Euro, dazu 50 Euro Bonus (Stand 13.12.)."
-  },
-  {
-   "id": "46fb9d8c3b",
-   "slug": "gopro-hero11-black-mini-46fb9d",
-   "created_at": "2026-12-13T05:20:09+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "GoPro HERO11 Black Mini für 144,95 Euro: 5,3K60 für deine Abenteuer",
-   "teaser": "Die kompakte GoPro HERO11 Black Mini filmt in 5,3K mit 60 Bildern pro Sekunde und kostet Stand 12.12. 144,95 Euro statt 170 Euro."
-  },
-  {
-   "id": "966dab9d28",
-   "slug": "mac-mini-m4-preis-966dab",
-   "created_at": "2026-12-13T05:19:33+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Mac Mini M4 für 904,95 Euro: 512 GB und 16 GB RAM zum Deal-Preis",
-   "teaser": "Der kompakte Mac Mini M4 mit 16 GB RAM und 512 GB Speicher ist gut 150 Euro günstiger: ein starker Preis für deinen Schreibtisch."
-  },
-  {
-   "id": "bb91836a85",
-   "slug": "ecovacs-deebot-x2-combo-bb9183",
-   "created_at": "2026-12-13T05:18:52+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Ecovacs Deebot X2 Combo für 245 Euro: Saugen, Wischen, Handsauger im Set",
-   "teaser": "Saugroboter, Wischfunktion, OMNI-Station und Handstaubsauger: Das Ecovacs Deebot X2 Combo Set gibt es für Mitglieder bei pld24 für 245 Euro."
   }
  ]
 }
