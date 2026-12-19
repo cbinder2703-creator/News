@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-19T05:24:49+00:00",
+ "updated_at": "2026-12-19T11:24:21+00:00",
  "live": [
+  {
+   "id": "b034ad0f5f",
+   "slug": "galaxy-s26-ultra-deal-b034ad",
+   "created_at": "2026-12-19T11:20:40+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Galaxy S26 Ultra für 199,99 Euro plus 43-Zoll-Mini-LED-TV dazu",
+   "teaser": "Top-Handy, zweiter Fernseher und 50 GB Allnet in einem Paket: Das Galaxy S26 Ultra gibt es hier mit 43-Zoll-Mini-LED-TV."
+  },
+  {
+   "id": "2807ff3835",
+   "slug": "switch-2-bundle-mit-tv-2807ff",
+   "created_at": "2026-12-19T11:19:58+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Switch 2 Bundle mit 55-Zoll-TV und 5G-Tarif: 35 Euro im Monat",
+   "teaser": "Konsole, 55-Zoll-4K-Fernseher und 250 GB 5G in einem Paket: So sieht das Wohnzimmer-Set für 35 Euro im Monat plus Zuzahlung aus."
+  },
+  {
+   "id": "9fbde93b99",
+   "slug": "sonos-arc-ultra-preis-9fbde9",
+   "created_at": "2026-12-19T11:19:17+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Sonos Arc Ultra mit Dolby Atmos für 659,70 Euro: Kino-Sound fürs Wohnzimmer",
+   "teaser": "Der Sonos Arc Ultra Preis liegt bei 659,70 Euro statt 719 Euro (Stand 19.12.): Dolby-Atmos-Sound, der deinen Filmabend verwandelt."
+  },
   {
    "id": "0b9302a33c",
    "slug": "usb-c-dockingstation-0b9302",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Ecovacs Deebot X2 Combo für 245 Euro: Saugen, Wischen, Handsauger im Set",
    "teaser": "Saugroboter, Wischfunktion, OMNI-Station und Handstaubsauger: Das Ecovacs Deebot X2 Combo Set gibt es für Mitglieder bei pld24 für 245 Euro."
-  },
-  {
-   "id": "b9e87db750",
-   "slug": "carrera-first-mario-kart-b9e87d",
-   "created_at": "2026-11-29T07:59:37+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Mario-Kart-Rennbahn von Carrera: 2,9 Meter Spaß für 24,99 Euro",
-   "teaser": "Die Carrera First Mario Kart Rennbahn bringt 2,9 Meter Rennspaß ins Kinderzimmer und kostet 24,99 Euro statt 35 Euro."
-  },
-  {
-   "id": "7eada8af48",
-   "slug": "parkside-perm-1500-b2-7eada8",
-   "created_at": "2026-11-29T07:59:06+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Parkside PERM 1500 B2 für 53,99 Euro: Elektro-Rasenmäher zum Mini-Preis",
-   "teaser": "Der Parkside PERM 1500 B2 kostet 53,99 statt 99 Euro (Stand 29.11.) und macht den Einstieg in die Rasenpflege richtig günstig."
-  },
-  {
-   "id": "3958a03faa",
-   "slug": "apple-pencil-pro-preis-3958a0",
-   "created_at": "2026-11-29T05:20:28+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Apple Pencil Pro für 99 Euro: Zeichnen und Notieren mit 16 Euro Ersparnis",
-   "teaser": "Der Apple Pencil Pro kostet Stand 28.11. nur 99 statt 115 Euro. Damit wird dein iPad zum Skizzenbuch und Notizblock."
   }
  ]
 }
