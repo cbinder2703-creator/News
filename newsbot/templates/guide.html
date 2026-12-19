@@ -61,6 +61,8 @@
   <div class="faq">{% for f in a.faq %}<details><summary>{{ f.question }}</summary><p>{{ f.answer }}</p></details>{% endfor %}</div>{% endif %}
   {% if news %}<h2>Aktuelle Meldungen dazu</h2>
   <ul class="related">{% for r in news %}<li><a href="{{ base }}/a/{{ r.slug }}/">{{ r.article.headline }}</a> <span class="muted">({{ r.created_at | de_day }})</span></li>{% endfor %}</ul>{% endif %}
+  {% if more %}<h2>Weitere Bestenlisten: {{ g.topic.category }}</h2>
+  <ul class="related">{% for o in more %}<li><a href="{{ base }}/kaufberater/{{ o.slug }}/">{{ o.article.headline }}</a></li>{% endfor %}</ul>{% endif %}
   <p class="ai-line">{% if cfg.review %}{{ cfg.disclosure }}{% else %}Mit KI erstellt und automatisch veröffentlicht. Wir sehen die Beiträge regelmäßig durch und korrigieren oder entfernen Fehlerhaftes.{% endif %}</p>
 </article>
 {% endblock %}

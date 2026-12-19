@@ -36,6 +36,8 @@ permissions:
 jobs:
   generate-and-build:
     runs-on: ubuntu-latest
+    outputs:
+      problem: ${{ steps.generate.outputs.problem }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -66,6 +68,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python -m newsbot rewrite "$REWRITE"
       - name: Neue Entwürfe erzeugen
+        id: generate
         if: ${{ inputs.approve == '' && inputs.reject == '' && inputs.rewrite == '' && inputs.only_decisions != 'ja' }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -107,6 +110,17 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: public }
+
+  alarm:
+    # Schlägt absichtlich fehl, wenn die KI Fehler meldet (z. B. Guthaben leer) oder seit über 30 Stunden nichts Neues
+    # entstanden ist. GitHub schickt dann eine Mail; Website und Social Media laufen davon unabhängig weiter.
+    needs: generate-and-build
+    if: ${{ needs.generate-and-build.outputs.problem != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "Störung beim Erzeugen neuer Beiträge. Details stehen in der Zusammenfassung dieses Laufs." >&2
+          exit 1
 
   deploy:
     needs: generate-and-build

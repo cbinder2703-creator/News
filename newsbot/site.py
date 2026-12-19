@@ -6,6 +6,7 @@ Themen- und Kaufberater-Übersichten, interne Verlinkung (News ↔ Kaufberater, 
 from __future__ import annotations
 
 import hashlib
+import re
 import shutil
 
 from PIL import Image
@@ -128,6 +129,30 @@ def guide_image_html(g: dict, base: str = "", hero: bool = False) -> Markup:
                  "Kaufberater", "", "thumb")
 
 
+def guide_terms(title: str) -> list[str]:
+    """Suchwörter eines Kaufberater-Themas: "Smartes Heizkörperthermostat" -> auch "heizkörperthermostat",
+    "In-Ear-Kopfhörer (kabellos)" -> "in-ear-kopfhörer", "Controller für PC und Konsole" -> "controller"."""
+    base = re.split(r"\s+\(|\s+für\s|\s+fürs\s|\s+und\s", title.strip().lower())[0].strip()
+    terms = [base]
+    short = re.sub(r"^smarte[rs]?\s+", "", base)
+    if short != base:
+        terms.append(short)
+    return [t for t in terms if len(t) >= 4]
+
+
+def match_guide(a: dict, guides: list[dict]) -> dict | None:
+    """Passender Kaufberater für Beiträge ohne Zuordnung (ältere Beiträge oder Kaufberater, der erst später erschien).
+    Vorsichtig: nur ganze Wörter aus Suchwort und Überschrift, das längste Thema gewinnt ("Gaming-Maus" vor "Maus")."""
+    text = f"{a.get('focus_keyword', '')} | {a.get('headline', '')}".lower()
+    best, best_len = None, 0
+    for g in guides:
+        for term in guide_terms(g["topic"]["title"]):
+            pat = re.escape(term).replace(r"\-", r"[- ]?")
+            if len(term) > best_len and re.search(rf"(?<![\w-]){pat}(?:e|en|n|s)?(?![\w-])", text):
+                best, best_len = g, len(term)
+    return best
+
+
 def build_site(cfg: Config, records: list[dict], out: Path, audio_dir: Path | None = None,
                guides: list[dict] | None = None, photos_dir: Path | None = None) -> dict[str, Path]:
     """Schreibt die Seite nach `out`. Gibt {article_id: Video-Pfad} der vorhandenen Videos zurück."""
@@ -200,7 +225,9 @@ def build_site(cfg: Config, records: list[dict], out: Path, audio_dir: Path | No
         related_ids = {r["id"] for r in related} | {rec["id"]}
         latest = [r for r in records if r["id"] not in related_ids][:4]
         rub_page = next((rp for rp in rubrik_pages if (a.get("rubrik") or "") in RUBRIK_OF[rp["slug"]]), None)
-        guide = guide_by_slug.get(a.get("guide") or "")
+        guide = guide_by_slug.get(a.get("guide") or "") or match_guide(a, guides)
+        if guide:
+            guide.setdefault("news", []).append(rec)
         crumbs = [("Start", "/"), (cat["name"], f"/thema/{cat['slug']}/"), (a["headline"], f"/a/{rec['slug']}/")]
         page = out / "a" / rec["slug"]
         page.mkdir(parents=True)
@@ -223,10 +250,12 @@ def build_site(cfg: Config, records: list[dict], out: Path, audio_dir: Path | No
                  for p in a.get("picks", [])]
         make_cards(a["headline"], "Kaufberater", "Kaufberater  ·  KI-unterstützt", cfg.brand_name, cfg.accent,
                    g["topic"].get("category") or g["slug"], out / "media" / g["id"])
-        news = [r for r in records if r["article"].get("guide") == g["slug"]][:6]
+        news = g.get("news", [])[:6]
+        cat_name = g["topic"].get("category") or ""
+        more = [o for o in guides if o is not g and cat_name and (o["topic"].get("category") or "") == cat_name][:6]
         crumbs = [("Start", "/"), ("Kaufberater", "/kaufberater/"), (g["topic"]["title"], f"/kaufberater/{g['slug']}/")]
         _write(out / "kaufberater" / g["slug"] / "index.html", env.get_template("guide.html").render(
-            g=g, a=a, title=a.get("seo_title") or a["headline"], news=news, crumbs=crumbs,
+            g=g, a=a, title=a.get("seo_title") or a["headline"], news=news, more=more, crumbs=crumbs,
             crumbs_ld=breadcrumb_ld(cfg, crumbs), shop=build_shop_boxes(cfg, a.get("shopping", [])), picks=picks,
             picks_ld={"@context": "https://schema.org", "@type": "ItemList", "name": a["headline"],
                       "itemListElement": [{"@type": "ListItem", "position": n, "name": p["name"]}

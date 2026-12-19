@@ -198,3 +198,20 @@ def test_clean_topics_rejects_bad_and_duplicate_slugs():
              {"slug": "kaffeemuehle", "title": "Kaffeemühle", "keyword": "beste Kaffeemühle", "category": "Küche"},
              {"slug": "kaffeemuehle", "title": "Kaffeemühle 2"}]
     assert [t["slug"] for t in clean_topics(ideas, have)] == ["kaffeemuehle"]
+
+
+def test_articles_without_guide_get_a_matching_one_and_guides_link_each_other():
+    from newsbot.site import match_guide
+
+    def g(slug, title, cat="Audio"):
+        return {"slug": slug, "topic": {"slug": slug, "title": title, "category": cat}}
+
+    guides = [g("maus", "Maus", "Büro"), g("gaming-maus", "Gaming-Maus", "Gaming"),
+              g("heizkoerperthermostat", "Smartes Heizkörperthermostat", "Smart Home"),
+              g("in-ear-kopfhoerer", "In-Ear-Kopfhörer (kabellos)"), g("drucker", "Drucker", "Büro")]
+    pick = lambda kw, head="": (match_guide({"focus_keyword": kw, "headline": head}, guides) or {}).get("slug")  # noqa: E731
+    assert pick("Razer DeathAdder", "Gaming-Maus für 16,99 Euro") == "gaming-maus"  # das längere Thema gewinnt
+    assert pick("Heizkörperthermostate ohne Cloud") == "heizkoerperthermostat"  # Mehrzahl, ohne "Smartes"
+    assert pick("In Ear Kopfhörer unter 50 Euro") == "in-ear-kopfhoerer"
+    assert pick("Bambu Lab P3C", "3D-Drucker mit sieben Köpfen") is None  # kein Treffer mitten im zusammengesetzten Wort
+    assert pick("MagentaTV MegaStream") is None

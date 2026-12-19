@@ -138,3 +138,15 @@ def test_publish_limits_retries_and_isolates_platform_errors(cfg, tmp_path):
         publish_pending(cfg, store, tmp_path / "public", publishers=[fb, ig, tt], wait=noop)
     assert max(r.get("attempts", {}).get("instagram:image", 0) for r in store.all()) == 3
     assert len(store.live()) == 3 and all("facebook:link" in r["published"] for r in store.all())
+
+
+def test_run_problems_reports_api_errors_and_long_silence(cfg, tmp_path):
+    store = Store(tmp_path / "d")
+    assert pipeline.run_problems(store, [], NOW) == []  # frischer Start ohne Inhalte ist keine Störung
+    pipeline.generate(cfg, store, StubWriter(), items=[item("Neue Powerbank", "https://a.example/1")], now=NOW)
+    fresh = datetime.fromisoformat(store.all()[0]["created_at"])
+    assert pipeline.run_problems(store, [], fresh + timedelta(hours=20)) == []
+    late = pipeline.run_problems(store, [], fresh + timedelta(hours=40))
+    assert len(late) == 1 and "40 Stunden" in late[0]
+    errs = pipeline.run_problems(store, ["Themenplanung: credit balance too low"] * 3, fresh)
+    assert errs == ["KI-Fehler: Themenplanung: credit balance too low"]

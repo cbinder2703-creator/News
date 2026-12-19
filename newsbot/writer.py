@@ -301,6 +301,7 @@ class Writer:
 
         self.client = anthropic.Anthropic()
         self.model = cfg.model
+        self.errors: list[str] = []  # API-Fehler dieses Laufs, für die Warnung am Ende (pipeline.run_problems)
         self.show_sources = cfg.show_sources
         rubriken = "\n".join(f'- {r["name"]}: {r["frage"]}' for r in cfg.rubriken) or "- Kurz erklärt"
         self.system = (SYSTEM_PROMPT.replace("<<BRAND>>", cfg.brand_name).replace("<<TAGLINE>>", cfg.tagline)
@@ -327,6 +328,7 @@ class Writer:
             )
         except (anthropic.APIError, ValidationError) as exc:  # ValidationError: Antwort abgeschnitten oder kaputt
             log.warning("Claude-Fehler bei %r: %s", label, exc)
+            self.errors.append(f"Beitrag {label!r}: {exc}")
             return None
         if resp.stop_reason == "refusal" or resp.parsed_output is None:
             log.warning("Keine verwertbare Antwort für %r (stop_reason=%s)", label, resp.stop_reason)

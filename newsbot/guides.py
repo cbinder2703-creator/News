@@ -154,6 +154,7 @@ class GuideWriter:
 
         self.client = anthropic.Anthropic()
         self.cfg = cfg
+        self.errors: list[str] = []  # API-Fehler dieses Laufs, für die Warnung am Ende (pipeline.run_problems)
 
     def write(self, topic: dict) -> Guide | None:
         import anthropic
@@ -171,6 +172,7 @@ class GuideWriter:
                 messages=[{"role": "user", "content": prompt}], output_format=Guide)
         except (anthropic.APIError, ValidationError) as exc:  # ValidationError: Antwort abgeschnitten oder kaputt
             log.warning("Kaufberater %s fehlgeschlagen: %s", topic["slug"], exc)
+            self.errors.append(f"Kaufberater {topic['slug']}: {exc}")
             return None
         if resp.stop_reason == "refusal" or resp.parsed_output is None:
             log.warning("Kaufberater %s ohne verwertbare Antwort (stop_reason=%s)", topic["slug"], resp.stop_reason)
@@ -190,6 +192,7 @@ class GuideWriter:
                 output_format=TopicIdeas)
         except (anthropic.APIError, ValidationError) as exc:
             log.warning("Neue Themen fehlgeschlagen: %s", exc)
+            self.errors.append(f"Neue Themen: {exc}")
             return []
         if resp.parsed_output is None:
             return []

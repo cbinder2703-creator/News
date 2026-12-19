@@ -21,6 +21,7 @@ from .store import Store, now_iso, slugify
 
 log = logging.getLogger("newsbot.pipeline")
 POOL_SIZE = 40  # so viele frische Meldungen sieht die Chefredaktion pro Lauf
+MAX_SILENCE_HOURS = 30  # so lange darf nichts Neues entstehen (3 Läufe am Tag), bevor der Lauf als gestört gilt
 
 
 def article_id(link: str) -> str:
@@ -111,6 +112,21 @@ def generate(cfg: Config, store: Store, writer, items: list[SourceItem] | None =
                  f", {art.risk_reason}" if art.risk_reason else "")
     store.prune_audio([r["id"] for r in store.live()[: cfg.videos_for_recent]])
     return created
+
+
+def run_problems(store: Store, errors: list[str], now: datetime | None = None) -> list[str]:
+    """Woran ein Erzeugungslauf krankt: API-Fehler (z. B. Guthaben leer, Schlüssel ungültig) oder zu lange nichts Neues.
+    Leere Liste = alles gut. Der Workflow lässt den Lauf sonst sichtbar fehlschlagen, damit GitHub eine Mail schickt."""
+    now = now or datetime.now(timezone.utc)
+    problems = [f"KI-Fehler: {e}"[:300] for e in dict.fromkeys(errors)][:5]
+    stamps = [r.get(k) for r in store.all() for k in ("created_at", "drafted_at")]
+    stamps += [g.get(k) for g in store.guides() for k in ("created_at", "drafted_at", "updated_at")]
+    stamps = [s for s in stamps if s]
+    if stamps:
+        hours = (now - datetime.fromisoformat(max(stamps))).total_seconds() / 3600
+        if hours > MAX_SILENCE_HOURS:
+            problems.append(f"Seit {int(hours)} Stunden ist kein neuer Beitrag und keine neue Bestenliste entstanden.")
+    return problems
 
 
 def all_topics(cfg: Config, store: Store) -> list[dict]:

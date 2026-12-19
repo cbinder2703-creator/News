@@ -89,6 +89,7 @@ class Editor:
 
         self.client = anthropic.Anthropic()
         self.cfg = cfg
+        self.errors: list[str] = []  # API-Fehler dieses Laufs, für die Warnung am Ende (pipeline.run_problems)
         rubriken = "\n".join(f'- {r["name"]}: {r["frage"]}' for r in cfg.rubriken) or "- Kurz erklärt"
         self.system = (PLAN_SYSTEM
                        .replace("<<BRAND>>", cfg.brand_name).replace("<<N>>", str(cfg.articles_per_run))
@@ -115,6 +116,7 @@ class Editor:
             )
         except (anthropic.APIError, ValidationError) as exc:  # ValidationError: Antwort abgeschnitten oder kaputt
             log.warning("Themenplanung fehlgeschlagen: %s", exc)
+            self.errors.append(f"Themenplanung: {exc}")
             return []
         if resp.stop_reason == "refusal" or resp.parsed_output is None:
             log.warning("Themenplanung ohne verwertbare Antwort (stop_reason=%s)", resp.stop_reason)

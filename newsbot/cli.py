@@ -35,6 +35,18 @@ def _write_summary(markdown: str) -> None:
             fh.write(markdown + "\n")
 
 
+def _report_problems(problems: list[str]) -> None:
+    """Störung sichtbar machen: Zusammenfassung des Laufs plus Ausgabe `problem`, an der der Workflow den Lauf scheitern lässt."""
+    if not problems:
+        return
+    _write_summary("## ⚠️ Störung: Der Lauf hat nichts oder zu wenig erzeugt\n\n" + "\n".join(f"- {p}" for p in problems)
+                   + "\n\nHäufigste Ursachen: Guthaben bei Anthropic aufgebraucht oder API-Schlüssel abgelaufen.\n")
+    path = os.environ.get("GITHUB_OUTPUT")
+    if path:
+        with open(path, "a", encoding="utf-8") as fh:
+            fh.write(f"problem={len(problems)}\n")
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="newsbot", description="Automatische Nachrichtenmarke")
     ap.add_argument("command", choices=["generate", "approve", "reject", "decisions", "notify", "drafts", "build",
@@ -78,10 +90,12 @@ def main(argv: list[str] | None = None) -> int:
         if not os.environ.get("ANTHROPIC_API_KEY"):
             print("ANTHROPIC_API_KEY fehlt (siehe .env.example). Zum Ausprobieren: python -m newsbot demo", file=sys.stderr)
             return 2
-        pipeline.generate(cfg, store, Writer(cfg), editor=Editor(cfg))
+        writer, editor, guide_writer = Writer(cfg), Editor(cfg), GuideWriter(cfg)
+        pipeline.generate(cfg, store, writer, editor=editor)
         if cfg.guides_enabled:
-            pipeline.generate_guides(cfg, store, GuideWriter(cfg))
+            pipeline.generate_guides(cfg, store, guide_writer)
         _write_summary(pipeline.drafts_markdown(store, cfg))
+        _report_problems(pipeline.run_problems(store, editor.errors + writer.errors + guide_writer.errors))
     if args.command == "guide":
         if not os.environ.get("ANTHROPIC_API_KEY"):
             print("ANTHROPIC_API_KEY fehlt (siehe .env.example).", file=sys.stderr)
