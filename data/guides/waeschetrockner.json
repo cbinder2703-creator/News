@@ -144,5 +144,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-19T17:22:08+00:00",
-  "updated_at": "2026-12-19T17:22:08+00:00"
+  "updated_at": "2026-12-19T17:22:08+00:00",
+  "photo": {
+    "id": "pixabay:6901001",
+    "query": "tumble dryer laundry",
+    "photographer": "23555986",
+    "photographer_url": "https://pixabay.com/users/23555986-23555986/",
+    "page_url": "https://pixabay.com/photos/real-estate-interior-bath-room-6901001/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

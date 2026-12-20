@@ -146,5 +146,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-19T11:22:33+00:00",
-  "updated_at": "2026-12-19T11:22:33+00:00"
+  "updated_at": "2026-12-19T11:22:33+00:00",
+  "photo": {
+    "id": "pixabay:1835482",
+    "query": "fan living room",
+    "photographer": "Pexels",
+    "photographer_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/apartment-carpet-chair-living-room-1835482/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

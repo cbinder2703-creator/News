@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-19T17:24:06+00:00",
+ "updated_at": "2026-12-20T05:24:19+00:00",
  "live": [
+  {
+   "id": "e74bffd651",
+   "slug": "akko-echo-master-e74bff",
+   "created_at": "2026-12-20T05:20:30+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "Akko Echo Master: Leichte Gaming-Maus mit starker Technik für 85 Euro",
+   "teaser": "Die Akko Echo Master bringt wenig Gewicht und viel Technik für 85 Euro (Stand 19.12.) auf deinen Schreibtisch."
+  },
+  {
+   "id": "80c22bc1a0",
+   "slug": "de-buyer-pfannenset-eisen-80c22b",
+   "created_at": "2026-12-20T05:19:58+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "De Buyer Pfannenset aus Eisen: Zwei Pfannen für 40,90 Euro",
+   "teaser": "Das De Buyer Pfannenset aus Eisen bringt dir 24 und 28 cm zum Braten und Rösten, aktuell für 40,90 Euro statt 65 Euro."
+  },
+  {
+   "id": "0d98c550b0",
+   "slug": "galaxy-watch6-classic-preis-0d98c5",
+   "created_at": "2026-12-20T05:19:18+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Galaxy Watch6 Classic 47mm für 167,90 Euro: Drehlünette zum Deal-Preis",
+   "teaser": "Die Galaxy Watch6 Classic gibt es mit 47 mm für 167,90 Euro statt 259 Euro Neupreis: klassischer Look, moderne Smartwatch."
+  },
   {
    "id": "e3de2531e5",
    "slug": "bluetti-elite-400-e3de25",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Magnifica Evo Next für 425,99 Euro: frischer Kaffee auf Knopfdruck",
    "teaser": "Der Magnifica Evo Next Preis fällt auf 425,99 Euro: Bohnen rein, Knopf drücken, frischer Kaffee im Becher."
-  },
-  {
-   "id": "78a72d4f6e",
-   "slug": "jbl-live-beam-4-kopfhoerer-78a72d",
-   "created_at": "2026-12-13T11:20:04+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "JBL Live Beam 4: In-Ears mit LDAC, ANC und Touchscreen im Ladecase",
-   "teaser": "Die JBL Live Beam 4 packen LDAC, Noise Cancelling, Auracast und ein Display im Case in einen In-Ear. Ausstattung satt für die Mittelklasse."
-  },
-  {
-   "id": "1e2fd50aac",
-   "slug": "heissluftfritteuse-ab-50-euro-1e2fd5",
-   "created_at": "2026-12-13T11:19:29+00:00",
-   "rubrik": "Ratgeber",
-   "headline": "Heißluftfritteuse ab 50 Euro: So findest du den passenden Airfryer",
-   "teaser": "Schon ab 50 Euro (Stand 12.12.) gelingen Pommes, Gemüse und Hähnchen fettarm. Mit diesen Kriterien findest du deinen Airfryer."
-  },
-  {
-   "id": "cc3942bfa6",
-   "slug": "ipad-2025-vodafone-tarif-cc3942",
-   "created_at": "2026-12-13T11:18:54+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "iPad (2025) für 4,99 Euro: Tablet und Unlimited 5G in einem Paket",
-   "teaser": "Das iPad 2025 im Vodafone Tarif mit Unlimited 5G: Tablet für 4,99 Euro, dazu 50 Euro Bonus (Stand 13.12.)."
   }
  ]
 }

@@ -121,5 +121,14 @@
     "guide": "fernseher"
   },
   "published": {},
-  "asin_checked": true
+  "asin_checked": true,
+  "photo": {
+    "id": "pixabay:1845880",
+    "query": "television living room",
+    "photographer": "Pexels",
+    "photographer_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/playstation-computer-console-1845880/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }
