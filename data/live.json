@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-20T05:24:19+00:00",
+ "updated_at": "2026-12-20T11:24:03+00:00",
  "live": [
+  {
+   "id": "38a57e799e",
+   "slug": "hue-dimmer-switch-v2-38a57e",
+   "created_at": "2026-12-20T11:20:06+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Hue Dimmer Switch V2 für 12,99 Euro: Licht dimmen ganz bequem vom Sofa",
+   "teaser": "Der Philips Hue Dimmer Switch V2 kostet 12,99 Euro statt 15 Euro und bringt dein Hue-Licht per Knopfdruck genau dorthin, wo du es willst."
+  },
+  {
+   "id": "54d1749bf6",
+   "slug": "bambu-lab-a2l-combo-54d174",
+   "created_at": "2026-12-20T11:19:46+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "Bambu Lab A2L Combo: Großformat-3D-Druck für 350 Euro",
+   "teaser": "Viel Druckfläche, offener Bauraum und Bambu-Lab-Qualität: Der A2L Combo kostet 350 Euro (Stand 20.12.) und macht Lust auf große Projekte."
+  },
+  {
+   "id": "de220588d8",
+   "slug": "fritz-box-7690-preis-de2205",
+   "created_at": "2026-12-20T11:19:06+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "FRITZ!Box 7690 mit Wi-Fi 7 für 219 Euro und 7530 im Doppelpack für 99 Euro",
+   "teaser": "Der FRITZ!Box 7690 Preis liegt bei 219 Euro (Stand 20.12.): Wi-Fi 7, VDSL-Modem und Mesh. Die 7530 gibt es im Doppelpack für 99 Euro."
+  },
   {
    "id": "e74bffd651",
    "slug": "akko-echo-master-e74bff",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Roborock Qrevo Slim für 323,10 Euro: Saugen, Wischen, Selbstentleerung",
    "teaser": "Saugen, wischen und den Staubbehälter automatisch leeren lassen: Der Qrevo Slim kostet Stand 13.12. nur 323,10 Euro statt 649 Euro neu."
-  },
-  {
-   "id": "61a21a80c7",
-   "slug": "echo-dot-2026-61a21a",
-   "created_at": "2026-12-13T17:20:23+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "Echo Dot 2026: Gleiche Kugel, deutlich besser im Alltag",
-   "teaser": "Der Echo Dot 2026 sieht aus wie immer, kann aber deutlich mehr. So wird die kleine Kugel zum smarten Helfer für Küche, Sofa und Schlafzimmer."
-  },
-  {
-   "id": "6f42826e1f",
-   "slug": "5g-allnet-flat-vergleich-6f4282",
-   "created_at": "2026-12-13T17:19:45+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "5G-Allnet-Flats ab 6,99 Euro: 20, 50 oder 100 GB – welcher passt zu dir?",
-   "teaser": "Drei 5G-Tarife, drei Netze: 20 GB für 6,99 Euro, 50 GB für 7,99 Euro und 100 GB für 9,99 Euro. Finde hier deinen Favoriten."
-  },
-  {
-   "id": "ec480b6daf",
-   "slug": "magnifica-evo-next-preis-ec480b",
-   "created_at": "2026-12-13T17:19:01+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Magnifica Evo Next für 425,99 Euro: frischer Kaffee auf Knopfdruck",
-   "teaser": "Der Magnifica Evo Next Preis fällt auf 425,99 Euro: Bohnen rein, Knopf drücken, frischer Kaffee im Becher."
   }
  ]
 }
