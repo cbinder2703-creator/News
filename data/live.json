@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-20T11:24:03+00:00",
+ "updated_at": "2026-12-20T17:24:13+00:00",
  "live": [
+  {
+   "id": "3cb0dc9e15",
+   "slug": "tefal-ingenio-comfort-max-3cb0dc",
+   "created_at": "2026-12-20T17:20:13+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Tefal Ingenio Comfort Max: 8-teiliges Set für 85,49 Euro statt 107 Euro",
+   "teaser": "Acht Teile, ein abnehmbarer Griff: Das Ingenio-Set spart Platz im Schrank und bringt Schwung an den Herd. Stand 20.12. für 85,49 Euro."
+  },
+  {
+   "id": "85eee19f59",
+   "slug": "fire-tv-stick-hd-wi-fi-6-85eee1",
+   "created_at": "2026-12-20T17:19:37+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Fire TV Stick HD mit Wi-Fi 6 für 21,99 Euro: Streaming leicht gemacht",
+   "teaser": "Für 21,99 Euro (Stand 20.12.) wird jeder Fernseher zum Streaming-Gerät: der Fire TV Stick HD mit Wi-Fi 6 ist wieder da."
+  },
+  {
+   "id": "494496be37",
+   "slug": "hisense-55e7ds-pro-494496",
+   "created_at": "2026-12-20T17:19:02+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Hisense 55E7DS Pro: 55-Zoll-QLED mit 144 Hz für 459 Euro",
+   "teaser": "Der Hisense 55E7DS Pro bringt 55 Zoll, 4K, QLED und 144 Hz für 459 Euro statt 549 Euro. Das steckt im Angebot."
+  },
   {
    "id": "38a57e799e",
    "slug": "hue-dimmer-switch-v2-38a57e",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Gigabyte GS27QCA für 115 Euro: 27 Zoll und 180 Hz zum Einstiegspreis",
    "teaser": "Der Gigabyte GS27QCA bringt 27 Zoll und 180 Hz für 115 Euro zu dir nach Hause: flüssiges Zocken zu einem Preis, der Lust aufs Upgrade macht."
-  },
-  {
-   "id": "cd2ea75b44",
-   "slug": "aeg-heissluftfritteuse-doppelkorb-cd2ea7",
-   "created_at": "2026-12-14T05:20:34+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "AEG Airfryer AAFD11B im Doppelpack: 11 Liter, zwei Körbe, 175 Euro",
-   "teaser": "Die AEG Heißluftfritteuse mit Doppelkorb gibt es im Doppelpack für 175 Euro statt 280 Euro (Stand 13.12.) – Platz für ganze Menüs."
-  },
-  {
-   "id": "33297b9734",
-   "slug": "soundbar-mit-subwoofer-33297b",
-   "created_at": "2026-12-14T05:19:56+00:00",
-   "rubrik": "Ratgeber",
-   "headline": "Soundbar mit Subwoofer: Kinosound für TV und Beamer ohne Kabelchaos",
-   "teaser": "Mehr Wumms für Film, Serie und Match: So findest du die Soundbar mit Subwoofer, die zu deinem TV oder Beamer passt."
-  },
-  {
-   "id": "f371704608",
-   "slug": "roborock-qrevo-slim-preis-f37170",
-   "created_at": "2026-12-14T05:19:06+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Roborock Qrevo Slim für 323,10 Euro: Saugen, Wischen, Selbstentleerung",
-   "teaser": "Saugen, wischen und den Staubbehälter automatisch leeren lassen: Der Qrevo Slim kostet Stand 13.12. nur 323,10 Euro statt 649 Euro neu."
   }
  ]
 }
