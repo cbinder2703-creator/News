@@ -120,5 +120,14 @@
     "guide": "smartwatch"
   },
   "published": {},
-  "asin_checked": true
+  "asin_checked": true,
+  "photo": {
+    "id": "pixabay:8300238",
+    "query": "smartwatch",
+    "photographer": "indraprojects",
+    "photographer_url": "https://pixabay.com/users/indraprojects-10104504/",
+    "page_url": "https://pixabay.com/photos/smartwatch-technology-watch-time-8300238/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

@@ -154,5 +154,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-19T05:22:00+00:00",
-  "updated_at": "2026-12-19T05:22:00+00:00"
+  "updated_at": "2026-12-19T05:22:00+00:00",
+  "photo": {
+    "id": "pixabay:6752127",
+    "query": "steam cleaner floor",
+    "photographer": "Mariakray",
+    "photographer_url": "https://pixabay.com/users/Mariakray-23567841/",
+    "page_url": "https://pixabay.com/photos/dirt-garbage-house-housekeeping-6752127/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }
