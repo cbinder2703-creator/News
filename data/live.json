@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-20T17:24:13+00:00",
+ "updated_at": "2026-12-21T05:24:37+00:00",
  "live": [
+  {
+   "id": "e9ea46bc8d",
+   "slug": "remington-heritage-mb9100-e9ea46",
+   "created_at": "2026-12-21T05:20:43+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Remington Heritage MB9100: Rasierer und Barttrimmer für 15 Euro",
+   "teaser": "Rasierer, Barttrimmer und Zubehör im Set: Der Remington Heritage MB9100 kostet 15 statt 29 Euro und macht den Einstieg in die Bartpflege leicht."
+  },
+  {
+   "id": "dd6dad68a8",
+   "slug": "philips-heissluftfritteuse-8-3-liter-dd6dad",
+   "created_at": "2026-12-21T05:20:06+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Philips Heißluftfritteuse 8,3 Liter mit WLAN: 207,95 Euro statt 246 Euro",
+   "teaser": "Viel Platz für die ganze Familie: Die Philips HD9880/90 bringt 8,3 Liter und WLAN in deine Küche, Stand 20.12. für 207,95 Euro."
+  },
+  {
+   "id": "34bcad1be1",
+   "slug": "philips-ambilight-qled-55-zoll-34bcad",
+   "created_at": "2026-12-21T05:19:30+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Philips Ambilight 55 Zoll QLED für 499 Euro: Kino-Licht im Wohnzimmer",
+   "teaser": "Großes QLED-Bild plus Ambilight-Licht an der Wand: Den 55-Zöller von Philips gibt es bei Media Markt für 499 statt 649 Euro."
+  },
   {
    "id": "3cb0dc9e15",
    "slug": "tefal-ingenio-comfort-max-3cb0dc",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Kopfhörer unter 50 Euro: ANC, LDAC und Live-Übersetzung",
    "teaser": "Kabellose In-Ears mit Geräuschunterdrückung, LDAC und sogar Live-Übersetzung gibt es ab 37,99 Euro. Das sind die spannenden Optionen."
-  },
-  {
-   "id": "b2e00bacb4",
-   "slug": "echo-show-8-preis-b2e00b",
-   "created_at": "2026-12-14T11:20:25+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Echo Show 8 Preis fällt auf 109 Euro: Smart Home mit Display",
-   "teaser": "Der neueste Echo Show 8 kostet Stand 14.12. nur 109 Euro, im Bundle mit Ring Akku-Videotürklingel 140 Euro: ein starker Start ins Smart Home."
-  },
-  {
-   "id": "44355e69f7",
-   "slug": "philips-aqua-series-3000-preis-44355e",
-   "created_at": "2026-12-14T11:19:49+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Philips Aqua Series 3000 für 161,39 Euro: Saugen und Wischen in einem Rutsch",
-   "teaser": "Der Philips XC3133/01 saugt und wischt in einem Arbeitsgang und kostet bei Joybuy nur noch 161,39 Euro, ein neuer Tiefstpreis."
-  },
-  {
-   "id": "ceb9bf9443",
-   "slug": "gigabyte-gs27qca-preis-ceb9bf",
-   "created_at": "2026-12-14T11:19:08+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Gigabyte GS27QCA für 115 Euro: 27 Zoll und 180 Hz zum Einstiegspreis",
-   "teaser": "Der Gigabyte GS27QCA bringt 27 Zoll und 180 Hz für 115 Euro zu dir nach Hause: flüssiges Zocken zu einem Preis, der Lust aufs Upgrade macht."
   }
  ]
 }
