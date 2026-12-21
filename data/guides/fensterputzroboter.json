@@ -153,5 +153,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-19T05:22:50+00:00",
-  "updated_at": "2026-12-19T05:22:50+00:00"
+  "updated_at": "2026-12-19T05:22:50+00:00",
+  "photo": {
+    "id": "pixabay:10532207",
+    "query": "window vacuum cleaner",
+    "photographer": "Pixelleaf_studio",
+    "photographer_url": "https://pixabay.com/users/Pixelleaf_studio-46807311/",
+    "page_url": "https://pixabay.com/photos/window-cleaning-professional-services-10532207/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

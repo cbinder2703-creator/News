@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-21T05:24:37+00:00",
+ "updated_at": "2026-12-21T11:24:07+00:00",
  "live": [
+  {
+   "id": "bda4c96615",
+   "slug": "galaxy-book4-edge-preis-bda4c9",
+   "created_at": "2026-12-21T11:20:29+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Galaxy Book4 Edge für 499 Euro: 15,6 Zoll und bis zu 28 Stunden Akku",
+   "teaser": "Galaxy Book4 Edge Preis: 499 Euro für ein großes Copilot+ Notebook, das dich bis zu 28 Stunden Video schauen lässt."
+  },
+  {
+   "id": "c4bd70a0de",
+   "slug": "krups-sensation-milk-preis-c4bd70",
+   "created_at": "2026-12-21T11:19:47+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Krups Sensation Milk für 349 Euro: Latte Macchiato auf Knopfdruck",
+   "teaser": "Sechs Getränke, Milk Maestro und Kegelmahlwerk: Der Krups Sensation Milk EA9128D kostet bei MediaMarkt 349 Euro (Stand 21.12.)."
+  },
+  {
+   "id": "a0658693f9",
+   "slug": "pixel-11-bundle-a06586",
+   "created_at": "2026-12-21T11:19:10+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Pixel 11 Bundle: 256 GB für 120 Euro plus 50 GB Telekom-Netz",
+   "teaser": "Pixel 11 mit 256 GB, 5G-Tarif im Telekom-Netz und 200 Euro Bonus und Cashback: So sieht das Bundle aus (Stand 21.12.)."
+  },
   {
    "id": "e9ea46bc8d",
    "slug": "remington-heritage-mb9100-e9ea46",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Razer DeathAdder Essential für 16,99 Euro: Gaming-Maus zum Mini-Preis",
    "teaser": "Die Razer DeathAdder Essential gibt es bei Amazon für 16,99 Euro statt 22 Euro: kabelgebunden, mit 6.400 DPI und 5 programmierbaren Tasten."
-  },
-  {
-   "id": "6f2eefbe76",
-   "slug": "dyson-w1-pencilwash-6f2eef",
-   "created_at": "2026-12-14T17:20:04+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "Dyson W1 Pencilwash: Wischsauger im Besenstielformat für kleine Wohnungen",
-   "teaser": "Schlank wie ein Besenstiel, stark im Alltag: Der Dyson W1 Pencilwash bringt Wischen und Saugen in kleine Wohnungen."
-  },
-  {
-   "id": "e8ec0ab892",
-   "slug": "dune-imperium-brettspiel-e8ec0a",
-   "created_at": "2026-12-14T17:19:30+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Dune Imperium für 32 Euro: Wüstenplanet-Feeling für deinen Spieleabend",
-   "teaser": "Dune Imperium gibt es als Basisspiel bei Amazon für 32 statt 40 Euro: ein starker Tipp für Fans von Buch und Film und alle Brettspielfreunde."
-  },
-  {
-   "id": "9dcf78c9c4",
-   "slug": "kopfhoerer-unter-50-euro-9dcf78",
-   "created_at": "2026-12-14T17:19:09+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Kopfhörer unter 50 Euro: ANC, LDAC und Live-Übersetzung",
-   "teaser": "Kabellose In-Ears mit Geräuschunterdrückung, LDAC und sogar Live-Übersetzung gibt es ab 37,99 Euro. Das sind die spannenden Optionen."
   }
  ]
 }
