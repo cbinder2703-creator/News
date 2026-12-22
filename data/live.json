@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-22T05:23:54+00:00",
+ "updated_at": "2026-12-22T11:23:56+00:00",
  "live": [
+  {
+   "id": "d12cd7768a",
+   "slug": "ultrahuman-ring-pro-d12cd7",
+   "created_at": "2026-12-22T11:20:25+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "Ultrahuman Ring Pro: Zwei Wochen Akku, Schlafanalyse und kein Pflicht-Abo",
+   "teaser": "Ein Ring statt Uhr am Handgelenk: Der Ultrahuman Ring Pro misst deinen Schlaf und hält bis zu zwei Wochen durch."
+  },
+  {
+   "id": "d47d7ebf1f",
+   "slug": "kaercher-wre-18-55-preis-d47d7e",
+   "created_at": "2026-12-22T11:19:40+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Kärcher WRE 18-55: Unkraut ohne Chemie und Kabel für 51,80 Euro",
+   "teaser": "Unkraut in Fugen und Beeten ohne Chemie und ohne Kabel: Der Kärcher WRE 18-55 kostet als Solo-Gerät 51,80 Euro (Stand 22.12.)."
+  },
+  {
+   "id": "545b696b7a",
+   "slug": "ninja-slushi-max-preis-545b69",
+   "created_at": "2026-12-22T11:19:02+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Ninja SLUSHi MAX für 249 Euro: Die Slush-Bar für Terrasse und Partys",
+   "teaser": "Die brandneue Ninja SLUSHi MAX bringt die Slush-Bar nach Hause und kostet Stand 22.12. 50 Euro weniger als sonst."
+  },
   {
    "id": "c6c51705d5",
    "slug": "iphone-18-pro-vodafone-tarif-c6c517",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Feandrea Katzenbrunnen für 11,84 Euro: Frisches Wasser für deine Katze",
    "teaser": "Fließendes Wasser macht Katzen Lust aufs Trinken: Der Feandrea Katzenbrunnen mit 4,5 Litern kostet Stand 15.12. nur 11,84 Euro bei Amazon."
-  },
-  {
-   "id": "157332b634",
-   "slug": "steelseries-apex-3-157332",
-   "created_at": "2026-12-15T17:19:49+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Steelseries Apex 3 unter 50 Euro: leise tippen, RGB genießen",
-   "teaser": "Leise Membrantechnik, Schutz vor verschütteten Getränken und magnetische Handballenauflage: die Steelseries Apex 3 gibt es unter 50 Euro."
-  },
-  {
-   "id": "6fe0a0742f",
-   "slug": "bose-quiet-comfort-2-angebot-6fe0a0",
-   "created_at": "2026-12-15T17:19:06+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Bose Quiet Comfort 2: 110 Euro Ersparnis bei Amazon für neue ANC-Kopfhörer",
-   "teaser": "Die neuen ANC-Kopfhörer von Bose bringen Funktionen des Ultra-Modells mit und sind bei Amazon um 110 Euro reduziert (Stand 15.12.)."
-  },
-  {
-   "id": "c25a6104ab",
-   "slug": "galaxy-s26-allnet-flat-c25a61",
-   "created_at": "2026-12-15T11:20:45+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Galaxy S26 Allnet-Flat ab 89 Euro: dazu iPhone 17 Pro mit 100 GB",
-   "teaser": "Zwei Handy-Pakete mit Tarif und Wechselbonus: Galaxy S26 mit 20 GB 5G oder iPhone 17 Pro mit 100 GB im Telekom-Netz. Welches passt zu dir?"
   }
  ]
 }
