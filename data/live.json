@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-21T17:23:22+00:00",
+ "updated_at": "2026-12-22T05:23:54+00:00",
  "live": [
+  {
+   "id": "c6c51705d5",
+   "slug": "iphone-18-pro-vodafone-tarif-c6c517",
+   "created_at": "2026-12-22T05:20:31+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "iPhone 18 Pro oder Redmi Note 17 Pro: Vodafone-Bundles mit 100 € Bonus",
+   "teaser": "Zwei Vodafone-Bundles für zwei Typen: Top-iPhone mit 70 GB oder Redmi Note 17 Pro 5G für 29 Euro Zuzahlung, beide mit 100 Euro Wechselbonus."
+  },
+  {
+   "id": "ad34fa97ae",
+   "slug": "nintendo-switch-2-mit-vertrag-ad34fa",
+   "created_at": "2026-12-22T05:19:47+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Nintendo Switch 2 mit Vertrag: 169 Euro Zuzahlung plus 50 GB 5G",
+   "teaser": "Die Nintendo Switch 2 für 169 Euro Zuzahlung, dazu 50 GB 5G im Vodafone-Netz: So kommst du mit Allnet-Tarif zur Konsole."
+  },
+  {
+   "id": "b648768cb4",
+   "slug": "eve-thermo-matter-set-b64876",
+   "created_at": "2026-12-22T05:19:10+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Eve Thermo 3er-Set: Matter-Thermostate für 119,95 Euro statt 155 Euro",
+   "teaser": "Drei smarte Heizkörperthermostate mit Matter im Set: Stand 21.12. sparst du gut 35 Euro und startest entspannt ins smarte Heizen."
+  },
   {
    "id": "c66c0797af",
    "slug": "brennenstuhl-co2-warnmelder-c66c07",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Galaxy S26 Allnet-Flat ab 89 Euro: dazu iPhone 17 Pro mit 100 GB",
    "teaser": "Zwei Handy-Pakete mit Tarif und Wechselbonus: Galaxy S26 mit 20 GB 5G oder iPhone 17 Pro mit 100 GB im Telekom-Netz. Welches passt zu dir?"
-  },
-  {
-   "id": "cb5791eac3",
-   "slug": "worx-wg733e-preis-cb5791",
-   "created_at": "2026-12-15T11:19:57+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "WORX WG733E Preis: Akku-Rasenmäher für 149,50 Euro",
-   "teaser": "Der WORX WG733E mäht kabelfrei mit 33 cm Schnittbreite und kostet 149,50 statt 199 Euro (Stand 15.12.): wendig für kleine bis mittlere Gärten."
-  },
-  {
-   "id": "ec29520866",
-   "slug": "tsun-dcu2000lite-preis-ec2952",
-   "created_at": "2026-12-15T11:19:20+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "TSUN DCU2000Lite Preis: 4 kWh Solarstrom-Speicher für 497 Euro",
-   "teaser": "Mittagssonne abends nutzen: Der TSUN DCU2000Lite bringt 4 kWh Speicher für dein Balkonkraftwerk, aktuell für 497 Euro."
-  },
-  {
-   "id": "1b45a4e522",
-   "slug": "pyrex-schmortopf-gusseisen-1b45a4",
-   "created_at": "2026-12-15T05:20:05+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Pyrex Gusseisen-Schmortopf 6,3 l: 68,90 Euro statt 110 Euro",
-   "teaser": "Ein großer Gusseisentopf für Eintopf, Gulasch und Braten: Der Pyrex Slow Cook fasst 6,3 Liter und kostet 68,90 Euro (Stand 14.12.)."
   }
  ]
 }
