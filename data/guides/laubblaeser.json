@@ -1,0 +1,188 @@
+{
+  "id": "kb-laubblaeser",
+  "slug": "laubblaeser",
+  "created_at": "2026-12-22T17:24:26+00:00",
+  "article": {
+    "headline": "Bester Laubbläser 2026: unsere Favoriten für jeden Garten",
+    "seo_title": "Bester Laubbläser 2026: Top-Modelle im Überblick",
+    "meta_description": "Bester Laubbläser 2026? Wir zeigen beliebte Elektro-, Akku- und Benzin-Modelle und erklären, worauf du vor dem Laubbläser-Kauf achten solltest.",
+    "intro": "Bester Laubbläser heißt: der, der zu deinem Garten und deinem Alltag passt. Ob kleine Terrasse, Hof mit Einfahrt oder großes Grundstück mit alten Bäumen – unsere Liste zeigt beliebte Modelle für jeden Bedarf. Schau dir zuerst an, was dich anspricht, und nutze danach die Kaufkriterien für die finale Entscheidung.",
+    "picks": [
+      {
+        "name": "Makita DUB184Z",
+        "best_for": "Akku-Einsteiger mit flexiblem System",
+        "text": "Der Makita DUB184Z ist ein kompakter Akku-Laubbläser, der ohne Kabel und Abgase auskommt. Du bist schnell startklar und räumst Terrasse, Gehweg oder Einfahrt in wenigen Minuten frei. Besonders praktisch: Wer schon Geräte im 18-Volt-System von Makita hat, kann die vorhandenen Akkus einfach weiterverwenden.",
+        "highlights": [
+          "Läuft mit dem Makita-18-V-LXT-Akkusystem",
+          "Solo-Variante: Akku und Ladegerät separat",
+          "Handlich für Terrasse, Hof und Gehweg"
+        ],
+        "query": "Makita DUB184Z"
+      },
+      {
+        "name": "Gardena ErgoJet 3000",
+        "best_for": "Preis-Leistung für kleine bis mittlere Gärten",
+        "text": "Der Gardena ErgoJet 3000 ist ein Elektro-Laubbläser mit Kabel, der vor allem durch seine einfache Handhabung punktet. Kein Akku, der geladen werden muss: Stecker rein und loslegen. Für Hausgarten, Terrasse und Einfahrt ist das eine unkomplizierte Lösung, die sich gut im Schuppen verstauen lässt.",
+        "highlights": [
+          "Elektrobetrieb mit Kabel, kein Akku nötig",
+          "Für Terrasse, Hof und Einfahrt gedacht",
+          "Von einer bekannten Gartenmarke"
+        ],
+        "query": "Gardena ErgoJet 3000"
+      },
+      {
+        "name": "Stihl BGE 71",
+        "best_for": "Kräftiges Elektro-Gerät für den Dauereinsatz",
+        "text": "Der Stihl BGE 71 ist ein elektrischer Laubbläser einer Marke, die für Gartentechnik bekannt ist. Er eignet sich für alle, die regelmäßig größere Flächen mit Laub räumen, aber eine Steckdose in der Nähe haben. Ohne Akku-Laufzeit im Hinterkopf kannst du in Ruhe durcharbeiten.",
+        "highlights": [
+          "Elektromotor für Betrieb an der Steckdose",
+          "Keine Akku-Ladezeiten, keine Abgase",
+          "Marke mit großem Händlernetz in Deutschland"
+        ],
+        "query": "Stihl BGE 71"
+      },
+      {
+        "name": "Stihl BGA 57",
+        "best_for": "Akku-Komfort mit Markenqualität",
+        "text": "Der Stihl BGA 57 ist ein Akku-Laubbläser für alle, die Bewegungsfreiheit wollen und trotzdem ein kräftiges Gerät suchen. Er arbeitet ohne Kabel und ohne Abgase, ideal für Garten, Hof und Einfahrt. Wer später weitere Akku-Geräte der Marke ergänzen möchte, profitiert vom passenden System.",
+        "highlights": [
+          "Akkubetrieb ohne Kabel und Abgase",
+          "Passend zum Stihl-AK-System",
+          "Für Garten, Hof und Einfahrt"
+        ],
+        "query": "Stihl BGA 57"
+      },
+      {
+        "name": "Einhell GE-CL 18 Li E Solo",
+        "best_for": "Bläser und Sauger in einem Gerät",
+        "text": "Der Einhell GE-CL 18 Li E Solo kann mehr als nur pusten: Er bläst Laub weg und saugt es bei Bedarf auch auf. Das ist praktisch, wenn du das Laub gleich einsammeln willst. Er läuft im Power-X-Change-System, sodass vorhandene Einhell-Akkus passen. Akku und Ladegerät sind bei der Solo-Variante nicht dabei.",
+        "highlights": [
+          "Power-X-Change-Akkusystem von Einhell",
+          "Blasen und Saugen in einem Gerät",
+          "Solo-Variante ohne Akku und Ladegerät"
+        ],
+        "query": "Einhell GE-CL 18 Li E Solo"
+      },
+      {
+        "name": "Husqvarna 125B",
+        "best_for": "Große Flächen ohne Steckdose",
+        "text": "Der Husqvarna 125B ist ein klassischer Benzin-Laubbläser für alle, die weitläufige Grundstücke, Streuobstwiesen oder Wege abseits des Hauses freiblasen wollen. Du bist unabhängig von Steckdose und Akku-Ladestand und kannst einfach nachtanken. Ein bewährter Allrounder für Vielnutzer mit großem Außenbereich.",
+        "highlights": [
+          "Benzinmotor, unabhängig von der Steckdose",
+          "Handgeführtes Gerät für große Flächen"
+        ],
+        "query": "Husqvarna 125B"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Welche Arten von Laubbläsern gibt es?",
+        "text": "Grundsätzlich unterscheidest du drei Antriebsarten. Elektro-Laubbläser mit Kabel sind meist leicht, günstig im Unterhalt und sofort einsatzbereit, solange eine Steckdose in Reichweite ist. Akku-Laubbläser sind kabellos, leiser als viele Benziner und dank gemeinsamer Akkusysteme besonders flexibel, wenn du schon andere Gartengeräte der Marke nutzt. Benzin-Laubbläser bringen viel Power für große Grundstücke und sind unabhängig von Strom, brauchen aber etwas mehr Pflege. Dazu kommen Kombigeräte, die Laub nicht nur wegblasen, sondern auch aufsaugen oder häckseln können. Für Einsteiger lohnt sich meist der Blick auf Elektro oder Akku, weil du dort sehr unkompliziert startest."
+      },
+      {
+        "heading": "Bester Laubbläser: Welche Antriebsart passt zu dir?",
+        "text": "Hast du einen kleinen bis mittleren Garten mit Steckdose in der Nähe, ist ein Elektro-Modell wie der Gardena ErgoJet 3000 oder der Stihl BGE 71 eine entspannte Wahl. Möchtest du dich frei bewegen, etwa um Laub von der Einfahrt, vom Carport und aus den Beeten zu holen, sind Akku-Modelle wie Makita DUB184Z oder Stihl BGA 57 spannend. Wer gern ein Gerät hätte, das auch einsammelt, schaut auf den Einhell GE-CL 18 Li E Solo. Und bei großen Flächen weit weg vom Haus ist ein Benziner wie der Husqvarna 125B eine klassische Lösung."
+      },
+      {
+        "heading": "Laubbläser kaufen: So gehst du am besten vor",
+        "text": "Überlege dir zuerst, wie groß deine Fläche ist, ob du eine Steckdose in der Nähe hast und wie oft du das Gerät nutzen möchtest. Danach entscheidest du dich für die Antriebsart. Bei Akku-Modellen lohnt ein Blick darauf, ob schon Akkus und Ladegerät einer Marke im Haus sind, denn dann ist die Solo-Variante oft die schlauere Wahl. Prüfe außerdem, wie sich das Gerät in der Hand anfühlt: Gewicht, Griff und Bedienung entscheiden darüber, ob du gerne damit arbeitest. Mit diesen drei Schritten findest du schnell dein passendes Modell."
+      }
+    ],
+    "criteria": [
+      {
+        "name": "Antriebsart",
+        "text": "Elektro, Akku oder Benzin: Diese Entscheidung prägt den Alltag am stärksten. Elektro ist unkompliziert, Akku kabellos und flexibel, Benzin kraftvoll und netzunabhängig. Überlege, wo du arbeitest und ob eine Steckdose erreichbar ist, dann ist die Wahl meist schnell klar."
+      },
+      {
+        "name": "Leistung und Luftstrom",
+        "text": "Je größer die Fläche und je nasser das Laub, desto wichtiger ist ein kräftiger Luftstrom. Achte in den Herstellerangaben auf Luftgeschwindigkeit und Luftmenge. Für Terrasse und Einfahrt reicht oft ein handliches Modell, für große Flächen darf es etwas mehr Power sein."
+      },
+      {
+        "name": "Gewicht und Handhabung",
+        "text": "Ein Laubbläser sollte sich angenehm führen lassen, denn du hältst ihn oft länger in der Hand. Leichte Geräte sind für kleine Gärten ideal. Achte auf einen gut platzierten Griff, eine ausgewogene Gewichtsverteilung und eine einfache Bedienung."
+      },
+      {
+        "name": "Akkusystem und Laufzeit",
+        "text": "Bei Akku-Modellen ist das System entscheidend: Passen vorhandene Akkus von Makita, Stihl oder Einhell, sparst du Geld und Platz. Beachte außerdem, ob Akku und Ladegerät im Lieferumfang sind oder ob du eine Solo-Variante bekommst."
+      },
+      {
+        "name": "Lautstärke",
+        "text": "Laubbläser sind nie völlig leise, aber es gibt spürbare Unterschiede. Akku- und Elektro-Modelle gelten meist als angenehmer für Nachbarn und Ohren als Benziner. Informiere dich außerdem über Ruhezeiten und örtliche Regeln in deiner Gemeinde."
+      },
+      {
+        "name": "Zusatzfunktionen",
+        "text": "Manche Geräte können auch saugen oder häckseln, andere haben regelbare Geschwindigkeiten. Das ist praktisch, wenn du Laub gleich einsammeln möchtest oder empfindliche Beete schonen willst. Überlege, ob du das wirklich brauchst oder lieber ein schlankes Gerät mit klarer Aufgabe möchtest."
+      }
+    ],
+    "mistakes": [
+      "Miss vorher grob deine Fläche und prüfe die Steckdosen, dann wählst du die passende Antriebsart.",
+      "Achte bei Akku-Geräten darauf, ob Akku und Ladegerät dabei sind, dann gibt es keine Überraschung beim Auspacken.",
+      "Probiere das Gewicht gedanklich durch: Wer länger arbeitet, ist mit einem leichten Gerät deutlich entspannter unterwegs.",
+      "Informiere dich über Ruhezeiten und örtliche Regeln, dann nutzt du den Laubbläser entspannt und ohne Ärger."
+    ],
+    "faq": [
+      {
+        "question": "Welcher Laubbläser ist für kleine Gärten am besten?",
+        "answer": "Für kleine bis mittlere Gärten sind Elektro- oder Akku-Modelle meist die entspannteste Wahl. Sie sind leicht, schnell einsatzbereit und brauchen wenig Pflege. Beliebt sind zum Beispiel der Gardena ErgoJet 3000 mit Kabel oder der Makita DUB184Z, wenn du lieber kabellos arbeitest."
+      },
+      {
+        "question": "Elektro, Akku oder Benzin: Was ist besser?",
+        "answer": "Das hängt von deinem Einsatz ab. Elektro ist unkompliziert, wenn eine Steckdose da ist. Akku bietet Bewegungsfreiheit und läuft ohne Abgase. Benzin eignet sich für große Flächen ohne Strom, braucht aber etwas mehr Pflege. Die meisten Hausgärten sind mit Elektro oder Akku gut bedient."
+      },
+      {
+        "question": "Kann ein Laubbläser auch nasses Laub bewegen?",
+        "answer": "Ja, mit einem kräftigen Luftstrom lässt sich auch feuchtes Laub bewegen, es ist aber schwerer als trockenes. Leistungsstärkere Modelle tun sich damit leichter. Arbeite am besten mit gleichmäßigen Bewegungen und schiebe das Laub in kleinen Portionen zusammen, dann klappt es ordentlich."
+      },
+      {
+        "question": "Brauche ich ein Gerät mit Saugfunktion?",
+        "answer": "Nicht zwingend. Ein reiner Laubbläser ist leichter und einfacher aufgebaut. Eine Saugfunktion ist praktisch, wenn du das Laub direkt einsammeln und entsorgen möchtest, etwa von Wegen und Beeten. Modelle wie der Einhell GE-CL 18 Li E Solo bieten beides in einem Gerät."
+      },
+      {
+        "question": "Was bedeutet Solo bei Akku-Laubbläsern?",
+        "answer": "Solo heißt, dass nur das Gerät geliefert wird, ohne Akku und Ladegerät. Das lohnt sich, wenn du bereits Akkus im passenden System besitzt, etwa von Makita oder Einhell. Wer neu startet, sollte darauf achten, dass Akku und Ladegerät separat oder im Set dabei sind."
+      },
+      {
+        "question": "Wann darf ich einen Laubbläser benutzen?",
+        "answer": "Das ist je nach Gemeinde unterschiedlich geregelt, zum Beispiel durch Ruhezeiten oder Vorgaben für laute Gartengeräte. Am besten schaust du in die Regeln deiner Stadt oder Gemeinde und nutzt das Gerät zu üblichen Tageszeiten. So bist du auf der sicheren Seite."
+      }
+    ],
+    "summary": "Kurz gesagt: Der Makita DUB184Z und der Stihl BGA 57 passen für kabelloses Arbeiten, der Gardena ErgoJet 3000 und der Stihl BGE 71 für unkompliziertes Elektro-Räumen, der Einhell GE-CL 18 Li E Solo für alle, die auch saugen möchten, und der Husqvarna 125B für große Flächen.",
+    "shopping": [
+      {
+        "label": "Akku-Laubbläser",
+        "query": "Akku Laubbläser",
+        "reason": "Kabellos und flexibel für Garten, Hof und Einfahrt."
+      },
+      {
+        "label": "Elektro-Laubbläser",
+        "query": "Elektro Laubbläser",
+        "reason": "Unkomplizierte Lösung für kleine bis mittlere Gärten mit Steckdose."
+      },
+      {
+        "label": "Laubsauger",
+        "query": "Laubsauger Elektro",
+        "reason": "Praktisch, wenn du Laub gleich einsammeln und entsorgen möchtest."
+      }
+    ],
+    "image_query": "leaf blower garden",
+    "image_alt": "Person räumt im Herbst mit einem Laubbläser Laub von einem Gartenweg."
+  },
+  "topic": {
+    "slug": "laubblaeser",
+    "title": "Laubbläser",
+    "keyword": "bester Laubbläser",
+    "category": "Garten"
+  },
+  "draft": null,
+  "drafted_at": "2026-12-22T17:24:26+00:00",
+  "updated_at": "2026-12-22T17:24:26+00:00",
+  "photo": {
+    "id": "pixabay:1745731",
+    "query": "leaf blower garden",
+    "photographer": "pixel2013",
+    "photographer_url": "https://pixabay.com/users/pixel2013-2364555/",
+    "page_url": "https://pixabay.com/photos/miniature-figure-model-train-figure-1745731/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
+}

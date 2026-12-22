@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-22T11:23:56+00:00",
+ "updated_at": "2026-12-22T17:24:26+00:00",
  "live": [
+  {
+   "id": "7a349c5f9e",
+   "slug": "asus-rog-oled-monitor-7a349c",
+   "created_at": "2026-12-22T17:20:20+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "Asus zeigt fünf Gaming-Monitore mit RGB-QD-OLED – für jeden Schreibtisch",
+   "teaser": "Der neue Asus ROG OLED Monitor kommt in fünf Varianten: 31,5 Zoll mit wählbarer Auflösung oder kompakt mit 26,5 Zoll."
+  },
+  {
+   "id": "18d5c2da1c",
+   "slug": "philips-multigroom-mg3946-18d5c2",
+   "created_at": "2026-12-22T17:19:41+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Philips Multigroom MG3946 für 31,49 Euro: ein Trimmer für Bart, Haare, Körper",
+   "teaser": "Ein Trimmer für Bart, Haare und Körper: Der Philips Multigroom kostet Stand 22.12. nur 31,49 Euro statt 45 Euro."
+  },
+  {
+   "id": "e6980de6ed",
+   "slug": "galaxy-a18-1-euro-e6980d",
+   "created_at": "2026-12-22T17:19:04+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Galaxy A18 für 1 Euro mit 15 GB 5G-Flat für 6,99 Euro im Monat",
+   "teaser": "Samsung-Handy für 1 Euro, 5G-Allnet-Flat mit 15 GB für 6,99 Euro monatlich und 50 Euro Cashback: ein Einstiegs-Bundle, das Lust macht."
+  },
   {
    "id": "d12cd7768a",
    "slug": "ultrahuman-ring-pro-d12cd7",
@@ -456,30 +480,6 @@
    "rubrik": "Neuheiten-Check",
    "headline": "Maxxicharge V2+: Balkonkraftwerk-Speicher mit 6900 Watt und Platz zum Wachsen",
    "teaser": "Der Maxxicharge V2+ Speicher lädt per Sonne und Netz, wächst mit deinen Plänen und nimmt die Akkus des Vorgängers einfach mit."
-  },
-  {
-   "id": "48af869b85",
-   "slug": "nilfisk-core-140-preis-48af86",
-   "created_at": "2026-12-16T05:19:50+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Nilfisk Core 140 für 138,90 Euro: 140 bar Power samt Zubehör",
-   "teaser": "Der Preis des Nilfisk Core 140 liegt bei 138,90 Euro (Stand 15.12.): 140 bar und Zubehör für saubere Terrasse, Auto und Fahrrad."
-  },
-  {
-   "id": "625a80609f",
-   "slug": "sage-barista-touch-impress-preis-625a80",
-   "created_at": "2026-12-16T05:19:12+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Sage Barista Touch Impress: Siebträger mit Touchscreen für 807,95 Euro",
-   "teaser": "Der Sage Barista Touch Impress Preis liegt bei 807,95 statt 1.337 Euro: Espresso-Genuss mit Touchscreen für zu Hause (Stand 15.12.)."
-  },
-  {
-   "id": "3bf3181cfa",
-   "slug": "feandrea-katzenbrunnen-3bf318",
-   "created_at": "2026-12-15T17:20:27+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Feandrea Katzenbrunnen für 11,84 Euro: Frisches Wasser für deine Katze",
-   "teaser": "Fließendes Wasser macht Katzen Lust aufs Trinken: Der Feandrea Katzenbrunnen mit 4,5 Litern kostet Stand 15.12. nur 11,84 Euro bei Amazon."
   }
  ]
 }

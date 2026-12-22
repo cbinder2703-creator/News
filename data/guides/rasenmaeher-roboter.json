@@ -153,5 +153,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-22T11:23:56+00:00",
-  "updated_at": "2026-12-22T11:23:56+00:00"
+  "updated_at": "2026-12-22T11:23:56+00:00",
+  "photo": {
+    "id": "pixabay:2178714",
+    "query": "robotic lawn mower",
+    "photographer": "Pexels",
+    "photographer_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/garden-garden-shop-home-garden-lawn-2178714/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }
