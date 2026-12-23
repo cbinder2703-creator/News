@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-22T17:24:26+00:00",
+ "updated_at": "2026-12-23T05:24:51+00:00",
  "live": [
+  {
+   "id": "08a6f6ffe0",
+   "slug": "selbstreinigendes-katzenklo-08a6f6",
+   "created_at": "2026-12-23T05:21:10+00:00",
+   "rubrik": "Ratgeber",
+   "headline": "Selbstreinigendes Katzenklo: So findest du das passende für deine Katze",
+   "teaser": "Nie wieder täglich schaufeln: So erkennst du das selbstreinigende Katzenklo, das mit Geruchsminderung und App perfekt zu dir passt."
+  },
+  {
+   "id": "227f22df2a",
+   "slug": "hisense-mikrowelle-29-liter-227f22",
+   "created_at": "2026-12-23T05:20:36+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Hisense H29MOBS9H: 29-Liter-Mikrowelle mit 900 Watt für 79 Euro",
+   "teaser": "Viel Platz, 900 Watt und ein Preis von 79 Euro statt 155 Euro: Die Hisense H29MOBS9H macht Aufwärmen und Auftauen im Alltag leicht."
+  },
+  {
+   "id": "500c585f50",
+   "slug": "ipad-pro-13-m4-preis-500c58",
+   "created_at": "2026-12-23T05:19:57+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "iPad Pro 13 mit M4 und 2 TB: rund 295 Euro unter dem Listenpreis",
+   "teaser": "Das iPad Pro 13 mit M4-Chip und 2 TB Speicher kostet Stand 22.12. 1.504,95 Euro statt 1.800 Euro. Viel Tablet für Kreative und Vielnutzer."
+  },
   {
    "id": "7a349c5f9e",
    "slug": "asus-rog-oled-monitor-7a349c",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Zendure SolarFlow 1600 AC+: 1,92 kWh Balkonspeicher für 338,37 Euro",
    "teaser": "Mittagsstrom fürs Abendessen: Der Zendure SolarFlow 1600 AC+ speichert 1,92 kWh. Dazu zeigt Anker Solix, wie weit sich ein Speicher ausbauen lässt."
-  },
-  {
-   "id": "e67fd61280",
-   "slug": "tcl-65p7l-preis-e67fd6",
-   "created_at": "2026-12-16T11:20:00+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "TCL 65P7L: 65 Zoll QLED für 499 Euro statt 709 Euro",
-   "teaser": "Großes Bild, kräftige Farben, 210 Euro weniger: Der TCL 65P7L ist bei den X-Mas Deals von Media Markt im Angebot."
-  },
-  {
-   "id": "ea38e16d78",
-   "slug": "gigabyte-mo32u24-preis-ea38e1",
-   "created_at": "2026-12-16T11:19:20+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "GigaByte MO32U24: 32-Zoll-QD-OLED mit 240 Hz für 696,22 Euro",
-   "teaser": "Der GigaByte MO32U24 Preis: großes QD-OLED-Bild mit 240 Hz und 4K, Stand 16.12. rund 203 Euro unter den 899 Euro von zuvor."
-  },
-  {
-   "id": "ee602db15f",
-   "slug": "maxxicharge-v2-speicher-ee602d",
-   "created_at": "2026-12-16T05:20:30+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "Maxxicharge V2+: Balkonkraftwerk-Speicher mit 6900 Watt und Platz zum Wachsen",
-   "teaser": "Der Maxxicharge V2+ Speicher lädt per Sonne und Netz, wächst mit deinen Plänen und nimmt die Akkus des Vorgängers einfach mit."
   }
  ]
 }
