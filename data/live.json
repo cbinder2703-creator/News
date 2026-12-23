@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-23T11:23:14+00:00",
+ "updated_at": "2026-12-23T17:24:01+00:00",
  "live": [
+  {
+   "id": "489c9f61db",
+   "slug": "jbl-quantum-650-angebot-489c9f",
+   "created_at": "2026-12-23T17:20:18+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "JBL Quantum 650 Angebot: kabellos zocken für 77 Euro",
+   "teaser": "Das JBL Quantum 650 gibt es bei Amazon, MediaMarkt und Saturn für 77 Euro: kabellos zocken mit Raumsound und 50-mm-Treibern."
+  },
+  {
+   "id": "4a96004613",
+   "slug": "tronsmart-mirtune-h1-4a9600",
+   "created_at": "2026-12-23T17:19:47+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "Tronsmart Mirtune H1: Kleiner Sound für 33 Euro fordert den JBL Clip 5",
+   "teaser": "Der Tronsmart Mirtune H1 bringt Sound für Rucksack, Garten und Reise und kostet 33 Euro (Stand 23.12.) – deutlich weniger als der JBL Clip 5."
+  },
+  {
+   "id": "1d604182f0",
+   "slug": "hisense-50u7se-preis-1d6041",
+   "created_at": "2026-12-23T17:19:09+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Hisense 50U7SE mit Soundbar ab 599 Euro: Kino-Feeling fürs Wohnzimmer",
+   "teaser": "50 Zoll Mini-LED in 4K plus Soundbar im Set: Stand 23.12. ab 599 Euro statt 693 Euro, für deinen nächsten Kinoabend auf dem Sofa."
+  },
   {
    "id": "fc3467ec84",
    "slug": "milka-oreo-riegel-fc3467",
@@ -456,30 +480,6 @@
    "rubrik": "Ratgeber",
    "headline": "Tablet Kaufberatung: So findest du das Modell für Sofa und Schreibtisch",
    "teaser": "Android oder iPadOS? Mit diesen Kriterien findest du das Tablet, das zum Surfen, Spielen, Arbeiten und Streamen perfekt zu dir passt."
-  },
-  {
-   "id": "c8c2e437e4",
-   "slug": "akku-staubsauger-angebot-c8c2e4",
-   "created_at": "2026-12-17T05:19:47+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Akku-Staubsauger mit 650 Watt für 132,99 Euro, dazu Dyson V10 reduziert",
-   "teaser": "Akku-Staubsauger im Angebot: kabellos saugen mit 650-Watt-Motor für 132,99 Euro, und der Dyson Cyclone V10 ist ebenfalls reduziert."
-  },
-  {
-   "id": "c4e3364422",
-   "slug": "airpods-5-preis-c4e336",
-   "created_at": "2026-12-17T05:19:09+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "AirPods 5 mit USB-C für 129,99 Euro: Geschenktipp bei MediaMarkt",
-   "teaser": "Der AirPods 5 Preis von 129,99 Euro macht die Ohrhörer mit USB-C-Ladecase zum Geschenktipp für dich oder jemanden, den du gern überraschst."
-  },
-  {
-   "id": "0b4466b361",
-   "slug": "jbl-partybox-130-preis-0b4466",
-   "created_at": "2026-12-16T17:20:14+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "JBL Partybox 130 für 299 Euro: Lichtshow, Bass und Mikro-Anschluss",
-   "teaser": "Die kompakte JBL Partybox 130 bringt Licht, Bass und Anschlüsse für Mikro und Gitarre mit – ideal für Partys ohne Steckdose."
   }
  ]
 }
