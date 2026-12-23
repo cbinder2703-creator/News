@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-23T05:24:51+00:00",
+ "updated_at": "2026-12-23T11:23:14+00:00",
  "live": [
+  {
+   "id": "fc3467ec84",
+   "slug": "milka-oreo-riegel-fc3467",
+   "created_at": "2026-12-23T11:19:43+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Milka & Oreo Riegel: 36 Stück für 16,54 Euro im Spar-Abo",
+   "teaser": "36 Milka-Riegel mit Oreo-Stückchen und Milchcreme gibt es als Vorratspack für 16,54 Euro im Spar-Abo – ein süßer Tipp für alle Oreo-Fans."
+  },
+  {
+   "id": "a39b8de7df",
+   "slug": "cecotec-proclean-3020-a39b8d",
+   "created_at": "2026-12-23T11:19:22+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Cecotec ProClean 3020 Mikrowelle: Kompakt in Weiß für 54,90 Euro",
+   "teaser": "Die Cecotec ProClean 3020 bringt 700 Watt und 20 Liter Garraum in Weiß, bei Amazon für 54,90 Euro inklusive Versand (Stand 23.12.)."
+  },
+  {
+   "id": "1ec75eb541",
+   "slug": "corsair-hs55-surround-1ec75e",
+   "created_at": "2026-12-23T11:19:02+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Corsair HS55 Surround für 39,99 Euro: 7.1-Sound und Mikro mit Flip-to-mute",
+   "teaser": "Raumklang, klares Mikrofon und 50-mm-Treiber: Das Corsair HS55 Surround kostet bei Amazon 39,99 Euro statt 69 Euro (Stand 23.12.)."
+  },
   {
    "id": "08a6f6ffe0",
    "slug": "selbstreinigendes-katzenklo-08a6f6",
@@ -456,30 +480,6 @@
    "rubrik": "Neuheiten-Check",
    "headline": "JBL Partybox 130 für 299 Euro: Lichtshow, Bass und Mikro-Anschluss",
    "teaser": "Die kompakte JBL Partybox 130 bringt Licht, Bass und Anschlüsse für Mikro und Gitarre mit – ideal für Partys ohne Steckdose."
-  },
-  {
-   "id": "f21d13a115",
-   "slug": "motorola-razr-70-plus-f21d13",
-   "created_at": "2026-12-16T17:19:40+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "Motorola Razr 70 Plus: großes Außendisplay für rund 650 Euro",
-   "teaser": "Das Motorola Razr 70 Plus bringt das große Außendisplay des Ultra-Modells in ein deutlich günstigeres Klapphandy für rund 650 Euro."
-  },
-  {
-   "id": "c77b239d92",
-   "slug": "anc-kopfhoerer-guenstig-c77b23",
-   "created_at": "2026-12-16T17:19:08+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Zwei ANC-Kopfhörer bei Amazon: Over-Ears ab 29,99 Euro, In-Ears mit LDAC",
-   "teaser": "Ruhe auf den Ohren zum kleinen Preis: ANC Kopfhörer günstig als In-Ear mit LDAC oder als Over-Ear ab 29,99 Euro (Stand 16.12.)."
-  },
-  {
-   "id": "2217123633",
-   "slug": "zendure-solarflow-1600-ac-preis-221712",
-   "created_at": "2026-12-16T11:20:36+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Zendure SolarFlow 1600 AC+: 1,92 kWh Balkonspeicher für 338,37 Euro",
-   "teaser": "Mittagsstrom fürs Abendessen: Der Zendure SolarFlow 1600 AC+ speichert 1,92 kWh. Dazu zeigt Anker Solix, wie weit sich ein Speicher ausbauen lässt."
   }
  ]
 }

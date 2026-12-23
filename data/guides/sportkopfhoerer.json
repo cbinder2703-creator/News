@@ -157,5 +157,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-22T11:22:58+00:00",
-  "updated_at": "2026-12-22T11:22:58+00:00"
+  "updated_at": "2026-12-22T11:22:58+00:00",
+  "photo": {
+    "id": "pixabay:2343558",
+    "query": "running earbuds workout",
+    "photographer": "kinkate",
+    "photographer_url": "https://pixabay.com/users/kinkate-4384506/",
+    "page_url": "https://pixabay.com/photos/jogging-run-sport-jog-sporty-race-2343558/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }
