@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-24T05:25:27+00:00",
+ "updated_at": "2026-12-24T11:23:18+00:00",
  "live": [
+  {
+   "id": "c2f58ae159",
+   "slug": "imoo-watch-phone-z7-c2f58a",
+   "created_at": "2026-12-24T11:19:41+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "imoo Watch Phone Z7 für 59,95 Euro: Kinder-Smartwatch inklusive 3-GB-Tarif",
+   "teaser": "Die imoo Watch Phone Z7 kommt mit Vodafone-Tarif für 59,95 Euro Zuzahlung, die ersten drei Monate kostet der Tarif 0 Euro."
+  },
+  {
+   "id": "a11e35fe78",
+   "slug": "langschlitz-toaster-severin-at-2591-a11e35",
+   "created_at": "2026-12-24T11:19:07+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Severin AT 2591 für 34,99 Euro: Lange Scheiben und vier Toasts gleichzeitig",
+   "teaser": "Der Langschlitz-Toaster Severin AT 2591 röstet lange Scheiben oder dank Aufsatz Brötchen und kostet bei Amazon 34,99 Euro (Stand 24.12.)."
+  },
+  {
+   "id": "543571efc5",
+   "slug": "tcl-waschtrockner-543571",
+   "created_at": "2026-12-24T11:18:45+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "TCL Waschtrockner für 299 Euro: Waschen und Trocknen in einem Gerät",
+   "teaser": "Der TCL CP1210WA0 wäscht 10 kg und trocknet 6 kg: Ein Gerät statt zwei, bei Joybuy für 299 Euro inkl. Versand (Stand 24.12.)."
+  },
   {
    "id": "d9d7b46efb",
    "slug": "full-hd-beamer-kaufen-d9d7b4",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Bluetti Premium 30 V2: 600 Watt und 320 Wh für 169 Euro",
    "teaser": "Die Bluetti Premium 30 V2 lädt sogar leistungsstarke Notebooks direkt per USB-C und kostet bei Joybuy 169 Euro (Stand 17.12.)."
-  },
-  {
-   "id": "213a139ece",
-   "slug": "echo-spot-preis-213a13",
-   "created_at": "2026-12-17T17:20:47+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Echo Spot für 44,99 Euro: Smarter Wecker mit Alexa und sattem Klang",
-   "teaser": "Der Echo Spot kostet Stand 17.12. nur 44,99 Euro, und der Echo Studio mit Dolby Atmos ist günstiger geworden. Alexa-Sound für Nachttisch und Wohnzimmer."
-  },
-  {
-   "id": "3d9eae45fd",
-   "slug": "tcl-75-zoll-fernseher-3d9eae",
-   "created_at": "2026-12-17T17:20:09+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "75 Zoll TCL: Mini-LED für 799 Euro, Google-TV-Riese für 499 Euro",
-   "teaser": "Zwei 75-Zoll-Riesen von TCL bei Joybuy: Mini-LED mit bis zu 144 Hz oder 4K mit Google TV für 499 Euro. Welcher passt in dein Wohnzimmer?"
-  },
-  {
-   "id": "b54e5f25fe",
-   "slug": "heissluftfritteuse-18-liter-b54e5f",
-   "created_at": "2026-12-17T11:20:26+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Heißluftfritteuse 18 Liter: Cecofry FoodCourt 18000 für 109,46 Euro",
-   "teaser": "18 Liter Platz, Pizza-Fokus und knusprige Portionen für alle: Die Cecofry FoodCourt 18000 kostet Stand 17.12. 109,46 Euro statt 179 Euro."
   }
  ]
 }
