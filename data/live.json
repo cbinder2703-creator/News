@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-23T17:24:01+00:00",
+ "updated_at": "2026-12-24T05:25:27+00:00",
  "live": [
+  {
+   "id": "d9d7b46efb",
+   "slug": "full-hd-beamer-kaufen-d9d7b4",
+   "created_at": "2026-12-24T05:21:14+00:00",
+   "rubrik": "Ratgeber",
+   "headline": "Full-HD-Beamer: Hell, scharf, leise und mit Netflix fürs Heimkino",
+   "teaser": "Kinogefühl im Wohnzimmer: Mit diesen Kriterien findest du den Full-HD-Beamer, der hell, scharf und leise ist und Netflix gleich mitbringt."
+  },
+  {
+   "id": "ad41567edf",
+   "slug": "braun-serie-9-pro-preis-ad4156",
+   "created_at": "2026-12-24T05:20:39+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Braun Serie 9 Pro für 204,95 €: Flaggschiff-Rasur mit 93 Euro Ersparnis",
+   "teaser": "Der Braun Serie 9 Pro 9467cc kostet 204,95 Euro statt 298 Euro (Stand 23.12.). So wird aus dem Flaggschiff ein richtig starkes Angebot."
+  },
+  {
+   "id": "7b7cad22f3",
+   "slug": "sage-barista-express-angebot-7b7cad",
+   "created_at": "2026-12-24T05:20:03+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Sage Barista Express Angebot: Siebträger-Feeling für 457,95 Euro",
+   "teaser": "Zwei Kaffeemaschinen, zwei Preise: Siebträger-Erlebnis von Sage und der unkomplizierte De'Longhi-Vollautomat ab 255 Euro (Stand 23.12.)."
+  },
   {
    "id": "489c9f61db",
    "slug": "jbl-quantum-650-angebot-489c9f",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Heißluftfritteuse 18 Liter: Cecofry FoodCourt 18000 für 109,46 Euro",
    "teaser": "18 Liter Platz, Pizza-Fokus und knusprige Portionen für alle: Die Cecofry FoodCourt 18000 kostet Stand 17.12. 109,46 Euro statt 179 Euro."
-  },
-  {
-   "id": "d0432f5c77",
-   "slug": "pixel-11-pro-xl-vertrag-d0432f",
-   "created_at": "2026-12-17T11:19:53+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Pixel 11 Pro XL für 1 Euro: 50 GB 5G im Telekom-Netz plus 50 Euro Bonus",
-   "teaser": "Im Pixel 11 Pro XL Vertrag steckt ein Top-Smartphone für 1 Euro Zuzahlung, dazu 50 GB 5G im Telekom-Netz und ein Wechselbonus."
-  },
-  {
-   "id": "422d7cca20",
-   "slug": "xiaomi-tv-f-pro-preis-422d7c",
-   "created_at": "2026-12-17T11:19:16+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Xiaomi TV F Pro: 65 Zoll QLED für 359 Euro, 75 Zoll für 469 Euro",
-   "teaser": "Großes QLED-Bild mit Fire TV und Alexa: Der Xiaomi TV F Pro startet bei 359 Euro (Stand 17.12.). Welche Größe passt zu deinem Wohnzimmer?"
-  },
-  {
-   "id": "4ad81bbc25",
-   "slug": "tablet-kaufberatung-4ad81b",
-   "created_at": "2026-12-17T05:20:23+00:00",
-   "rubrik": "Ratgeber",
-   "headline": "Tablet Kaufberatung: So findest du das Modell für Sofa und Schreibtisch",
-   "teaser": "Android oder iPadOS? Mit diesen Kriterien findest du das Tablet, das zum Surfen, Spielen, Arbeiten und Streamen perfekt zu dir passt."
   }
  ]
 }

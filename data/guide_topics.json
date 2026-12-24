@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "kinderwagen",
+    "title": "Kinderwagen",
+    "keyword": "bester Kinderwagen",
+    "category": "Baby",
+    "auto": true
+  },
+  {
+    "slug": "kindersitz-auto",
+    "title": "Kindersitz fürs Auto",
+    "keyword": "bester Kindersitz",
+    "category": "Baby",
+    "auto": true
+  },
+  {
+    "slug": "matratze",
+    "title": "Matratze",
+    "keyword": "beste Matratze",
+    "category": "Schlafen",
+    "auto": true
+  },
+  {
+    "slug": "geschirrspueler",
+    "title": "Geschirrspüler",
+    "keyword": "beste Spülmaschine",
+    "category": "Haushalt",
+    "auto": true
+  },
+  {
+    "slug": "kuehlschrank",
+    "title": "Kühlschrank",
+    "keyword": "bester Kühlschrank",
+    "category": "Haushalt",
+    "auto": true
+  },
+  {
+    "slug": "bodenstaubsauger",
+    "title": "Bodenstaubsauger mit Kabel",
+    "keyword": "bester Bodenstaubsauger",
+    "category": "Haushalt",
+    "auto": true
+  },
+  {
+    "slug": "kratzbaum",
+    "title": "Kratzbaum",
+    "keyword": "bester Kratzbaum",
+    "category": "Haustier",
+    "auto": true
+  },
+  {
+    "slug": "hundegeschirr",
+    "title": "Hundegeschirr",
+    "keyword": "bestes Hundegeschirr",
+    "category": "Haustier",
+    "auto": true
+  },
+  {
+    "slug": "grafikkarte",
+    "title": "Grafikkarte",
+    "keyword": "beste Grafikkarte",
+    "category": "Gaming",
+    "auto": true
+  },
+  {
+    "slug": "usb-mikrofon",
+    "title": "USB-Mikrofon",
+    "keyword": "bestes USB-Mikrofon",
+    "category": "Gaming",
+    "auto": true
+  },
+  {
+    "slug": "schreibtischlampe",
+    "title": "Schreibtischlampe",
+    "keyword": "beste Schreibtischlampe",
+    "category": "Büro",
+    "auto": true
+  },
+  {
+    "slug": "autobatterie",
+    "title": "Autobatterie",
+    "keyword": "beste Autobatterie",
+    "category": "Auto",
+    "auto": true
+  },
+  {
+    "slug": "fahrradtraeger",
+    "title": "Fahrradträger fürs Auto",
+    "keyword": "bester Fahrradträger",
+    "category": "Fahrrad",
+    "auto": true
+  },
+  {
+    "slug": "zelt",
+    "title": "Campingzelt",
+    "keyword": "bestes Zelt",
+    "category": "Outdoor",
+    "auto": true
+  },
+  {
+    "slug": "kuehlbox-elektrisch",
+    "title": "Elektrische Kühlbox",
+    "keyword": "beste Kühlbox",
+    "category": "Outdoor",
+    "auto": true
+  },
+  {
+    "slug": "akku-kettensaege",
+    "title": "Akku-Kettensäge",
+    "keyword": "beste Akku-Kettensäge",
+    "category": "Garten",
+    "auto": true
+  },
+  {
+    "slug": "sonnenschirm",
+    "title": "Sonnenschirm",
+    "keyword": "bester Sonnenschirm",
+    "category": "Garten",
+    "auto": true
+  },
+  {
+    "slug": "epilierer",
+    "title": "Epilierer",
+    "keyword": "bester Epilierer",
+    "category": "Körperpflege",
+    "auto": true
+  },
+  {
+    "slug": "wetterstation",
+    "title": "Wetterstation",
+    "keyword": "beste Wetterstation",
+    "category": "Smart Home",
+    "auto": true
+  },
+  {
+    "slug": "stirnlampe",
+    "title": "Stirnlampe",
+    "keyword": "beste Stirnlampe",
+    "category": "Outdoor",
+    "auto": true
+  }
+]
