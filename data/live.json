@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-24T11:23:18+00:00",
+ "updated_at": "2026-12-24T17:24:57+00:00",
  "live": [
+  {
+   "id": "af940716a5",
+   "slug": "einhell-ge-cm-18-af9407",
+   "created_at": "2026-12-24T17:21:02+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Einhell GE-CM 18: Akku-Rasenmäher mit Ladegerät für 110 Euro",
+   "teaser": "Der Einhell GE-CM 18 kommt mit 3-Ah-Akku und Ladegerät für 110 statt 130 Euro. Startklar für deinen kleinen Garten, ganz ohne Kabel."
+  },
+  {
+   "id": "b50397c837",
+   "slug": "balkonkraftwerk-speicher-lokal-steuern-b50397",
+   "created_at": "2026-12-24T17:20:27+00:00",
+   "rubrik": "Ratgeber",
+   "headline": "Balkonkraftwerk-Speicher ohne Cloud: So behältst du alles selbst im Griff",
+   "teaser": "Viele Speicher fürs Balkonkraftwerk lassen sich inzwischen lokal über Home Assistant steuern. Hier steht, worauf du bei der Wahl achtest."
+  },
+  {
+   "id": "8bb33f91cc",
+   "slug": "galaxy-s26-ultra-o2-tarif-8bb33f",
+   "created_at": "2026-12-24T17:19:51+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Galaxy S26 Ultra mit o2 Unlimited M: 43-Zoll-TV gratis obendrauf",
+   "teaser": "Flaggschiff, echte Daten-Flatrate und ein Samsung-Fernseher gratis dazu: Das Galaxy S26 Ultra im o2 Tarif rechnet sich effektiv auf null."
+  },
   {
    "id": "c2f58ae159",
    "slug": "imoo-watch-phone-z7-c2f58a",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "SwitchBot Matter Stehlampe für 39,99 Euro: dimmbar und smart",
    "teaser": "Die dimmbare SwitchBot Stehlampe mit Matter kostet 39,99 Euro statt 90 Euro und bringt Wohlfühllicht ins Smart Home."
-  },
-  {
-   "id": "ccceb0bd47",
-   "slug": "o2-mobile-unlimited-l-ccceb0",
-   "created_at": "2026-12-18T05:20:29+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "o2 Mobile Unlimited L: Unlimited-Daten für 24,99 Euro, monatlich kündbar",
-   "teaser": "Surfen ohne Limit zum festen Monatspreis: Mit 0 Euro Anschlusskosten und monatlicher Kündigung startest du entspannt."
-  },
-  {
-   "id": "8dc9f3c751",
-   "slug": "raclette-grill-angebot-8dc9f3",
-   "created_at": "2026-12-18T05:19:53+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Raclette-Grill-Angebot: Zwei Geräte ab 24,94 Euro für die Winterrunde",
-   "teaser": "Alpina GTH-003 für sechs Personen oder Princess XL 10 für bis zu zehn: zwei Raclette-Grills, die Lust auf gemütliche Winterabende machen."
-  },
-  {
-   "id": "63c644dcda",
-   "slug": "bluetti-premium-30-v2-63c644",
-   "created_at": "2026-12-17T17:21:09+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Bluetti Premium 30 V2: 600 Watt und 320 Wh für 169 Euro",
-   "teaser": "Die Bluetti Premium 30 V2 lädt sogar leistungsstarke Notebooks direkt per USB-C und kostet bei Joybuy 169 Euro (Stand 17.12.)."
   }
  ]
 }

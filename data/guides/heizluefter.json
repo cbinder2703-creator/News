@@ -146,5 +146,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-19T11:24:21+00:00",
-  "updated_at": "2026-12-19T11:24:21+00:00"
+  "updated_at": "2026-12-19T11:24:21+00:00",
+  "photo": {
+    "id": "pixabay:4732241",
+    "query": "fan heater living room",
+    "photographer": "652234",
+    "photographer_url": "https://pixabay.com/users/652234-652234/",
+    "page_url": "https://pixabay.com/photos/lost-places-house-ruin-abandoned-4732241/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

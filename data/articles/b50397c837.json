@@ -1,0 +1,139 @@
+{
+  "id": "b50397c837",
+  "slug": "balkonkraftwerk-speicher-lokal-steuern-b50397",
+  "created_at": "2026-12-24T17:20:27+00:00",
+  "status": "live",
+  "source": {
+    "name": "heise online",
+    "url": "https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "title": "Top 10: Speicher für Balkonkraftwerk im Test – ohne Cloud, lokal steuerbar",
+    "published": "2026-12-24T15:58:00+00:00"
+  },
+  "sources": [
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "title": "Top 10: Speicher für Balkonkraftwerk im Test – ohne Cloud, lokal steuerbar",
+      "published": "2026-12-24T15:58:00+00:00"
+    },
+    {
+      "name": "TechStage",
+      "url": "https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h",
+      "title": "Top 10: Speicher für Balkonkraftwerk im Test – ohne Cloud, lokal steuerbar",
+      "published": "2026-12-23T23:30:00+00:00"
+    }
+  ],
+  "topic": {
+    "title": "Speicher fürs Balkonkraftwerk: Lokal steuerbar und ohne Cloud",
+    "angle": "Worauf du beim Speicher fürs Balkonkraftwerk achten solltest, und warum sich viele Modelle inzwischen lokal über Home Assistant steuern lassen, also ganz ohne Cloud."
+  },
+  "article": {
+    "newsworthy": true,
+    "skip_reason": "",
+    "risk": "low",
+    "risk_reason": "",
+    "category": "Hardware",
+    "rubrik": "Ratgeber",
+    "headline": "Balkonkraftwerk-Speicher ohne Cloud: So behältst du alles selbst im Griff",
+    "teaser": "Viele Speicher fürs Balkonkraftwerk lassen sich inzwischen lokal über Home Assistant steuern. Hier steht, worauf du bei der Wahl achtest.",
+    "body": [
+      "Dein Balkonkraftwerk liefert mittags kräftig Strom, und mit einem Speicher nutzt du ihn abends weiter. Das Beste: Viele Speicher lassen sich inzwischen lokal über Home Assistant steuern, ganz ohne Cloud. Deine Daten bleiben bei dir zu Hause.",
+      "Das macht die Sache gerade jetzt spannend. Du holst den Speicher direkt in dein Smart Home und legst selbst fest, wann geladen und entladen wird. Alles läuft im eigenen Heimnetz, und du hast die volle Kontrolle."
+    ],
+    "sections": [
+      {
+        "heading": "Balkonkraftwerk Speicher: Das zählt bei der Wahl",
+        "text": "Beim Balkonkraftwerk Speicher geht es um vier Dinge. Erstens die Kapazität in Kilowattstunden: Sie bestimmt, wie viel Sonnenstrom du für den Abend aufhebst. Zweitens die Ausgangsleistung: Sie entscheidet, wie viele Geräte gleichzeitig davon laufen. Drittens die Verbindung zu deinen Solarmodulen und deinem Wechselrichter, denn der Speicher soll zu deiner Anlage passen. Viertens eine lokale Schnittstelle, damit sich der Speicher direkt über Home Assistant ansprechen lässt. Wenn du dazu noch ein Modell wählst, das du später erweitern kannst, wächst dein Speicher mit deinen Wünschen mit. Mit diesen Kriterien findest du schnell das Modell, das zu deinem Zuhause passt."
+      },
+      {
+        "heading": "Der Alltag mit lokaler Steuerung",
+        "text": "Stell dir vor: Es ist ein sonniger Samstag, und dein Speicher füllt sich nebenbei mit Solarstrom. Am Abend, wenn Herd, Licht und Fernseher laufen, gibst du die gespeicherte Energie wieder frei. In Home Assistant siehst du auf einen Blick, wie voll der Speicher ist und was er gerade liefert. Du baust dir Regeln, etwa: Wenn die Sonne untergeht, springt der Speicher an. Weil alles lokal läuft, reagiert dein System direkt im Heimnetz und braucht keinen Umweg über einen Herstellerserver. Das fühlt sich richtig gut an: Du bist Chef über deinen eigenen Strom, und dein Smart Home spielt mit."
+      },
+      {
+        "heading": "Perfekt für dich, wenn ...",
+        "text": "Perfekt ist ein Speicher mit lokaler Steuerung, wenn du ohnehin mit Home Assistant tüftelst und dein Smart Home aus einer Hand regeln willst. Er glänzt auch, wenn du abends viel zu Hause bist und möglichst viel vom eigenen Sonnenstrom nutzen möchtest. Und er passt, wenn dir wichtig ist, dass deine Daten im eigenen Netz bleiben. Ein praktischer Tipp: Wähle ein Modell, das die lokale Anbindung oder Home Assistant ausdrücklich in der Beschreibung nennt. Ein kleiner Mini-Rechner wie Home Assistant Green gibt dir eine fertige Zentrale, die deinen Speicher, deine Steckdosen und dein Licht an einem Ort zusammenbringt."
+      }
+    ],
+    "verdict": "Unsere Einschätzung: Wer sein Balkonkraftwerk clever erweitern und alles lokal im Griff haben möchte, findet mit einem Speicher mit Home-Assistant-Anbindung eine richtig starke Lösung.",
+    "open_questions": [],
+    "key_points": [
+      "Viele Speicher lassen sich lokal steuern",
+      "Home Assistant: alles im eigenen Heimnetz",
+      "Sonnenstrom von mittags auch abends nutzen"
+    ],
+    "video_slides": [
+      "Balkonkraftwerk-Speicher: lokal steuerbar, ganz ohne Cloud.",
+      "Viele Modelle lassen sich über Home Assistant ansteuern.",
+      "Kapazität, Leistung und lokale Schnittstelle zählen."
+    ],
+    "instagram_caption": "Sonnenstrom von mittags am Abend nutzen und dabei alles selbst steuern: Viele Speicher fürs Balkonkraftwerk laufen inzwischen lokal über Home Assistant, ganz ohne Cloud. Wir zeigen, worauf du bei der Wahl achtest. Link in der Bio.",
+    "tiktok_caption": "Balkonkraftwerk-Speicher ohne Cloud? Viele Modelle laufen lokal über Home Assistant!",
+    "facebook_text": "Dein Balkonstrom, deine Regeln: Viele Speicher fürs Balkonkraftwerk lassen sich inzwischen lokal über Home Assistant steuern, ganz ohne Cloud. Im Ratgeber steht, worauf du bei der Wahl achten kannst.",
+    "hashtags": [
+      "Balkonkraftwerk",
+      "Stromspeicher",
+      "HomeAssistant",
+      "SmartHome",
+      "Solar"
+    ],
+    "image_alt": "Balkonkraftwerk mit Solarmodulen am Balkon eines Wohnhauses in der Sonne.",
+    "icon": "solar",
+    "image_query": "balcony solar panels",
+    "narration": "Dein Balkonkraftwerk liefert Strom, wenn die Sonne scheint. Ein Speicher hebt ihn für den Abend auf. Und jetzt kommt das Beste: Viele Speicher lassen sich lokal über Home Assistant steuern. Ganz ohne Cloud. Du legst fest, wann geladen und entladen wird, und deine Daten bleiben im Heimnetz. Achte beim Kauf auf Kapazität, Leistung und eine lokale Schnittstelle. So wird aus deinem Balkonstrom ein echtes Smart-Home-Highlight.",
+    "shopping": [
+      {
+        "label": "Anker SOLIX Solarbank 2 E1600 Pro",
+        "query": "Anker SOLIX Solarbank 2 E1600 Pro",
+        "reason": "Ein bekannter Speicher fürs Balkonkraftwerk, mit dem du Sonnenstrom für den Abend aufhebst."
+      },
+      {
+        "label": "Zendure SolarFlow 800 Pro",
+        "query": "Zendure SolarFlow 800 Pro",
+        "reason": "Eine beliebte Alternative, die sich gut in ein vernetztes Zuhause einbinden lässt."
+      },
+      {
+        "label": "Speicher fürs Balkonkraftwerk",
+        "query": "Balkonkraftwerk Speicher Home Assistant",
+        "reason": "Für alle, die in der Vielfalt der Modelle selbst das passende Stück mit lokaler Steuerung finden möchten."
+      },
+      {
+        "label": "Home Assistant Green",
+        "query": "Home Assistant Green",
+        "reason": "Die fertige Smart-Home-Zentrale, in der du Speicher, Licht und Steckdosen lokal steuerst."
+      }
+    ],
+    "focus_keyword": "Balkonkraftwerk Speicher lokal steuern",
+    "seo_title": "Balkonkraftwerk Speicher: lokal steuern ohne Cloud",
+    "meta_description": "Balkonkraftwerk Speicher lokal steuern: So klappt es ohne Cloud über Home Assistant, und worauf du bei der Wahl deines Speichers achten kannst.",
+    "faq": [
+      {
+        "question": "Kann ich einen Balkonkraftwerk-Speicher lokal steuern?",
+        "answer": "Ja, viele Speicher fürs Balkonkraftwerk lassen sich inzwischen lokal über Home Assistant ansteuern. Das heißt, die Steuerung läuft direkt in deinem Heimnetz und braucht keine Cloud des Herstellers. So behältst du deine Daten und deinen Speicher selbst im Griff."
+      },
+      {
+        "question": "Was bedeutet ohne Cloud bei einem Stromspeicher?",
+        "answer": "Ohne Cloud heißt, dass dein Smart-Home-System den Speicher direkt im eigenen Netzwerk anspricht. Befehle und Messwerte laufen nicht über einen Server des Herstellers. Das hält deine Daten zu Hause und sorgt für schnelle, direkte Reaktionen."
+      },
+      {
+        "question": "Worauf sollte ich bei einem Balkonkraftwerk-Speicher achten?",
+        "answer": "Wichtig sind die Kapazität in Kilowattstunden, die Ausgangsleistung, die Passung zu deinen Solarmodulen und deinem Wechselrichter sowie eine lokale Schnittstelle. Wenn du den Speicher später erweitern kannst, wächst er außerdem mit deinem Bedarf mit."
+      },
+      {
+        "question": "Wofür brauche ich Home Assistant beim Speicher?",
+        "answer": "Home Assistant ist eine Smart-Home-Zentrale, die du selbst betreibst. Mit ihr siehst du den Ladestand deines Speichers, steuerst das Laden und Entladen und baust eigene Regeln, etwa passend zu Sonnenstand oder Tageszeit, alles lokal in deinem Heimnetz."
+      }
+    ],
+    "guide": "stromspeicher-balkon"
+  },
+  "published": {},
+  "photo": {
+    "id": "pixabay:1026375",
+    "query": "balcony solar panels",
+    "photographer": "Peggy_Marco",
+    "photographer_url": "https://pixabay.com/users/Peggy_Marco-1553824/",
+    "page_url": "https://pixabay.com/photos/passive-single-family-home-villa-1026375/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  },
+  "asin_checked": true
+}
