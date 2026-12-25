@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-25T11:23:33+00:00",
+ "updated_at": "2026-12-25T17:24:21+00:00",
  "live": [
+  {
+   "id": "6bc2f8fceb",
+   "slug": "reolink-trackflex-floodlight-wifi-6bc2f8",
+   "created_at": "2026-12-25T17:20:20+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "Reolink Trackflex Floodlight WiFi: Zwei Objektive und 3000 Lumen für den Hof",
+   "teaser": "Die Reolink Trackflex Floodlight WiFi bringt Schwenkkopf, zwei Objektive und kräftiges Flutlicht mit, damit Einfahrt und Hof im Blick bleiben."
+  },
+  {
+   "id": "6ab4326972",
+   "slug": "pixel-11-pro-xl-199-euro-6ab432",
+   "created_at": "2026-12-25T17:19:57+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Pixel 11 Pro XL für 199 Euro: Top-Handy mit 20 GB Telekom-5G-Tarif",
+   "teaser": "Das große Pixel mit 256 GB, 20 GB im Telekom-5G-Netz und 50 Euro Wechselbonus: Das Bundle bei MediaMarkt macht den Umstieg richtig attraktiv."
+  },
+  {
+   "id": "34be45ed58",
+   "slug": "russell-hobbs-rapid-airfryer-34be45",
+   "created_at": "2026-12-25T17:19:12+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Russell Hobbs Rapid AirFryer: 2 Kammern, 9 Liter, 89,70 Euro",
+   "teaser": "Hauptgericht und Beilage gleichzeitig aus der Heißluftfritteuse: Zwei Kammern und 9 Liter Platz gibt es für 89,70 Euro (Stand 25.12.)."
+  },
   {
    "id": "1784e36b4e",
    "slug": "victorinox-fruehstuecksmesser-1784e3",
@@ -456,30 +480,6 @@
    "rubrik": "Ratgeber",
    "headline": "USB-C-Dockingstation: So wird dein Laptop zur Schaltzentrale",
    "teaser": "Strom, Bild und Daten über ein Kabel: Mit den richtigen Kriterien findest du die Dockingstation, die perfekt zu deinem Laptop passt."
-  },
-  {
-   "id": "afafdd3f8c",
-   "slug": "qbrick-werkzeugwagen-afafdd",
-   "created_at": "2026-12-19T05:20:26+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Qbrick Werkzeugwagen für 118,90 Euro: Ordnung in Werkstatt und Garage",
-   "teaser": "Der Qbrick Werkzeugwagen System Pro Drawer Workshop kostet 118,90 statt 159 Euro und macht Schluss mit Werkzeugchaos."
-  },
-  {
-   "id": "140abe2530",
-   "slug": "vasagle-hoehenverstellbarer-schreibtisch-140abe",
-   "created_at": "2026-12-19T05:19:50+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Vasagle höhenverstellbarer Schreibtisch: 97,99 Euro mit USB-Anschluss",
-   "teaser": "Höhenverstellbar, mit USB-Anschluss und Speicherfunktion: Der Vasagle-Schreibtisch kostet mit Gutschein 97,99 Euro statt 124 Euro."
-  },
-  {
-   "id": "4ad7730f1d",
-   "slug": "breville-halo-flexi-preis-4ad773",
-   "created_at": "2026-12-18T17:20:59+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Breville Halo Flexi: 11 Liter Platz für 86,20 Euro statt 114 Euro",
-   "teaser": "Ein ganzes Abendessen in einem Durchgang: Die große 11-Liter-Heißluftfritteuse von Breville ist gerade deutlich günstiger."
   }
  ]
 }

@@ -138,5 +138,145 @@
     "keyword": "beste Stirnlampe",
     "category": "Outdoor",
     "auto": true
+  },
+  {
+    "slug": "schlafsack",
+    "title": "Schlafsack",
+    "keyword": "bester Schlafsack",
+    "category": "Outdoor",
+    "auto": true
+  },
+  {
+    "slug": "isomatte",
+    "title": "Isomatte",
+    "keyword": "beste Isomatte",
+    "category": "Outdoor",
+    "auto": true
+  },
+  {
+    "slug": "wallbox",
+    "title": "Wallbox fürs E-Auto",
+    "keyword": "beste Wallbox",
+    "category": "Auto",
+    "auto": true
+  },
+  {
+    "slug": "dachbox",
+    "title": "Dachbox",
+    "keyword": "beste Dachbox",
+    "category": "Auto",
+    "auto": true
+  },
+  {
+    "slug": "monitorarm",
+    "title": "Monitorarm",
+    "keyword": "bester Monitorarm",
+    "category": "Büro",
+    "auto": true
+  },
+  {
+    "slug": "aktenvernichter",
+    "title": "Aktenvernichter",
+    "keyword": "bester Aktenvernichter",
+    "category": "Büro",
+    "auto": true
+  },
+  {
+    "slug": "vr-brille",
+    "title": "VR-Brille",
+    "keyword": "beste VR-Brille",
+    "category": "Gaming",
+    "auto": true
+  },
+  {
+    "slug": "lenkrad-pc-konsole",
+    "title": "Lenkrad für PC und Konsole",
+    "keyword": "bestes Gaming Lenkrad",
+    "category": "Gaming",
+    "auto": true
+  },
+  {
+    "slug": "fahrradcomputer",
+    "title": "Fahrradcomputer",
+    "keyword": "bester Fahrradcomputer",
+    "category": "Fahrrad",
+    "auto": true
+  },
+  {
+    "slug": "fahrrad-standpumpe",
+    "title": "Fahrrad-Standpumpe",
+    "keyword": "beste Fahrradpumpe",
+    "category": "Fahrrad",
+    "auto": true
+  },
+  {
+    "slug": "pizzaofen",
+    "title": "Pizzaofen",
+    "keyword": "bester Pizzaofen",
+    "category": "Küche",
+    "auto": true
+  },
+  {
+    "slug": "brotbackautomat",
+    "title": "Brotbackautomat",
+    "keyword": "bester Brotbackautomat",
+    "category": "Küche",
+    "auto": true
+  },
+  {
+    "slug": "entsafter",
+    "title": "Entsafter",
+    "keyword": "bester Entsafter",
+    "category": "Küche",
+    "auto": true
+  },
+  {
+    "slug": "reiskocher",
+    "title": "Reiskocher",
+    "keyword": "bester Reiskocher",
+    "category": "Küche",
+    "auto": true
+  },
+  {
+    "slug": "led-strips-smart",
+    "title": "Smarter LED-Streifen",
+    "keyword": "beste smarte LED-Strips",
+    "category": "Smart Home",
+    "auto": true
+  },
+  {
+    "slug": "akkus-aa-ladegeraet",
+    "title": "Akkus und Ladegerät (AA/AAA)",
+    "keyword": "beste wiederaufladbare Batterien",
+    "category": "Haushalt",
+    "auto": true
+  },
+  {
+    "slug": "faszienrolle",
+    "title": "Faszienrolle",
+    "keyword": "beste Faszienrolle",
+    "category": "Sport",
+    "auto": true
+  },
+  {
+    "slug": "hundebett",
+    "title": "Hundebett",
+    "keyword": "bestes Hundebett",
+    "category": "Haustier",
+    "auto": true
+  },
+  {
+    "slug": "katzenbrunnen",
+    "title": "Trinkbrunnen für Katzen",
+    "keyword": "bester Katzenbrunnen",
+    "category": "Haustier",
+    "auto": true
+  },
+  {
+    "slug": "babytrage",
+    "title": "Babytrage",
+    "keyword": "beste Babytrage",
+    "category": "Baby",
+    "auto": true
   }
 ]

@@ -145,5 +145,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-18T11:22:22+00:00",
-  "updated_at": "2026-12-18T11:22:22+00:00"
+  "updated_at": "2026-12-18T11:22:22+00:00",
+  "photo": {
+    "id": "pixabay:4955342",
+    "query": "video doorbell front door",
+    "photographer": "ptrabattoni",
+    "photographer_url": "https://pixabay.com/users/ptrabattoni-88716/",
+    "page_url": "https://pixabay.com/photos/dublin-home-house-ireland-europe-4955342/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }
