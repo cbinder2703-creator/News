@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-25T05:24:01+00:00",
+ "updated_at": "2026-12-25T11:23:33+00:00",
  "live": [
+  {
+   "id": "1784e36b4e",
+   "slug": "victorinox-fruehstuecksmesser-1784e3",
+   "created_at": "2026-12-25T11:20:00+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Victorinox Frühstücksmesser: 4 Stück für 18,59 Euro statt 29 Euro",
+   "teaser": "Vier Victorinox Swiss Classic Frühstücksmesser im Set: Markenqualität für den Frühstückstisch zum kleinen Preis."
+  },
+  {
+   "id": "6076440959",
+   "slug": "haier-french-door-kuehlschrank-607644",
+   "created_at": "2026-12-25T11:19:29+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Haier French Door Kühlschrank: 402 Liter Platz für 629,99 Euro",
+   "teaser": "402 Liter im French-Door-Stil und rund 110 Euro weniger als zuvor: Dieser Haier bietet Familien und Vorratsfans richtig viel Raum."
+  },
+  {
+   "id": "42c628e67f",
+   "slug": "schreibtisch-hoehenverstellbar-160-x-70-42c628",
+   "created_at": "2026-12-25T11:18:56+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Höhenverstellbarer Schreibtisch 160 x 70 cm für 89,99 Euro: Platz fürs Homeoffice",
+   "teaser": "Ein elektrisch höhenverstellbarer Schreibtisch mit riesiger Platte, Memory-Funktion und USB-C für 89,99 Euro: Songmics macht das Homeoffice flexibel."
+  },
   {
    "id": "ff3b140fa6",
    "slug": "gaiatop-hw-16-handwaermer-ff3b14",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Breville Halo Flexi: 11 Liter Platz für 86,20 Euro statt 114 Euro",
    "teaser": "Ein ganzes Abendessen in einem Durchgang: Die große 11-Liter-Heißluftfritteuse von Breville ist gerade deutlich günstiger."
-  },
-  {
-   "id": "66cbd2a650",
-   "slug": "anker-nano-magsafe-powerbank-66cbd2",
-   "created_at": "2026-12-18T17:20:24+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Anker Nano MagSafe Powerbank für 40 Euro: dünn, leicht, magnetisch",
-   "teaser": "Die extradünne Anker-Powerbank klickt magnetisch ans iPhone und lädt unterwegs zügig nach. Stand 18.12. kostet sie 40 Euro bei Amazon."
-  },
-  {
-   "id": "0eb2f51ff5",
-   "slug": "hue-white-ambiance-gu10-0eb2f5",
-   "created_at": "2026-12-18T17:19:54+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Hue White Ambiance GU10: 3 smarte Spots für 22 Euro statt 44 Euro",
-   "teaser": "Drei dimmbare Hue-Spots mit Bluetooth zum halben Preis: Dein Licht wechselt per App von gemütlich-warmem Weiß bis zu frischem Tageslicht."
-  },
-  {
-   "id": "f55640e337",
-   "slug": "krups-coffee-crush-extra-preis-f55640",
-   "created_at": "2026-12-18T11:20:29+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Krups Coffee Crush Extra Preis: 329,99 Euro statt 421 Euro",
-   "teaser": "Frischer Kaffee auf Knopfdruck: Der Krups Coffee Crush Extra kostet im Deal 329,99 Euro statt 421 Euro."
   }
  ]
 }

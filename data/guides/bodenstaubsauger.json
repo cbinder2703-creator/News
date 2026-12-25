@@ -143,5 +143,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-25T05:24:01+00:00",
-  "updated_at": "2026-12-25T05:24:01+00:00"
+  "updated_at": "2026-12-25T05:24:01+00:00",
+  "photo": {
+    "id": "pixabay:2116241",
+    "query": "vacuum cleaner living room",
+    "photographer": "kang_hojun",
+    "photographer_url": "https://pixabay.com/users/kang_hojun-4677467/",
+    "page_url": "https://pixabay.com/photos/vacuum-cleaner-carpet-2116241/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

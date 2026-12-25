@@ -153,5 +153,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-25T05:21:55+00:00",
-  "updated_at": "2026-12-25T05:21:55+00:00"
+  "updated_at": "2026-12-25T05:21:55+00:00",
+  "photo": {
+    "id": "pixabay:1772579",
+    "query": "dishwasher loading dishes",
+    "photographer": "AS_Photography",
+    "photographer_url": "https://pixabay.com/users/AS_Photography-1546875/",
+    "page_url": "https://pixabay.com/photos/dishwasher-kitchen-utensils-washing-1772579/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }
