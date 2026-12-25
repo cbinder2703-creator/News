@@ -115,5 +115,14 @@
     "guide": "akku-rasenmaeher"
   },
   "published": {},
-  "asin_checked": true
+  "asin_checked": true,
+  "photo": {
+    "id": "pixabay:2293876",
+    "query": "lawn mower garden",
+    "photographer": "Alexas_Fotos",
+    "photographer_url": "https://pixabay.com/users/Alexas_Fotos-686414/",
+    "page_url": "https://pixabay.com/photos/lawn-mower-gardening-mow-cut-grass-2293876/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

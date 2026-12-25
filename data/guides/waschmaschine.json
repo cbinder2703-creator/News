@@ -150,5 +150,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-19T17:21:14+00:00",
-  "updated_at": "2026-12-19T17:21:14+00:00"
+  "updated_at": "2026-12-19T17:21:14+00:00",
+  "photo": {
+    "id": "pixabay:1746862",
+    "query": "washing machine laundry",
+    "photographer": "Lina_cao",
+    "photographer_url": "https://pixabay.com/users/Lina_cao-3537753/",
+    "page_url": "https://pixabay.com/photos/shop-laundry-washing-machine-big-1746862/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

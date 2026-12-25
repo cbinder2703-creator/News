@@ -161,5 +161,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-24T05:24:33+00:00",
-  "updated_at": "2026-12-24T05:24:33+00:00"
+  "updated_at": "2026-12-24T05:24:33+00:00",
+  "photo": {
+    "id": "pixabay:820272",
+    "query": "child using tablet",
+    "photographer": "fancycrave1",
+    "photographer_url": "https://pixabay.com/users/fancycrave1-1115284/",
+    "page_url": "https://pixabay.com/photos/hands-ipad-tablet-technology-820272/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

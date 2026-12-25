@@ -150,5 +150,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-24T11:22:31+00:00",
-  "updated_at": "2026-12-24T11:22:31+00:00"
+  "updated_at": "2026-12-24T11:22:31+00:00",
+  "photo": {
+    "id": "pixabay:2170495",
+    "query": "cat feeder",
+    "photographer": "Crepessuzette",
+    "photographer_url": "https://pixabay.com/users/Crepessuzette-4345220/",
+    "page_url": "https://pixabay.com/photos/cat-food-pet-food-dry-food-bowl-2170495/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

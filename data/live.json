@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-24T17:24:57+00:00",
+ "updated_at": "2026-12-25T05:24:01+00:00",
  "live": [
+  {
+   "id": "ff3b140fa6",
+   "slug": "gaiatop-hw-16-handwaermer-ff3b14",
+   "created_at": "2026-12-25T05:20:15+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "Gaiatop HW-16: Der Hunde-Handwärmer, der kalte Tage gemütlicher macht",
+   "teaser": "Der Gaiatop HW-16 wärmt per Akku deine Hände und sieht dabei aus wie ein fröhlicher Hund. Verspieltes Design trifft ausgewachsene Technik."
+  },
+  {
+   "id": "c8d1e08b45",
+   "slug": "bigsim-allnet-flat-c8d1e0",
+   "created_at": "2026-12-25T05:19:34+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "BIGSIM: 5G-Allnet-Flat ohne Laufzeit ab 6,99 Euro im 1&1-Netz",
+   "teaser": "Neuer Handytarif, volle Freiheit: BIGSIM bietet 5G im 1&1-Netz ohne Laufzeit, 25 GB kosten 6,99 Euro, 60 GB 12,99 Euro."
+  },
+  {
+   "id": "4fa6fe1543",
+   "slug": "ecovacs-winbot-w2s-pro-omni-4fa6fe",
+   "created_at": "2026-12-25T05:18:57+00:00",
+   "rubrik": "Lohnt sich das?",
+   "headline": "Ecovacs Winbot W2S Pro Omni nimmt dir die Arbeit an großen Scheiben ab",
+   "teaser": "Zwei Haushalte erzählen, wie der Ecovacs Winbot W2S Pro Omni im Alltag große Fensterflächen übernimmt und wem er am meisten Zeit schenkt."
+  },
   {
    "id": "af940716a5",
    "slug": "einhell-ge-cm-18-af9407",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Krups Coffee Crush Extra Preis: 329,99 Euro statt 421 Euro",
    "teaser": "Frischer Kaffee auf Knopfdruck: Der Krups Coffee Crush Extra kostet im Deal 329,99 Euro statt 421 Euro."
-  },
-  {
-   "id": "0323665521",
-   "slug": "pixel-watch-5-preis-032366",
-   "created_at": "2026-12-18T11:19:48+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Pixel Watch 5 in 45 mm: ab 359 Euro, mit LTE nur 20 Euro mehr",
-   "teaser": "Die Pixel Watch 5 in 45 mm ist zurück: 359 Euro mit WLAN, 379 Euro mit LTE, jeweils in drei Farben zur Wahl."
-  },
-  {
-   "id": "52aa03d208",
-   "slug": "sennheiser-momentum-true-wireless-3-52aa03",
-   "created_at": "2026-12-18T11:19:10+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Sennheiser MOMENTUM True Wireless 3 für 74,72 €: satter Sound günstiger",
-   "teaser": "Satter, detailreicher Sound von Sennheiser: Die MOMENTUM True Wireless 3 kosten bei Amazon 74,72 Euro statt 100 Euro (Stand 18.12.)."
-  },
-  {
-   "id": "e65079a9de",
-   "slug": "switchbot-stehlampe-matter-e65079",
-   "created_at": "2026-12-18T05:21:10+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "SwitchBot Matter Stehlampe für 39,99 Euro: dimmbar und smart",
-   "teaser": "Die dimmbare SwitchBot Stehlampe mit Matter kostet 39,99 Euro statt 90 Euro und bringt Wohlfühllicht ins Smart Home."
   }
  ]
 }
