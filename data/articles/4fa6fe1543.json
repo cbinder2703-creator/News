@@ -126,5 +126,14 @@
     "guide": "fensterputzroboter"
   },
   "published": {},
-  "asin_checked": true
+  "asin_checked": true,
+  "photo": {
+    "id": "pixabay:6477163",
+    "query": "window cleaning robot",
+    "photographer": "jonleong64",
+    "photographer_url": "https://pixabay.com/users/jonleong64-21259161/",
+    "page_url": "https://pixabay.com/photos/workers-windows-building-cleaners-6477163/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

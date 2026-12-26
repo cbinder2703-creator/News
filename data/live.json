@@ -1,6 +1,22 @@
 {
- "updated_at": "2026-12-26T11:23:45+00:00",
+ "updated_at": "2026-12-26T17:22:56+00:00",
  "live": [
+  {
+   "id": "953cab5941",
+   "slug": "osram-smart-outdoor-steckdose-953cab",
+   "created_at": "2026-12-26T17:19:31+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Osram Smart+ Outdoor-Steckdose: Gartenlicht per App für 8,99 Euro",
+   "teaser": "Die Osram Smart+ Outdoor-Steckdose mit Matter over WiFi kostet 8,99 Euro statt 16 Euro und holt smarte Steuerung in deinen Garten."
+  },
+  {
+   "id": "1031142d07",
+   "slug": "sharkninja-rabattcode-103114",
+   "created_at": "2026-12-26T17:18:56+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "SharkNinja Rabattcode: 12% sparen auf fast das ganze Sortiment",
+   "teaser": "Mit dem SharkNinja Rabattcode gibt es 12% Rabatt auf fast alles. Perfekt, wenn du schon länger eine Heißluftfritteuse oder einen Akkusauger im Blick hast."
+  },
   {
    "id": "43c306bc18",
    "slug": "dreo-luftbefeuchter-43c306",
@@ -464,22 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "De Buyer Pfannenset aus Eisen: Zwei Pfannen für 40,90 Euro",
    "teaser": "Das De Buyer Pfannenset aus Eisen bringt dir 24 und 28 cm zum Braten und Rösten, aktuell für 40,90 Euro statt 65 Euro."
-  },
-  {
-   "id": "0d98c550b0",
-   "slug": "galaxy-watch6-classic-preis-0d98c5",
-   "created_at": "2026-12-20T05:19:18+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Galaxy Watch6 Classic 47mm für 167,90 Euro: Drehlünette zum Deal-Preis",
-   "teaser": "Die Galaxy Watch6 Classic gibt es mit 47 mm für 167,90 Euro statt 259 Euro Neupreis: klassischer Look, moderne Smartwatch."
-  },
-  {
-   "id": "e3de2531e5",
-   "slug": "bluetti-elite-400-e3de25",
-   "created_at": "2026-12-19T17:20:20+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "Bluetti Elite 400: Leise Powerstation mit 2600 Watt und Rollen",
-   "teaser": "2600 Watt, 3,84 kWh, Räder und Teleskopgriff: Die Bluetti Elite 400 bringt viel Strom leise zum Zeltplatz, in den Garten oder als USV ins Haus."
   }
  ]
 }
