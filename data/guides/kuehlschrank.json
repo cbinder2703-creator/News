@@ -147,5 +147,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-25T05:22:59+00:00",
-  "updated_at": "2026-12-25T05:22:59+00:00"
+  "updated_at": "2026-12-25T05:22:59+00:00",
+  "photo": {
+    "id": "pixabay:4384744",
+    "query": "refrigerator kitchen",
+    "photographer": "5460160",
+    "photographer_url": "https://pixabay.com/users/5460160-5460160/",
+    "page_url": "https://pixabay.com/photos/kitchen-orange-fridge-cook-bar-4384744/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

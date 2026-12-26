@@ -155,5 +155,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-22T17:21:30+00:00",
-  "updated_at": "2026-12-22T17:21:30+00:00"
+  "updated_at": "2026-12-22T17:21:30+00:00",
+  "photo": {
+    "id": "pixabay:4103991",
+    "query": "cordless lawn mower",
+    "photographer": "minionsquad",
+    "photographer_url": "https://pixabay.com/users/minionsquad-12098254/",
+    "page_url": "https://pixabay.com/photos/blue-lawn-mower-lawn-mower-4103991/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

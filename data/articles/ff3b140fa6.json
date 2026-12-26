@@ -122,5 +122,14 @@
     "guide": ""
   },
   "published": {},
-  "asin_checked": true
+  "asin_checked": true,
+  "photo": {
+    "id": "pixabay:1918794",
+    "query": "hand warmer winter",
+    "photographer": "JillWellington",
+    "photographer_url": "https://pixabay.com/users/JillWellington-334088/",
+    "page_url": "https://pixabay.com/photos/snowflake-winter-season-mittens-1918794/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

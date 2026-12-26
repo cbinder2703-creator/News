@@ -158,5 +158,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-25T11:22:37+00:00",
-  "updated_at": "2026-12-25T11:22:37+00:00"
+  "updated_at": "2026-12-25T11:22:37+00:00",
+  "photo": {
+    "id": "pixabay:5268574",
+    "query": "graphics card gaming pc",
+    "photographer": "nanadua11",
+    "photographer_url": "https://pixabay.com/users/nanadua11-4908484/",
+    "page_url": "https://pixabay.com/photos/computer-technology-nvidia-gtx-1080-5268574/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

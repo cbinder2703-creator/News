@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-26T05:23:51+00:00",
+ "updated_at": "2026-12-26T11:23:45+00:00",
  "live": [
+  {
+   "id": "43c306bc18",
+   "slug": "dreo-luftbefeuchter-43c306",
+   "created_at": "2026-12-26T11:20:11+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Dreo Luftbefeuchter für 39 Euro: 3-Liter-Tank, der von oben befüllt wird",
+   "teaser": "Der Dreo Luftbefeuchter mit 3-Liter-Top-Fill-Tank kostet 39 statt 46 Euro und macht die Heizsaison zuhause angenehmer."
+  },
+  {
+   "id": "fe597b9695",
+   "slug": "pixel-11-tarif-fe597b",
+   "created_at": "2026-12-26T11:19:41+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Pixel 11 mit 256 GB für 159 Euro: 5G-Tarif, Cashback und Bonus gleich dabei",
+   "teaser": "Pixel 11 mit 256 GB plus 20 GB 5G im Vodafone-Netz: Dieses Paket bringt Cashback und Wechselbonus gleich mit."
+  },
+  {
+   "id": "04650d3dee",
+   "slug": "sonicare-diamondclean-9000-preis-04650d",
+   "created_at": "2026-12-26T11:19:05+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Sonicare DiamondClean 9000 im 2er Set: zwei Zahnbürsten für 159,99 Euro",
+   "teaser": "Zwei Philips Sonicare DiamondClean 9000 zusammen für 159,99 Euro: ein Set für Paare und eine starke Geschenkidee (Stand 26.12.)."
+  },
   {
    "id": "4472e67eb1",
    "slug": "leichtes-e-bike-kaufen-4472e6",
@@ -456,30 +480,6 @@
    "rubrik": "Neuheiten-Check",
    "headline": "Bluetti Elite 400: Leise Powerstation mit 2600 Watt und Rollen",
    "teaser": "2600 Watt, 3,84 kWh, Räder und Teleskopgriff: Die Bluetti Elite 400 bringt viel Strom leise zum Zeltplatz, in den Garten oder als USV ins Haus."
-  },
-  {
-   "id": "4c732185d9",
-   "slug": "aeg-heissluftfritteuse-doppelkorb-4c7321",
-   "created_at": "2026-12-19T17:19:43+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "AEG Heißluftfritteuse mit Doppelkorb: Zwei Stück für 175 Euro",
-   "teaser": "Zwei Airfryer mit je 11 Litern, Doppelkorb und Sichtfenster: Mit Gutschein bekommst du das AEG-Doppelpack für 175 Euro."
-  },
-  {
-   "id": "91a14c2e8e",
-   "slug": "sonicare-series-3100-2er-pack-91a14c",
-   "created_at": "2026-12-19T17:19:09+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Zwei Sonicare Series 3100 für 59,99 Euro: Doppelpack zum Sparpreis",
-   "teaser": "Das Sonicare Series 3100 2er Pack kostet 59,99 Euro statt 81 Euro (Stand 19.12.), ideal für Paare und als Ersatzbürste."
-  },
-  {
-   "id": "b034ad0f5f",
-   "slug": "galaxy-s26-ultra-deal-b034ad",
-   "created_at": "2026-12-19T11:20:40+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Galaxy S26 Ultra für 199,99 Euro plus 43-Zoll-Mini-LED-TV dazu",
-   "teaser": "Top-Handy, zweiter Fernseher und 50 GB Allnet in einem Paket: Das Galaxy S26 Ultra gibt es hier mit 43-Zoll-Mini-LED-TV."
   }
  ]
 }
