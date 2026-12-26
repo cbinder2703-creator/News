@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-25T17:24:21+00:00",
+ "updated_at": "2026-12-26T05:23:51+00:00",
  "live": [
+  {
+   "id": "4472e67eb1",
+   "slug": "leichtes-e-bike-kaufen-4472e6",
+   "created_at": "2026-12-26T05:20:19+00:00",
+   "rubrik": "Ratgeber",
+   "headline": "Leichtes E-Bike: So fährt es sich fast wie ein normales Rad",
+   "teaser": "Leichtes E-Bike kaufen: Hier erfährst du, worauf es bei Gewicht, Akku und Ausstattung ankommt, damit dein Rad perfekt zu deinem Alltag passt."
+  },
+  {
+   "id": "f043b23fc4",
+   "slug": "switch-2-congstar-allnet-flat-f043b2",
+   "created_at": "2026-12-26T05:19:38+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Switch 2 für 9,95 Euro Zuzahlung: Konsole plus 125-GB-5G-Tarif im Paket",
+   "teaser": "Die Nintendo Switch 2 für 9,95 Euro Zuzahlung, dazu eine congstar Allnet Flat mit 125 GB 5G: Konsole und Tarif in einem Deal."
+  },
+  {
+   "id": "c47fe8f2af",
+   "slug": "reolink-argus-pt-pro-c47fe8",
+   "created_at": "2026-12-26T05:19:03+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Reolink Argus PT Pro mit Solarpanel: schwenkbare Kamera für 99,99 Euro",
+   "teaser": "Schwenkbar, Full HD, WLAN und Solarpanel im Set: Die Reolink Argus PT Pro kostet 99,99 Euro statt 130 Euro."
+  },
   {
    "id": "6bc2f8fceb",
    "slug": "reolink-trackflex-floodlight-wifi-6bc2f8",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Galaxy S26 Ultra für 199,99 Euro plus 43-Zoll-Mini-LED-TV dazu",
    "teaser": "Top-Handy, zweiter Fernseher und 50 GB Allnet in einem Paket: Das Galaxy S26 Ultra gibt es hier mit 43-Zoll-Mini-LED-TV."
-  },
-  {
-   "id": "2807ff3835",
-   "slug": "switch-2-bundle-mit-tv-2807ff",
-   "created_at": "2026-12-19T11:19:58+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Switch 2 Bundle mit 55-Zoll-TV und 5G-Tarif: 35 Euro im Monat",
-   "teaser": "Konsole, 55-Zoll-4K-Fernseher und 250 GB 5G in einem Paket: So sieht das Wohnzimmer-Set für 35 Euro im Monat plus Zuzahlung aus."
-  },
-  {
-   "id": "9fbde93b99",
-   "slug": "sonos-arc-ultra-preis-9fbde9",
-   "created_at": "2026-12-19T11:19:17+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Sonos Arc Ultra mit Dolby Atmos für 659,70 Euro: Kino-Sound fürs Wohnzimmer",
-   "teaser": "Der Sonos Arc Ultra Preis liegt bei 659,70 Euro statt 719 Euro (Stand 19.12.): Dolby-Atmos-Sound, der deinen Filmabend verwandelt."
-  },
-  {
-   "id": "0b9302a33c",
-   "slug": "usb-c-dockingstation-0b9302",
-   "created_at": "2026-12-19T05:21:08+00:00",
-   "rubrik": "Ratgeber",
-   "headline": "USB-C-Dockingstation: So wird dein Laptop zur Schaltzentrale",
-   "teaser": "Strom, Bild und Daten über ein Kabel: Mit den richtigen Kriterien findest du die Dockingstation, die perfekt zu deinem Laptop passt."
   }
  ]
 }
