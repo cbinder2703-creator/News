@@ -278,5 +278,145 @@
     "keyword": "beste Babytrage",
     "category": "Baby",
     "auto": true
+  },
+  {
+    "slug": "hochstuhl",
+    "title": "Hochstuhl fürs Baby",
+    "keyword": "bester Hochstuhl",
+    "category": "Baby",
+    "auto": true
+  },
+  {
+    "slug": "gaming-pc",
+    "title": "Gaming-PC",
+    "keyword": "bester Gaming-PC",
+    "category": "Gaming",
+    "auto": true
+  },
+  {
+    "slug": "mini-pc",
+    "title": "Mini-PC",
+    "keyword": "bester Mini-PC",
+    "category": "Technik",
+    "auto": true
+  },
+  {
+    "slug": "laptop-staender",
+    "title": "Laptop-Ständer",
+    "keyword": "bester Laptop-Ständer",
+    "category": "Büro",
+    "auto": true
+  },
+  {
+    "slug": "sofortbildkamera",
+    "title": "Sofortbildkamera",
+    "keyword": "beste Sofortbildkamera",
+    "category": "Foto",
+    "auto": true
+  },
+  {
+    "slug": "smartphone-gimbal",
+    "title": "Smartphone-Gimbal",
+    "keyword": "bester Smartphone-Gimbal",
+    "category": "Technik",
+    "auto": true
+  },
+  {
+    "slug": "raclette",
+    "title": "Raclette-Grill",
+    "keyword": "bestes Raclette",
+    "category": "Küche",
+    "auto": true
+  },
+  {
+    "slug": "allesschneider",
+    "title": "Allesschneider",
+    "keyword": "bester Allesschneider",
+    "category": "Küche",
+    "auto": true
+  },
+  {
+    "slug": "kaffeemuehle",
+    "title": "Elektrische Kaffeemühle",
+    "keyword": "beste Kaffeemühle",
+    "category": "Küche",
+    "auto": true
+  },
+  {
+    "slug": "induktionskochplatte",
+    "title": "Mobile Induktionskochplatte",
+    "keyword": "beste Induktionskochplatte",
+    "category": "Küche",
+    "auto": true
+  },
+  {
+    "slug": "gefrierschrank",
+    "title": "Gefrierschrank",
+    "keyword": "bester Gefrierschrank",
+    "category": "Haushalt",
+    "auto": true
+  },
+  {
+    "slug": "heizdecke",
+    "title": "Heizdecke",
+    "keyword": "beste Heizdecke",
+    "category": "Haushalt",
+    "auto": true
+  },
+  {
+    "slug": "infrarotheizung",
+    "title": "Infrarotheizung",
+    "keyword": "beste Infrarotheizung",
+    "category": "Haushalt",
+    "auto": true
+  },
+  {
+    "slug": "akku-rasentrimmer",
+    "title": "Akku-Rasentrimmer",
+    "keyword": "bester Akku-Rasentrimmer",
+    "category": "Garten",
+    "auto": true
+  },
+  {
+    "slug": "gartenhaecksler",
+    "title": "Gartenhäcksler",
+    "keyword": "bester Gartenhäcksler",
+    "category": "Garten",
+    "auto": true
+  },
+  {
+    "slug": "wanderrucksack",
+    "title": "Wanderrucksack",
+    "keyword": "bester Wanderrucksack",
+    "category": "Outdoor",
+    "auto": true
+  },
+  {
+    "slug": "isolierflasche",
+    "title": "Isolierflasche",
+    "keyword": "beste Isolierflasche",
+    "category": "Outdoor",
+    "auto": true
+  },
+  {
+    "slug": "fahrradanhaenger-kinder",
+    "title": "Fahrradanhänger für Kinder",
+    "keyword": "bester Fahrradanhänger für Kinder",
+    "category": "Fahrrad",
+    "auto": true
+  },
+  {
+    "slug": "autostaubsauger",
+    "title": "Akku-Autostaubsauger",
+    "keyword": "bester Autostaubsauger",
+    "category": "Auto",
+    "auto": true
+  },
+  {
+    "slug": "etikettendrucker",
+    "title": "Etikettendrucker",
+    "keyword": "bester Etikettendrucker",
+    "category": "Büro",
+    "auto": true
   }
 ]

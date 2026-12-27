@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-27T05:23:41+00:00",
+ "updated_at": "2026-12-27T11:27:33+00:00",
  "live": [
+  {
+   "id": "5590e64f8c",
+   "slug": "amzchef-slow-juicer-5590e6",
+   "created_at": "2026-12-27T11:23:29+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "AMZCHEF Slow Juicer: Weniger Schnippeln für 110,49 Euro",
+   "teaser": "Der AMZCHEF Slow Juicer hat eine 165-mm-Einfüllöffnung und kostet 110,49 Euro statt 130 Euro. Das macht frischen Saft im Alltag einfacher."
+  },
+  {
+   "id": "fb0e2fd83b",
+   "slug": "apple-watch-ultra-3-preis-fb0e2f",
+   "created_at": "2026-12-27T11:22:57+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Apple Watch Ultra 3 mit Trail Loop: 50 Euro günstiger bei 649 Euro",
+   "teaser": "Die robuste Apple Watch Ultra 3 in 49 mm gibt es samt Trail Loop für 649 Euro statt 699 Euro: ein starkes Paket für Outdoor und Alltag."
+  },
+  {
+   "id": "9103444620",
+   "slug": "philips-ep2230-kaffeevollautomat-910344",
+   "created_at": "2026-12-27T11:22:21+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Philips EP2230/10 für 289 Euro: Frischer Kaffee und Milchschaum auf Knopfdruck",
+   "teaser": "Der Philips EP2230 Kaffeevollautomat mit LatteGo kostet Stand 27.12. nur 289 Euro statt 348 Euro – mit Milchschaum, der sich leicht reinigen lässt."
+  },
   {
    "id": "1fc152d63d",
    "slug": "handwaermer-akku-usb-1fc152",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Fire TV Stick HD mit Wi-Fi 6 für 21,99 Euro: Streaming leicht gemacht",
    "teaser": "Für 21,99 Euro (Stand 20.12.) wird jeder Fernseher zum Streaming-Gerät: der Fire TV Stick HD mit Wi-Fi 6 ist wieder da."
-  },
-  {
-   "id": "494496be37",
-   "slug": "hisense-55e7ds-pro-494496",
-   "created_at": "2026-12-20T17:19:02+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Hisense 55E7DS Pro: 55-Zoll-QLED mit 144 Hz für 459 Euro",
-   "teaser": "Der Hisense 55E7DS Pro bringt 55 Zoll, 4K, QLED und 144 Hz für 459 Euro statt 549 Euro. Das steckt im Angebot."
-  },
-  {
-   "id": "38a57e799e",
-   "slug": "hue-dimmer-switch-v2-38a57e",
-   "created_at": "2026-12-20T11:20:06+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Hue Dimmer Switch V2 für 12,99 Euro: Licht dimmen ganz bequem vom Sofa",
-   "teaser": "Der Philips Hue Dimmer Switch V2 kostet 12,99 Euro statt 15 Euro und bringt dein Hue-Licht per Knopfdruck genau dorthin, wo du es willst."
-  },
-  {
-   "id": "54d1749bf6",
-   "slug": "bambu-lab-a2l-combo-54d174",
-   "created_at": "2026-12-20T11:19:46+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "Bambu Lab A2L Combo: Großformat-3D-Druck für 350 Euro",
-   "teaser": "Viel Druckfläche, offener Bauraum und Bambu-Lab-Qualität: Der A2L Combo kostet 350 Euro (Stand 20.12.) und macht Lust auf große Projekte."
   }
  ]
 }

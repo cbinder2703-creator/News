@@ -142,5 +142,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-26T17:22:05+00:00",
-  "updated_at": "2026-12-26T17:22:05+00:00"
+  "updated_at": "2026-12-26T17:22:05+00:00",
+  "photo": {
+    "id": "pixabay:849804",
+    "query": "monitor arm desk",
+    "photographer": "StartupStockPhotos",
+    "photographer_url": "https://pixabay.com/users/StartupStockPhotos-690514/",
+    "page_url": "https://pixabay.com/photos/startup-business-people-students-849804/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }
