@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-26T17:22:56+00:00",
+ "updated_at": "2026-12-27T05:23:41+00:00",
  "live": [
+  {
+   "id": "1fc152d63d",
+   "slug": "handwaermer-akku-usb-1fc152",
+   "created_at": "2026-12-27T05:20:08+00:00",
+   "rubrik": "Ratgeber",
+   "headline": "Handwärmer mit Akku und USB: Warme Finger schon ab 15 Euro",
+   "teaser": "Elektrische Handwärmer laden per USB, passen in jede Jackentasche und starten schon ab 15 Euro. So findest du das Modell, das zu dir passt."
+  },
+  {
+   "id": "59749f07ed",
+   "slug": "tefal-jamie-oliver-pfannen-set-59749f",
+   "created_at": "2026-12-27T05:19:33+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Tefal Jamie Oliver Pfannen-Set: zwei Größen für 50,90 Euro statt 76 Euro",
+   "teaser": "Zwei Tefal-Pfannen in 24 und 28 cm im Jamie-Oliver-Design: Das Set kostet 50,90 Euro statt 76 Euro (Stand 26.12.)."
+  },
+  {
+   "id": "c2d4e1f43c",
+   "slug": "amazon-ember-55-zoll-qled-c2d4e1",
+   "created_at": "2026-12-27T05:18:58+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "55-Zoll-QLED mit Fire TV für 499,99 Euro: 4K-Upgrade fürs Wohnzimmer",
+   "teaser": "Der Amazon Ember mit 55 Zoll, QLED, 4K und Fire TV kostet 499,99 Euro statt 800 Euro (Stand 26.12.). Das ist ein Wohnzimmer-Upgrade mit viel Bild."
+  },
   {
    "id": "953cab5941",
    "slug": "osram-smart-outdoor-steckdose-953cab",
@@ -456,30 +480,6 @@
    "rubrik": "Neuheiten-Check",
    "headline": "Bambu Lab A2L Combo: Großformat-3D-Druck für 350 Euro",
    "teaser": "Viel Druckfläche, offener Bauraum und Bambu-Lab-Qualität: Der A2L Combo kostet 350 Euro (Stand 20.12.) und macht Lust auf große Projekte."
-  },
-  {
-   "id": "de220588d8",
-   "slug": "fritz-box-7690-preis-de2205",
-   "created_at": "2026-12-20T11:19:06+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "FRITZ!Box 7690 mit Wi-Fi 7 für 219 Euro und 7530 im Doppelpack für 99 Euro",
-   "teaser": "Der FRITZ!Box 7690 Preis liegt bei 219 Euro (Stand 20.12.): Wi-Fi 7, VDSL-Modem und Mesh. Die 7530 gibt es im Doppelpack für 99 Euro."
-  },
-  {
-   "id": "e74bffd651",
-   "slug": "akko-echo-master-e74bff",
-   "created_at": "2026-12-20T05:20:30+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "Akko Echo Master: Leichte Gaming-Maus mit starker Technik für 85 Euro",
-   "teaser": "Die Akko Echo Master bringt wenig Gewicht und viel Technik für 85 Euro (Stand 19.12.) auf deinen Schreibtisch."
-  },
-  {
-   "id": "80c22bc1a0",
-   "slug": "de-buyer-pfannenset-eisen-80c22b",
-   "created_at": "2026-12-20T05:19:58+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "De Buyer Pfannenset aus Eisen: Zwei Pfannen für 40,90 Euro",
-   "teaser": "Das De Buyer Pfannenset aus Eisen bringt dir 24 und 28 cm zum Braten und Rösten, aktuell für 40,90 Euro statt 65 Euro."
   }
  ]
 }
