@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-27T11:27:33+00:00",
+ "updated_at": "2026-12-27T17:24:13+00:00",
  "live": [
+  {
+   "id": "3faef7c9af",
+   "slug": "echo-show-21-preis-3faef7",
+   "created_at": "2026-12-27T17:20:19+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Echo Show 21 Preis: 399,99 Euro für Küchen-Zentrale mit Fire TV und Alexa",
+   "teaser": "Ein riesiges 21-Zoll-Display, Alexa und Fire TV in einem Gerät: Der Echo Show 21 kostet 399,99 Euro statt 440 Euro (Stand 27.12.)."
+  },
+  {
+   "id": "1822be908a",
+   "slug": "balkonkraftwerk-solarbank-4-pro-1822be",
+   "created_at": "2026-12-27T17:19:41+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Balkonkraftwerk mit Solarbank 4 Pro: 2000 Wp im Set für 1669 Euro",
+   "teaser": "Vier AIKO-Module, Solarbank 4 Pro und Smart Meter im Set: Das Balkonkraftwerk mit 2000 Wp kostet mit Gutschein 1669 Euro."
+  },
+  {
+   "id": "de757756a0",
+   "slug": "msi-mag-342cqrde-e2-preis-de7577",
+   "created_at": "2026-12-27T17:19:04+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "MSI MAG 342CQRDE E2 Preis: 34 Zoll Ultrawide mit 180 Hz für 199 Euro",
+   "teaser": "34 Zoll, UWQHD, Curved und 180 Hz: Der MSI MAG 342CQRDE E2 macht Zocken und Arbeiten für 199 Euro deutlich größer."
+  },
   {
    "id": "5590e64f8c",
    "slug": "amzchef-slow-juicer-5590e6",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Philips Heißluftfritteuse 8,3 Liter mit WLAN: 207,95 Euro statt 246 Euro",
    "teaser": "Viel Platz für die ganze Familie: Die Philips HD9880/90 bringt 8,3 Liter und WLAN in deine Küche, Stand 20.12. für 207,95 Euro."
-  },
-  {
-   "id": "34bcad1be1",
-   "slug": "philips-ambilight-qled-55-zoll-34bcad",
-   "created_at": "2026-12-21T05:19:30+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Philips Ambilight 55 Zoll QLED für 499 Euro: Kino-Licht im Wohnzimmer",
-   "teaser": "Großes QLED-Bild plus Ambilight-Licht an der Wand: Den 55-Zöller von Philips gibt es bei Media Markt für 499 statt 649 Euro."
-  },
-  {
-   "id": "3cb0dc9e15",
-   "slug": "tefal-ingenio-comfort-max-3cb0dc",
-   "created_at": "2026-12-20T17:20:13+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Tefal Ingenio Comfort Max: 8-teiliges Set für 85,49 Euro statt 107 Euro",
-   "teaser": "Acht Teile, ein abnehmbarer Griff: Das Ingenio-Set spart Platz im Schrank und bringt Schwung an den Herd. Stand 20.12. für 85,49 Euro."
-  },
-  {
-   "id": "85eee19f59",
-   "slug": "fire-tv-stick-hd-wi-fi-6-85eee1",
-   "created_at": "2026-12-20T17:19:37+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Fire TV Stick HD mit Wi-Fi 6 für 21,99 Euro: Streaming leicht gemacht",
-   "teaser": "Für 21,99 Euro (Stand 20.12.) wird jeder Fernseher zum Streaming-Gerät: der Fire TV Stick HD mit Wi-Fi 6 ist wieder da."
   }
  ]
 }
