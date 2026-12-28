@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-28T05:24:00+00:00",
+ "updated_at": "2026-12-28T11:24:04+00:00",
  "live": [
+  {
+   "id": "c90a024545",
+   "slug": "galaxy-s26-ultra-tarif-c90a02",
+   "created_at": "2026-12-28T11:20:23+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Galaxy S26 Ultra im Tarif: 120 Euro, 100 GB und 300 Euro Bonus",
+   "teaser": "Zwei Flaggschiffe im Bundle mit Allnet-Flat: Galaxy S26 Ultra für 120 Euro, Pixel 11 Pro XL für nur 1 Euro Zuzahlung."
+  },
+  {
+   "id": "2a3f421522",
+   "slug": "anker-20w-usb-c-ladegeraet-2a3f42",
+   "created_at": "2026-12-28T11:19:38+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Anker 20W Ladegerät für 9,45 Euro: Schnell laden, klein und weiß",
+   "teaser": "Das Anker 20W USB-C-Ladegerät kostet 9,45 Euro, lädt dein Smartphone flott und passt locker in jede Jackentasche."
+  },
+  {
+   "id": "29d193fc52",
+   "slug": "fire-tv-stick-4k-29d193",
+   "created_at": "2026-12-28T11:19:16+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Fire TV Stick 4K für 29,99 Euro: 4K, HDR10+ und WiFi 6 für wenig Geld",
+   "teaser": "Der Fire TV Stick 4K (2026) macht deinen Fernseher smart, mit HDR10+, WiFi 6 und Alexa+ für 29,99 Euro (Stand 28.12.)."
+  },
   {
    "id": "ca7ac3a58d",
    "slug": "smeg-smf03-preis-ca7ac3",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "Brennenstuhl CO2 Warnmelder: Frische Luft für 18,60 Euro statt 50 Euro",
    "teaser": "Ein CO2-Warnmelder mit Warnsignal sagt dir, wann Lüften dran ist, und kostet jetzt deutlich weniger als sonst."
-  },
-  {
-   "id": "4d6e17c187",
-   "slug": "tcl-75p7l-preis-4d6e17",
-   "created_at": "2026-12-21T17:18:58+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "TCL 75P7L: 75 Zoll QLED für 599 Euro statt 699 Euro",
-   "teaser": "Kinoformat fürs Wohnzimmer: Der TCL 75P7L QLED ist in der Media-Markt-Tiefpreiswoche satte 100 Euro günstiger."
-  },
-  {
-   "id": "bda4c96615",
-   "slug": "galaxy-book4-edge-preis-bda4c9",
-   "created_at": "2026-12-21T11:20:29+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Galaxy Book4 Edge für 499 Euro: 15,6 Zoll und bis zu 28 Stunden Akku",
-   "teaser": "Galaxy Book4 Edge Preis: 499 Euro für ein großes Copilot+ Notebook, das dich bis zu 28 Stunden Video schauen lässt."
-  },
-  {
-   "id": "c4bd70a0de",
-   "slug": "krups-sensation-milk-preis-c4bd70",
-   "created_at": "2026-12-21T11:19:47+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Krups Sensation Milk für 349 Euro: Latte Macchiato auf Knopfdruck",
-   "teaser": "Sechs Getränke, Milk Maestro und Kegelmahlwerk: Der Krups Sensation Milk EA9128D kostet bei MediaMarkt 349 Euro (Stand 21.12.)."
   }
  ]
 }
