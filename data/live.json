@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-28T11:24:04+00:00",
+ "updated_at": "2026-12-28T17:23:47+00:00",
  "live": [
+  {
+   "id": "ff7f9fa313",
+   "slug": "sandisk-ultra-fit-1-tb-ff7f9f",
+   "created_at": "2026-12-28T17:20:16+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Sandisk Ultra Fit 1 TB: Mini-Stick mit riesigem Speicher für 179,99 Euro",
+   "teaser": "1 TB Speicher im Mini-Format: Der Sandisk Ultra Fit steckt winzig im Laptop, Fernseher oder Auto und hat deine Dateien immer dabei."
+  },
+  {
+   "id": "6f4b327ecf",
+   "slug": "osram-jumpstarter-1250a-6f4b32",
+   "created_at": "2026-12-28T17:19:38+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Osram Jumpstarter 1250A: Starthilfe und Powerbank für 76,82 Euro",
+   "teaser": "Starthilfe mit 1250 A und Powerbank in einem Gerät: Der Osram Jumpstarter kostet Stand 28.12. nur 76,82 Euro statt 90 Euro."
+  },
+  {
+   "id": "480231cffb",
+   "slug": "iphone-18-pro-vertrag-480231",
+   "created_at": "2026-12-28T17:19:03+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "iPhone 18 Pro mit 100 GB Allnet-Flat: 384 € Zuzahlung plus Bonus",
+   "teaser": "Ein iPhone 18 Pro Vertrag mit 256 GB, 100 GB im Telekom-Netz, 300 € Boni und waipu.tv Comfort: Stand 28.12. ab 384 € Zuzahlung."
+  },
   {
    "id": "c90a024545",
    "slug": "galaxy-s26-ultra-tarif-c90a02",
@@ -456,30 +480,6 @@
    "rubrik": "Deal-Check",
    "headline": "iPhone 18 Pro oder Redmi Note 17 Pro: Vodafone-Bundles mit 100 € Bonus",
    "teaser": "Zwei Vodafone-Bundles für zwei Typen: Top-iPhone mit 70 GB oder Redmi Note 17 Pro 5G für 29 Euro Zuzahlung, beide mit 100 Euro Wechselbonus."
-  },
-  {
-   "id": "ad34fa97ae",
-   "slug": "nintendo-switch-2-mit-vertrag-ad34fa",
-   "created_at": "2026-12-22T05:19:47+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Nintendo Switch 2 mit Vertrag: 169 Euro Zuzahlung plus 50 GB 5G",
-   "teaser": "Die Nintendo Switch 2 für 169 Euro Zuzahlung, dazu 50 GB 5G im Vodafone-Netz: So kommst du mit Allnet-Tarif zur Konsole."
-  },
-  {
-   "id": "b648768cb4",
-   "slug": "eve-thermo-matter-set-b64876",
-   "created_at": "2026-12-22T05:19:10+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Eve Thermo 3er-Set: Matter-Thermostate für 119,95 Euro statt 155 Euro",
-   "teaser": "Drei smarte Heizkörperthermostate mit Matter im Set: Stand 21.12. sparst du gut 35 Euro und startest entspannt ins smarte Heizen."
-  },
-  {
-   "id": "c66c0797af",
-   "slug": "brennenstuhl-co2-warnmelder-c66c07",
-   "created_at": "2026-12-21T17:19:33+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Brennenstuhl CO2 Warnmelder: Frische Luft für 18,60 Euro statt 50 Euro",
-   "teaser": "Ein CO2-Warnmelder mit Warnsignal sagt dir, wann Lüften dran ist, und kostet jetzt deutlich weniger als sonst."
   }
  ]
 }
