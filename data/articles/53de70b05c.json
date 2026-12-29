@@ -1,0 +1,140 @@
+{
+  "id": "53de70b05c",
+  "slug": "solakon-one-pro-53de70",
+  "created_at": "2026-12-29T17:20:19+00:00",
+  "status": "live",
+  "source": {
+    "name": "TechStage",
+    "url": "https://www.heise.de/bestenlisten/testbericht/bkw-speicher-solakon-one-pro-im-test-top-app-und-integration-fuer-home-assistant/b1frtvt",
+    "title": "BKW-Speicher Solakon One Pro im Test: Top-App und Integration für Home Assistant",
+    "published": "2026-12-29T15:00:00+00:00"
+  },
+  "sources": [
+    {
+      "name": "TechStage",
+      "url": "https://www.heise.de/bestenlisten/testbericht/bkw-speicher-solakon-one-pro-im-test-top-app-und-integration-fuer-home-assistant/b1frtvt",
+      "title": "BKW-Speicher Solakon One Pro im Test: Top-App und Integration für Home Assistant",
+      "published": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/bestenlisten/testbericht/bkw-speicher-solakon-one-pro-im-test-top-app-und-integration-fuer-home-assistant/b1frtvt?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "title": "BKW-Speicher Solakon One Pro im Test: Top-App und Integration für Home Assistant",
+      "published": "2026-12-29T15:00:00+00:00"
+    }
+  ],
+  "topic": {
+    "title": "Solakon One Pro: Balkonkraftwerk-Speicher mit 2,64 kWh und Home-Assistant-Anbindung",
+    "angle": "Der Solakon One Pro vereint 2,64 kWh LFP-Speicher, 4.000 Watt PV-Eingang, präzise Nulleinspeisung und eine tiefe Home-Assistant-Integration, und wir zeigen, für wen er spannend ist."
+  },
+  "article": {
+    "newsworthy": true,
+    "skip_reason": "",
+    "risk": "low",
+    "risk_reason": "",
+    "category": "Hardware",
+    "rubrik": "Neuheiten-Check",
+    "headline": "Solakon One Pro: 2,64 kWh Speicher mit Home-Assistant-Anbindung",
+    "teaser": "Der Solakon One Pro bringt 2,64 kWh LFP-Speicher, 4.000 Watt PV-Eingang und präzise Nulleinspeisung fürs Balkonkraftwerk mit.",
+    "body": [
+      "Der Solakon One Pro ist ein Speicher fürs Balkonkraftwerk mit 2,64 kWh LFP-Akku. Er bietet einen PV-Eingang für bis zu 4.000 Watt und arbeitet mit präziser Nulleinspeisung, damit dein Sonnenstrom im eigenen Haushalt landet.",
+      "Das ist spannend, weil du mit einem Speicher den Strom vom Mittag in den Abend holst. Smart-Home-Fans freuen sich zusätzlich über die tiefe Home-Assistant-Integration: Dein Speicher wird Teil deines vernetzten Zuhauses."
+    ],
+    "sections": [
+      {
+        "heading": "Die Highlights: Solakon One Pro im Überblick",
+        "text": "Das Herzstück ist ein LFP-Akku mit 2,64 kWh. LFP steht für Lithium-Eisenphosphat, eine Zellchemie, die gern für Heimspeicher genutzt wird. Dazu kommt ein PV-Eingang für bis zu 4.000 Watt. Du hast also viel Spielraum, Solarmodule anzuschließen und mittags Energie für später einzulagern. Besonders schön ist die präzise Nulleinspeisung: Der Speicher richtet seine Abgabe an deinem aktuellen Verbrauch aus, damit dein Solarstrom bei dir zu Hause ankommt statt im Netz. Mit der App und der tiefen Home-Assistant-Anbindung steuerst und verfolgst du alles bequem selbst. Das macht richtig Lust auf mehr eigenen Sonnenstrom."
+      },
+      {
+        "heading": "Der Alltag mit dem Speicher",
+        "text": "Stell dir vor: Mittags scheint die Sonne, du bist im Büro, und deine Module liefern kräftig. Statt dass der Strom ungenutzt bleibt, füllt sich der Speicher. Abends kochst du, die Waschmaschine läuft, der Fernseher flimmert, und der gespeicherte Sonnenstrom springt ein. Nutzt du Home Assistant, holst du die Werte deines Speichers in dein eigenes Smart-Home-System und baust Automationen darauf auf. So kannst du Geräte laufen lassen, wenn viel Sonne da ist. Genau diese Mischung aus Komfort und Kontrolle macht den Alltag mit dem Speicher so reizvoll."
+      },
+      {
+        "heading": "Perfekt für dich, wenn du Sonnenstrom smart nutzt",
+        "text": "Perfekt, wenn du schon ein Balkonkraftwerk hast und den Eigenverbrauch steigern willst. Ebenso, wenn du Home Assistant nutzt und alle Energiedaten an einem Ort sehen und automatisieren möchtest. Und wenn du mit dem Gedanken spielst, mehr Solarmodule anzuschließen, passt der große PV-Eingang für bis zu 4.000 Watt gut dazu. Ein praktischer Tipp: Überlege dir vor dem Kauf, wie viele Module du anschließen möchtest und wo der Speicher stehen soll. So passen Verkabelung und Aufstellort von Anfang an, und du kannst direkt loslegen."
+      }
+    ],
+    "verdict": "Unsere Einschätzung: Für alle, die ihr Balkonkraftwerk mit Speicher ausbauen und gern selbst steuern, ist der Solakon One Pro ein richtig spannendes Paket, besonders mit Home Assistant.",
+    "open_questions": [],
+    "key_points": [
+      "2,64 kWh LFP-Speicher für Sonnenstrom am Abend",
+      "PV-Eingang für bis zu 4.000 Watt",
+      "Tiefe Home-Assistant-Integration und App"
+    ],
+    "video_slides": [
+      "Solakon One Pro: 2,64 kWh Speicher fürs Balkonkraftwerk",
+      "Bis zu 4.000 Watt PV-Eingang, präzise Nulleinspeisung",
+      "Tiefe Anbindung an Home Assistant"
+    ],
+    "instagram_caption": "Dein Sonnenstrom, wenn du ihn wirklich brauchst: Der Solakon One Pro speichert 2,64 kWh in LFP-Zellen und nimmt bis zu 4.000 Watt am PV-Eingang auf. Dazu gibt es präzise Nulleinspeisung und eine tiefe Home-Assistant-Anbindung. Ein spannender Kandidat für alle Smart-Home-Fans mit Balkonkraftwerk.",
+    "tiktok_caption": "Balkonkraftwerk-Speicher mit 2,64 kWh und Home Assistant: der Solakon One Pro ☀️🔋",
+    "facebook_text": "Der Solakon One Pro bringt 2,64 kWh LFP-Speicher, 4.000 Watt PV-Eingang und präzise Nulleinspeisung fürs Balkonkraftwerk. Besonders schön für Smart-Home-Fans: die tiefe Home-Assistant-Anbindung. Schau dir den Speicher an!",
+    "hashtags": [
+      "Balkonkraftwerk",
+      "Stromspeicher",
+      "HomeAssistant",
+      "SmartHome",
+      "Solar",
+      "Nulleinspeisung"
+    ],
+    "image_alt": "Balkon mit Solarmodulen, daneben ein kompakter Stromspeicher für das Balkonkraftwerk",
+    "icon": "solar",
+    "image_query": "home battery storage",
+    "narration": "Dein Sonnenstrom, wenn du ihn wirklich brauchst: Der Solakon One Pro ist ein Speicher fürs Balkonkraftwerk. Er bringt 2,64 Kilowattstunden Kapazität mit, setzt auf LFP-Zellen und nimmt am Solareingang bis zu 4.000 Watt auf. Dazu kommt eine präzise Nulleinspeisung: Der Strom bleibt in deinem Haushalt. Smart-Home-Fans freuen sich über die tiefe Anbindung an Home Assistant. Wer sein Balkonkraftwerk ausbauen will, findet hier einen spannenden Kandidaten.",
+    "shopping": [
+      {
+        "label": "Solakon One Pro Balkonkraftwerk-Speicher",
+        "query": "Solakon One Pro",
+        "reason": "Für Sonnenstrom am Abend, präzise Nulleinspeisung und Home-Assistant-Anbindung."
+      },
+      {
+        "label": "Anker SOLIX Solarbank 2 Pro",
+        "query": "Anker SOLIX Solarbank 2 Pro",
+        "reason": "Eine bekannte Speicher-Alternative fürs Balkonkraftwerk, wenn du Modelle vergleichen möchtest."
+      },
+      {
+        "label": "Zendure SolarFlow 800 Pro",
+        "query": "Zendure SolarFlow 800 Pro",
+        "reason": "Ein weiterer gängiger Speicher, der Balkonkraftwerke um Abendstrom erweitert."
+      },
+      {
+        "label": "Solarkabel MC4 Verlängerung",
+        "query": "Solarkabel MC4 Verlängerung 6 mm",
+        "reason": "Praktisches Zubehör, damit Module und Speicher gut zueinander finden."
+      }
+    ],
+    "focus_keyword": "Solakon One Pro",
+    "seo_title": "Solakon One Pro Speicher: 2,64 kWh mit Home Assistant",
+    "meta_description": "Solakon One Pro Speicher im Check: 2,64 kWh LFP, 4.000 Watt PV-Eingang, Nulleinspeisung und Home-Assistant-Anbindung kurz erklärt.",
+    "faq": [
+      {
+        "question": "Wie viel Kapazität hat der Solakon One Pro?",
+        "answer": "Der Solakon One Pro hat einen LFP-Speicher mit 2,64 kWh. Damit kannst du Solarstrom, den dein Balkonkraftwerk tagsüber erzeugt, einlagern und abends nutzen, wenn du kochst, Wäsche wäschst oder Fernsehen schaust."
+      },
+      {
+        "question": "Was bedeutet Nulleinspeisung beim Solakon One Pro?",
+        "answer": "Nulleinspeisung heißt, dass der Speicher seine Leistung an deinem aktuellen Verbrauch ausrichtet. So wird möglichst nur so viel Strom abgegeben, wie du gerade brauchst, und dein Sonnenstrom bleibt im eigenen Haushalt. Der Solakon One Pro arbeitet dabei präzise."
+      },
+      {
+        "question": "Funktioniert der Solakon One Pro mit Home Assistant?",
+        "answer": "Ja, der Solakon One Pro bietet eine tiefe Home-Assistant-Integration. Du kannst deinen Speicher in dein Smart-Home-System einbinden, Werte dort nutzen und Automationen darauf aufbauen. Zusätzlich gibt es eine eigene App zur Steuerung."
+      },
+      {
+        "question": "Wie viel Solarleistung kann der Solakon One Pro aufnehmen?",
+        "answer": "Der PV-Eingang des Solakon One Pro ist für bis zu 4.000 Watt ausgelegt. Das gibt dir viel Spielraum bei der Planung deiner Solarmodule und macht den Speicher auch für größere Ausbaupläne interessant."
+      }
+    ],
+    "guide": "stromspeicher-balkon"
+  },
+  "published": {},
+  "photo": {
+    "id": "pixabay:2476790",
+    "query": "battery storage",
+    "photographer": "Akela999",
+    "photographer_url": "https://pixabay.com/users/Akela999-5825566/",
+    "page_url": "https://pixabay.com/photos/data-center-engine-room-2476790/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  },
+  "asin_checked": true
+}

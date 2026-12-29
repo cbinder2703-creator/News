@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-29T11:24:37+00:00",
+ "updated_at": "2026-12-29T17:24:40+00:00",
  "live": [
+  {
+   "id": "53de70b05c",
+   "slug": "solakon-one-pro-53de70",
+   "created_at": "2026-12-29T17:20:19+00:00",
+   "rubrik": "Neuheiten-Check",
+   "headline": "Solakon One Pro: 2,64 kWh Speicher mit Home-Assistant-Anbindung",
+   "teaser": "Der Solakon One Pro bringt 2,64 kWh LFP-Speicher, 4.000 Watt PV-Eingang und präzise Nulleinspeisung fürs Balkonkraftwerk mit."
+  },
+  {
+   "id": "23460ebc61",
+   "slug": "razer-blackshark-v3-23460e",
+   "created_at": "2026-12-29T17:19:38+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Razer Blackshark V3 für 100,99 €: Kabelloser Zocker-Sound mit Surround",
+   "teaser": "Das Razer Blackshark V3 gibt es bei Notebooksbilliger für 100,99 € – Over-Ear-Komfort, 50-mm-Treiber und Surround-Sound inklusive."
+  },
+  {
+   "id": "0f66e631c0",
+   "slug": "galaxy-a57-vodafone-allnet-0f66e6",
+   "created_at": "2026-12-29T17:19:18+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Galaxy A57 Vodafone Allnet: 5G-Handy für 1 € und 50 GB Datenvolumen",
+   "teaser": "Neues Samsung Galaxy A57 5G für 1 € Zuzahlung, dazu 50 GB im Vodafone-Netz: So rund kann ein Handy-Bundle aussehen."
+  },
   {
    "id": "6437e47f99",
    "slug": "galaxy-s26-ultra-angebot-6437e4",
@@ -456,30 +480,6 @@
    "rubrik": "Ratgeber",
    "headline": "Selbstreinigendes Katzenklo: So findest du das passende für deine Katze",
    "teaser": "Nie wieder täglich schaufeln: So erkennst du das selbstreinigende Katzenklo, das mit Geruchsminderung und App perfekt zu dir passt."
-  },
-  {
-   "id": "227f22df2a",
-   "slug": "hisense-mikrowelle-29-liter-227f22",
-   "created_at": "2026-12-23T05:20:36+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Hisense H29MOBS9H: 29-Liter-Mikrowelle mit 900 Watt für 79 Euro",
-   "teaser": "Viel Platz, 900 Watt und ein Preis von 79 Euro statt 155 Euro: Die Hisense H29MOBS9H macht Aufwärmen und Auftauen im Alltag leicht."
-  },
-  {
-   "id": "500c585f50",
-   "slug": "ipad-pro-13-m4-preis-500c58",
-   "created_at": "2026-12-23T05:19:57+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "iPad Pro 13 mit M4 und 2 TB: rund 295 Euro unter dem Listenpreis",
-   "teaser": "Das iPad Pro 13 mit M4-Chip und 2 TB Speicher kostet Stand 22.12. 1.504,95 Euro statt 1.800 Euro. Viel Tablet für Kreative und Vielnutzer."
-  },
-  {
-   "id": "7a349c5f9e",
-   "slug": "asus-rog-oled-monitor-7a349c",
-   "created_at": "2026-12-22T17:20:20+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "Asus zeigt fünf Gaming-Monitore mit RGB-QD-OLED – für jeden Schreibtisch",
-   "teaser": "Der neue Asus ROG OLED Monitor kommt in fünf Varianten: 31,5 Zoll mit wählbarer Auflösung oder kompakt mit 26,5 Zoll."
   }
  ]
 }
