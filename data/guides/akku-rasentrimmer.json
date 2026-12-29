@@ -158,5 +158,14 @@
   },
   "draft": null,
   "drafted_at": "2026-12-29T05:24:14+00:00",
-  "updated_at": "2026-12-29T05:24:14+00:00"
+  "updated_at": "2026-12-29T05:24:14+00:00",
+  "photo": {
+    "id": "pixabay:865664",
+    "query": "cordless grass trimmer",
+    "photographer": "shankarc",
+    "photographer_url": "https://pixabay.com/users/shankarc-1249305/",
+    "page_url": "https://pixabay.com/photos/indian-worker-garden-maintenance-865664/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

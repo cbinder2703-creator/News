@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-29T05:24:14+00:00",
+ "updated_at": "2026-12-29T11:24:37+00:00",
  "live": [
+  {
+   "id": "6437e47f99",
+   "slug": "galaxy-s26-ultra-angebot-6437e4",
+   "created_at": "2026-12-29T11:20:58+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Galaxy S26 Ultra ab 1.199 €: Mini-LED-4K-TV von Samsung gratis dazu",
+   "teaser": "Zum Galaxy S26 Ultra oder Z Fold8 gibt es bei MediaMarkt einen Samsung Mini-LED-4K-Fernseher gratis dazu: Handy und Heimkino in einem Rutsch."
+  },
+  {
+   "id": "2c3608b40b",
+   "slug": "redmi-note-14-pro-1-euro-2c3608",
+   "created_at": "2026-12-29T11:20:22+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Redmi Note 14 Pro+ 1 Euro: 256 GB, 20 GB Allnet und 80 € Cashback",
+   "teaser": "Das Xiaomi-Handy für 1 € mit 256 GB, dazu 20 GB Vodafone-Allnet für 9,99 € im Monat und 80 € Cashback: ein Bundle, das Lust aufs Upgrade macht."
+  },
+  {
+   "id": "b625a2761b",
+   "slug": "oled-monitor-angebot-b625a2",
+   "created_at": "2026-12-29T11:19:37+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "OLED-Monitor im Angebot: Odyssey G9 ab 804 €, Evnia ab 649 €",
+   "teaser": "Zwei Wege zu OLED: Panorama-Riese Odyssey G9 für 804 € oder der kompakte Evnia für 649 € (Stand 29.12.). Dein OLED-Monitor-Angebot wartet."
+  },
   {
    "id": "4b390bc8ba",
    "slug": "melitta-barista-crema-4b390b",
@@ -456,30 +480,6 @@
    "rubrik": "Neuheiten-Check",
    "headline": "Asus zeigt fünf Gaming-Monitore mit RGB-QD-OLED – für jeden Schreibtisch",
    "teaser": "Der neue Asus ROG OLED Monitor kommt in fünf Varianten: 31,5 Zoll mit wählbarer Auflösung oder kompakt mit 26,5 Zoll."
-  },
-  {
-   "id": "18d5c2da1c",
-   "slug": "philips-multigroom-mg3946-18d5c2",
-   "created_at": "2026-12-22T17:19:41+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Philips Multigroom MG3946 für 31,49 Euro: ein Trimmer für Bart, Haare, Körper",
-   "teaser": "Ein Trimmer für Bart, Haare und Körper: Der Philips Multigroom kostet Stand 22.12. nur 31,49 Euro statt 45 Euro."
-  },
-  {
-   "id": "e6980de6ed",
-   "slug": "galaxy-a18-1-euro-e6980d",
-   "created_at": "2026-12-22T17:19:04+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Galaxy A18 für 1 Euro mit 15 GB 5G-Flat für 6,99 Euro im Monat",
-   "teaser": "Samsung-Handy für 1 Euro, 5G-Allnet-Flat mit 15 GB für 6,99 Euro monatlich und 50 Euro Cashback: ein Einstiegs-Bundle, das Lust macht."
-  },
-  {
-   "id": "d12cd7768a",
-   "slug": "ultrahuman-ring-pro-d12cd7",
-   "created_at": "2026-12-22T11:20:25+00:00",
-   "rubrik": "Neuheiten-Check",
-   "headline": "Ultrahuman Ring Pro: Zwei Wochen Akku, Schlafanalyse und kein Pflicht-Abo",
-   "teaser": "Ein Ring statt Uhr am Handgelenk: Der Ultrahuman Ring Pro misst deinen Schlaf und hält bis zu zwei Wochen durch."
   }
  ]
 }
