@@ -121,5 +121,14 @@
     "guide": "starthilfe-powerbank"
   },
   "published": {},
-  "asin_checked": true
+  "asin_checked": true,
+  "photo": {
+    "id": "pixabay:5985938",
+    "query": "car jump starter",
+    "photographer": "partzdude",
+    "photographer_url": "https://pixabay.com/users/partzdude-17127201/",
+    "page_url": "https://pixabay.com/photos/starter-engine-auto-part-5985938/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-28T17:23:47+00:00",
+ "updated_at": "2026-12-29T05:24:14+00:00",
  "live": [
+  {
+   "id": "4b390bc8ba",
+   "slug": "melitta-barista-crema-4b390b",
+   "created_at": "2026-12-29T05:20:19+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Melitta Barista Crema: 1 kg Bohnen ab 11,69 Euro statt 20 Euro",
+   "teaser": "Ein Kilo ganze Bohnen für deinen Vollautomaten, Stärke 3, mit gut 8 Euro Ersparnis: Die Melitta Barista Crema macht Lust auf die nächste Tasse."
+  },
+  {
+   "id": "8959c0e7a5",
+   "slug": "congstar-allnet-flat-m-8959c0",
+   "created_at": "2026-12-29T05:19:44+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "congstar Allnet Flat M: 125 GB 5G im D-Netz für 22,50 Euro",
+   "teaser": "125 GB statt bisher 15 GB: Die congstar Allnet Flat M bringt richtig viel Datenvolumen mit 5G im D-Netz zum starken Monatspreis."
+  },
+  {
+   "id": "c439f55e55",
+   "slug": "acer-ek271g-monitor-c439f5",
+   "created_at": "2026-12-29T05:19:07+00:00",
+   "rubrik": "Deal-Check",
+   "headline": "Acer EK271G: 27 Zoll mit 120 Hz für 89,90 Euro",
+   "teaser": "Der Acer EK271G Monitor bringt 27 Zoll, Full HD und 120 Hz für 89,90 Euro (Stand 28.12.): ein Bildschirm für Büro und Einsteiger-Gaming."
+  },
   {
    "id": "ff7f9fa313",
    "slug": "sandisk-ultra-fit-1-tb-ff7f9f",
@@ -456,30 +480,6 @@
    "rubrik": "Neuheiten-Check",
    "headline": "Ultrahuman Ring Pro: Zwei Wochen Akku, Schlafanalyse und kein Pflicht-Abo",
    "teaser": "Ein Ring statt Uhr am Handgelenk: Der Ultrahuman Ring Pro misst deinen Schlaf und hält bis zu zwei Wochen durch."
-  },
-  {
-   "id": "d47d7ebf1f",
-   "slug": "kaercher-wre-18-55-preis-d47d7e",
-   "created_at": "2026-12-22T11:19:40+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Kärcher WRE 18-55: Unkraut ohne Chemie und Kabel für 51,80 Euro",
-   "teaser": "Unkraut in Fugen und Beeten ohne Chemie und ohne Kabel: Der Kärcher WRE 18-55 kostet als Solo-Gerät 51,80 Euro (Stand 22.12.)."
-  },
-  {
-   "id": "545b696b7a",
-   "slug": "ninja-slushi-max-preis-545b69",
-   "created_at": "2026-12-22T11:19:02+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "Ninja SLUSHi MAX für 249 Euro: Die Slush-Bar für Terrasse und Partys",
-   "teaser": "Die brandneue Ninja SLUSHi MAX bringt die Slush-Bar nach Hause und kostet Stand 22.12. 50 Euro weniger als sonst."
-  },
-  {
-   "id": "c6c51705d5",
-   "slug": "iphone-18-pro-vodafone-tarif-c6c517",
-   "created_at": "2026-12-22T05:20:31+00:00",
-   "rubrik": "Deal-Check",
-   "headline": "iPhone 18 Pro oder Redmi Note 17 Pro: Vodafone-Bundles mit 100 € Bonus",
-   "teaser": "Zwei Vodafone-Bundles für zwei Typen: Top-iPhone mit 70 GB oder Redmi Note 17 Pro 5G für 29 Euro Zuzahlung, beide mit 100 Euro Wechselbonus."
   }
  ]
 }

@@ -126,5 +126,14 @@
     "guide": "smartphone"
   },
   "published": {},
-  "asin_checked": true
+  "asin_checked": true,
+  "photo": {
+    "id": "pixabay:791450",
+    "query": "smartphone",
+    "photographer": "olkbp",
+    "photographer_url": "https://pixabay.com/users/olkbp-1013994/",
+    "page_url": "https://pixabay.com/photos/iphone-iphone-6-iphone-6-plus-apple-791450/",
+    "source": "Pixabay",
+    "license": "Pixabay-Lizenz"
+  }
 }

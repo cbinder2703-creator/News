@@ -418,5 +418,145 @@
     "keyword": "bester Etikettendrucker",
     "category": "Büro",
     "auto": true
+  },
+  {
+    "slug": "holzkohlegrill",
+    "title": "Holzkohlegrill",
+    "keyword": "bester Holzkohlegrill",
+    "category": "Garten",
+    "auto": true
+  },
+  {
+    "slug": "eismaschine",
+    "title": "Eismaschine",
+    "keyword": "beste Eismaschine",
+    "category": "Küche",
+    "auto": true
+  },
+  {
+    "slug": "sous-vide-stick",
+    "title": "Sous-Vide-Stick",
+    "keyword": "bester Sous-Vide-Stick",
+    "category": "Küche",
+    "auto": true
+  },
+  {
+    "slug": "filterkaffeemaschine",
+    "title": "Filterkaffeemaschine",
+    "keyword": "beste Filterkaffeemaschine",
+    "category": "Küche",
+    "auto": true
+  },
+  {
+    "slug": "eierkocher",
+    "title": "Eierkocher",
+    "keyword": "bester Eierkocher",
+    "category": "Küche",
+    "auto": true
+  },
+  {
+    "slug": "crosstrainer",
+    "title": "Crosstrainer",
+    "keyword": "bester Crosstrainer",
+    "category": "Sport",
+    "auto": true
+  },
+  {
+    "slug": "hantelbank",
+    "title": "Hantelbank",
+    "keyword": "beste Hantelbank",
+    "category": "Sport",
+    "auto": true
+  },
+  {
+    "slug": "milchpumpe-elektrisch",
+    "title": "Elektrische Milchpumpe",
+    "keyword": "beste elektrische Milchpumpe",
+    "category": "Baby",
+    "auto": true
+  },
+  {
+    "slug": "katzenstreu",
+    "title": "Katzenstreu",
+    "keyword": "bestes Katzenstreu",
+    "category": "Haustier",
+    "auto": true
+  },
+  {
+    "slug": "dokumentenscanner",
+    "title": "Dokumentenscanner",
+    "keyword": "bester Dokumentenscanner",
+    "category": "Büro",
+    "auto": true
+  },
+  {
+    "slug": "netzwerk-switch",
+    "title": "Netzwerk-Switch",
+    "keyword": "bester Netzwerk-Switch",
+    "category": "Technik",
+    "auto": true
+  },
+  {
+    "slug": "kamerastativ",
+    "title": "Kamerastativ",
+    "keyword": "bestes Kamerastativ",
+    "category": "Foto",
+    "auto": true
+  },
+  {
+    "slug": "gaming-mauspad",
+    "title": "Gaming-Mauspad",
+    "keyword": "bestes Gaming-Mauspad",
+    "category": "Gaming",
+    "auto": true
+  },
+  {
+    "slug": "obd2-diagnosegeraet",
+    "title": "OBD2-Diagnosegerät",
+    "keyword": "bestes OBD2-Diagnosegerät",
+    "category": "Auto",
+    "auto": true
+  },
+  {
+    "slug": "ganzjahresreifen",
+    "title": "Ganzjahresreifen",
+    "keyword": "beste Ganzjahresreifen",
+    "category": "Auto",
+    "auto": true
+  },
+  {
+    "slug": "auto-fussmatten",
+    "title": "Auto-Fußmatten",
+    "keyword": "beste Auto-Fußmatten",
+    "category": "Auto",
+    "auto": true
+  },
+  {
+    "slug": "akku-kappsaege",
+    "title": "Akku-Kappsäge",
+    "keyword": "beste Akku-Kappsäge",
+    "category": "Werkzeug",
+    "auto": true
+  },
+  {
+    "slug": "druckluftkompressor",
+    "title": "Druckluftkompressor",
+    "keyword": "bester Druckluftkompressor",
+    "category": "Werkzeug",
+    "auto": true
+  },
+  {
+    "slug": "kopfkissen",
+    "title": "Kopfkissen",
+    "keyword": "bestes Kopfkissen",
+    "category": "Haushalt",
+    "auto": true
+  },
+  {
+    "slug": "smart-home-zentrale",
+    "title": "Smart-Home-Zentrale",
+    "keyword": "beste Smart-Home-Zentrale",
+    "category": "Smart Home",
+    "auto": true
   }
 ]
